@@ -1,862 +1,766 @@
 {
   "date": "2026-11-27",
+  "prior_date": "2026-11-25",
   "ticker": "TEK",
-  "added": [],
-  "removed": [],
-  "changed": [
-    {
-      "ticker": "DELL",
-      "changes": {
-        "weight": {
-          "from": 0.35,
-          "to": 0.36
-        },
-        "market_value": {
-          "from": 121200.48,
-          "to": 129319.68
-        },
-        "shares": {
-          "from": 121200.48,
-          "to": 129319.68
-        }
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "changes": {
-        "weight": {
-          "from": 3.47,
-          "to": 3.46
-        },
-        "market_value": {
-          "from": 1196484.85,
-          "to": 1243917.4
-        },
-        "shares": {
-          "from": 1196484.85,
-          "to": 1243917.4
-        }
-      }
-    },
-    {
-      "ticker": "ORCL",
-      "changes": {
-        "market_value": {
-          "from": 134836.24,
-          "to": 139054.74
-        },
-        "shares": {
-          "from": 134836.24,
-          "to": 139054.74
-        }
-      }
-    },
-    {
-      "ticker": "TSM",
-      "changes": {
-        "weight": {
-          "from": 5.24,
-          "to": 5.2
-        },
-        "market_value": {
-          "from": 1807897.54,
-          "to": 1865988.54
-        },
-        "shares": {
-          "from": 1807897.54,
-          "to": 1865988.54
-        }
-      }
-    },
-    {
-      "ticker": "TSLA",
-      "changes": {
-        "weight": {
-          "from": 1.33,
-          "to": 1.34
-        },
-        "market_value": {
-          "from": 458828.98,
-          "to": 482800.0
-        },
-        "shares": {
-          "from": 458828.98,
-          "to": 482800.0
-        }
-      }
-    },
-    {
-      "ticker": "TER",
-      "changes": {
-        "market_value": {
-          "from": 181176.1,
-          "to": 190407.84
-        },
-        "shares": {
-          "from": 181176.1,
-          "to": 190407.84
-        }
-      }
-    },
-    {
-      "ticker": "CBOE",
-      "changes": {
-        "weight": {
-          "from": 0.7,
-          "to": 0.67
-        },
-        "market_value": {
-          "from": 241686.6,
-          "to": 241219.44
-        },
-        "shares": {
-          "from": 241686.6,
-          "to": 241219.44
-        }
-      }
-    },
-    {
-      "ticker": "TEM",
-      "changes": {
-        "weight": {
-          "from": 0.26,
-          "to": 0.25
-        },
-        "market_value": {
-          "from": 88788.28,
-          "to": 90686.02
-        },
-        "shares": {
-          "from": 88788.28,
-          "to": 90686.02
-        }
-      }
-    },
-    {
-      "ticker": "CBRS",
-      "changes": {
-        "weight": {
-          "from": 0.16,
-          "to": 0.17
-        },
-        "market_value": {
-          "from": 56677.76,
-          "to": 59559.68
-        },
-        "shares": {
-          "from": 56677.76,
-          "to": 59559.68
-        }
-      }
-    },
-    {
-      "ticker": "ANT",
-      "changes": {
-        "weight": {
-          "from": 5.14,
-          "to": 5.48
-        },
-        "market_value": {
-          "from": 1772616.69,
-          "to": 1967242.68
-        },
-        "shares": {
-          "from": 1772616.69,
-          "to": 1967242.68
-        }
-      }
-    },
-    {
-      "ticker": "PLTR",
-      "changes": {
-        "weight": {
-          "from": 0.7,
-          "to": 0.71
-        },
-        "market_value": {
-          "from": 242113.2,
-          "to": 254811.6
-        },
-        "shares": {
-          "from": 242113.2,
-          "to": 254811.6
-        }
-      }
-    },
-    {
-      "ticker": "GBP",
-      "changes": {
-        "market_value": {
-          "from": 507.57,
-          "to": 509.28
-        },
-        "shares": {
-          "from": 507.57,
-          "to": 509.28
-        }
-      }
-    },
-    {
-      "ticker": "ASML",
-      "changes": {
-        "market_value": {
-          "from": 120176.45,
-          "to": 127123.49
-        },
-        "shares": {
-          "from": 120176.45,
-          "to": 127123.49
-        }
-      }
-    },
-    {
-      "ticker": "SNOW",
-      "changes": {
-        "weight": {
-          "from": 2.66,
-          "to": 2.63
-        },
-        "market_value": {
-          "from": 916137.84,
-          "to": 945464.38
-        },
-        "shares": {
-          "from": 916137.84,
-          "to": 945464.38
-        }
-      }
-    },
-    {
-      "ticker": "AVGO",
-      "changes": {
-        "weight": {
-          "from": 7.12,
-          "to": 7.1
-        },
-        "market_value": {
-          "from": 2457123.62,
-          "to": 2550880.78
-        },
-        "shares": {
-          "from": 2457123.62,
-          "to": 2550880.78
-        }
-      }
-    },
-    {
-      "ticker": "CRM",
-      "changes": {
-        "weight": {
-          "from": 0.63,
-          "to": 0.61
-        },
-        "market_value": {
-          "from": 218311.47,
-          "to": 219418.47
-        },
-        "shares": {
-          "from": 218311.47,
-          "to": 219418.47
-        }
-      }
-    },
-    {
-      "ticker": "LITE",
-      "changes": {
-        "weight": {
-          "from": 0.94,
-          "to": 0.98
-        },
-        "market_value": {
-          "from": 325504.14,
-          "to": 351492.29
-        },
-        "shares": {
-          "from": 325504.14,
-          "to": 351492.29
-        }
-      }
-    },
-    {
-      "ticker": "V",
-      "changes": {
-        "weight": {
-          "from": 0.86,
-          "to": 0.84
-        },
-        "market_value": {
-          "from": 297497.39,
-          "to": 301121.56
-        },
-        "shares": {
-          "from": 297497.39,
-          "to": 301121.56
-        }
-      }
-    },
-    {
-      "ticker": "NOW",
-      "changes": {
-        "weight": {
-          "from": 0.49,
-          "to": 0.47
-        },
-        "market_value": {
-          "from": 167823.36,
-          "to": 168988.8
-        },
-        "shares": {
-          "from": 167823.36,
-          "to": 168988.8
-        }
-      }
-    },
-    {
-      "ticker": "META",
-      "changes": {
-        "market_value": {
-          "from": 329340.6,
-          "to": 339638.4
-        },
-        "shares": {
-          "from": 329340.6,
-          "to": 339638.4
-        }
-      }
-    },
-    {
-      "ticker": "DOCN",
-      "changes": {
-        "market_value": {
-          "from": 97395.76,
-          "to": 99785.84
-        },
-        "shares": {
-          "from": 97395.76,
-          "to": 99785.84
-        }
-      }
-    },
-    {
-      "ticker": "KRW",
-      "changes": {
-        "weight": {
-          "from": 0.09,
-          "to": 0.11
-        },
-        "market_value": {
-          "from": 32082.53,
-          "to": 40824.83
-        },
-        "shares": {
-          "from": 32082.53,
-          "to": 40824.83
-        }
-      }
-    },
-    {
-      "ticker": "XTSLA",
-      "changes": {
-        "weight": {
-          "from": 0.7,
-          "to": 0.67
-        }
-      }
-    },
-    {
-      "ticker": "CRWD",
-      "changes": {
-        "weight": {
-          "from": 2.65,
-          "to": 2.64
-        },
-        "market_value": {
-          "from": 913385.2,
-          "to": 947860.8
-        },
-        "shares": {
-          "from": 913385.2,
-          "to": 947860.8
-        }
-      }
-    },
-    {
-      "ticker": "LRCX",
-      "changes": {
-        "market_value": {
-          "from": 961681.98,
-          "to": 1001602.62
-        },
-        "shares": {
-          "from": 961681.98,
-          "to": 1001602.62
-        }
-      }
-    },
-    {
-      "ticker": "KLAC",
-      "changes": {
-        "market_value": {
-          "from": 184793.4,
-          "to": 193964.22
-        },
-        "shares": {
-          "from": 184793.4,
-          "to": 193964.22
-        }
-      }
-    },
-    {
-      "ticker": "IQV",
-      "changes": {
-        "weight": {
-          "from": 0.52,
-          "to": 0.5
-        },
-        "market_value": {
-          "from": 181057.52,
-          "to": 179810.19
-        },
-        "shares": {
-          "from": 181057.52,
-          "to": 179810.19
-        }
-      }
-    },
-    {
-      "ticker": "NET",
-      "changes": {
-        "weight": {
-          "from": 0.41,
-          "to": 0.42
-        },
-        "market_value": {
-          "from": 142783.2,
-          "to": 149582.16
-        },
-        "shares": {
-          "from": 142783.2,
-          "to": 149582.16
-        }
-      }
-    },
-    {
-      "ticker": "USD",
-      "changes": {
-        "market_value": {
-          "from": -6964.41,
-          "to": -7625.68
-        },
-        "shares": {
-          "from": -6964.41,
-          "to": -7625.68
-        }
-      }
-    },
-    {
-      "ticker": "HKD",
-      "changes": {
-        "market_value": {
-          "from": 21.02,
-          "to": 21.04
-        },
-        "shares": {
-          "from": 21.02,
-          "to": 21.04
-        }
-      }
-    },
+  "added_count": 0,
+  "removed_count": 0,
+  "changed_count": 54,
+  "diff": [
     {
       "ticker": "AAPL",
-      "changes": {
-        "weight": {
-          "from": 7.62,
-          "to": 7.38
-        },
-        "market_value": {
-          "from": 2628091.78,
-          "to": 2649969.14
-        },
-        "shares": {
-          "from": 2628091.78,
-          "to": 2649969.14
-        }
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "changes": {
-        "weight": {
-          "from": 6.25,
-          "to": 6.05
-        },
-        "market_value": {
-          "from": 2156041.3,
-          "to": 2173226.09
-        },
-        "shares": {
-          "from": 2156041.3,
-          "to": 2173226.09
-        }
-      }
-    },
-    {
-      "ticker": "WDC",
-      "changes": {
-        "weight": {
-          "from": 1.15,
-          "to": 1.18
-        },
-        "market_value": {
-          "from": 395597.4,
-          "to": 424143.72
-        },
-        "shares": {
-          "from": 395597.4,
-          "to": 424143.72
-        }
-      }
-    },
-    {
-      "ticker": "APP",
-      "changes": {
-        "market_value": {
-          "from": 141348.35,
-          "to": 148905.33
-        },
-        "shares": {
-          "from": 141348.35,
-          "to": 148905.33
-        }
-      }
-    },
-    {
-      "ticker": "DDOG",
-      "changes": {
-        "weight": {
-          "from": 0.39,
-          "to": 0.4
-        },
-        "market_value": {
-          "from": 135620.25,
-          "to": 142047.75
-        },
-        "shares": {
-          "from": 135620.25,
-          "to": 142047.75
-        }
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "changes": {
-        "weight": {
-          "from": 1.6,
-          "to": 1.55
-        },
-        "market_value": {
-          "from": 552208.2,
-          "to": 555969.12
-        },
-        "shares": {
-          "from": 552208.2,
-          "to": 555969.12
-        }
-      }
-    },
-    {
-      "ticker": "SNDK",
-      "changes": {
-        "weight": {
-          "from": 0.5,
-          "to": 0.56
-        },
-        "market_value": {
-          "from": 172541.84,
-          "to": 200083.84
-        },
-        "shares": {
-          "from": 172541.84,
-          "to": 200083.84
-        }
-      }
-    },
-    {
-      "ticker": "MU",
-      "changes": {
-        "weight": {
-          "from": 2.05,
-          "to": 2.12
-        },
-        "market_value": {
-          "from": 707070.0,
-          "to": 760813.2
-        },
-        "shares": {
-          "from": 707070.0,
-          "to": 760813.2
-        }
-      }
-    },
-    {
-      "ticker": "SPCX",
-      "changes": {
-        "weight": {
-          "from": 3.4,
-          "to": 3.42
-        },
-        "market_value": {
-          "from": 1172702.88,
-          "to": 1229295.18
-        },
-        "shares": {
-          "from": 1172702.88,
-          "to": 1229295.18
-        }
-      }
-    },
-    {
-      "ticker": "LSCC",
-      "changes": {
-        "market_value": {
-          "from": 94890.18,
-          "to": 100096.92
-        },
-        "shares": {
-          "from": 94890.18,
-          "to": 100096.92
-        }
-      }
-    },
-    {
-      "ticker": "PANW",
-      "changes": {
-        "weight": {
-          "from": 2.87,
-          "to": 2.84
-        },
-        "market_value": {
-          "from": 989000.78,
-          "to": 1018492.52
-        },
-        "shares": {
-          "from": 989000.78,
-          "to": 1018492.52
-        }
-      }
-    },
-    {
-      "ticker": "INTC",
-      "changes": {
-        "weight": {
-          "from": 1.49,
-          "to": 1.51
-        },
-        "market_value": {
-          "from": 513597.63,
-          "to": 541224.6
-        },
-        "shares": {
-          "from": 513597.63,
-          "to": 541224.6
-        }
-      }
+      "name": "APPLE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 2649969.14,
+      "quantity_prior": 2628091.78,
+      "quantity_pct_change": 0.8324,
+      "pct_of_fund_today": 7.38,
+      "pct_of_fund_prior": 7.62,
+      "pct_of_fund_change": -0.24,
+      "market_value_today": 2649969.14,
+      "price_today": null
     },
     {
       "ticker": "AMD",
-      "changes": {
-        "weight": {
-          "from": 5.18,
-          "to": 5.2
-        },
-        "market_value": {
-          "from": 1786125.97,
-          "to": 1867551.46
-        },
-        "shares": {
-          "from": 1786125.97,
-          "to": 1867551.46
-        }
-      }
+      "name": "ADVANCED MICRO DEVICES",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 1867551.46,
+      "quantity_prior": 1786125.97,
+      "quantity_pct_change": 4.5588,
+      "pct_of_fund_today": 5.2,
+      "pct_of_fund_prior": 5.18,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 1867551.46,
+      "price_today": null
     },
     {
-      "ticker": "CSCO",
-      "changes": {
-        "weight": {
-          "from": 1.22,
-          "to": 1.2
-        },
-        "market_value": {
-          "from": 419472.6,
-          "to": 432119.12
-        },
-        "shares": {
-          "from": 419472.6,
-          "to": 432119.12
-        }
-      }
-    },
-    {
-      "ticker": "CAD",
-      "changes": {
-        "market_value": {
-          "from": 97.17,
-          "to": 97.08
-        },
-        "shares": {
-          "from": 97.17,
-          "to": 97.08
-        }
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "changes": {
-        "weight": {
-          "from": 8.9,
-          "to": 8.6
-        },
-        "market_value": {
-          "from": 3070391.31,
-          "to": 3088690.95
-        },
-        "shares": {
-          "from": 3070391.31,
-          "to": 3088690.95
-        }
-      }
-    },
-    {
-      "ticker": "COHR",
-      "changes": {
-        "weight": {
-          "from": 0.74,
-          "to": 0.81
-        },
-        "market_value": {
-          "from": 253869.86,
-          "to": 289584.26
-        },
-        "shares": {
-          "from": 253869.86,
-          "to": 289584.26
-        }
-      }
-    },
-    {
-      "ticker": "OKTA",
-      "changes": {
-        "weight": {
-          "from": 0.93,
-          "to": 0.92
-        },
-        "market_value": {
-          "from": 321419.61,
-          "to": 330483.78
-        },
-        "shares": {
-          "from": 321419.61,
-          "to": 330483.78
-        }
-      }
-    },
-    {
-      "ticker": "ESTC",
-      "changes": {
-        "weight": {
-          "from": 0.46,
-          "to": 0.45
-        },
-        "market_value": {
-          "from": 158498.34,
-          "to": 161059.08
-        },
-        "shares": {
-          "from": 158498.34,
-          "to": 161059.08
-        }
-      }
-    },
-    {
-      "ticker": "ENTG",
-      "changes": {
-        "weight": {
-          "from": 0.45,
-          "to": 0.46
-        },
-        "market_value": {
-          "from": 156226.29,
-          "to": 165499.83
-        },
-        "shares": {
-          "from": 156226.29,
-          "to": 165499.83
-        }
-      }
-    },
-    {
-      "ticker": "MRVL",
-      "changes": {
-        "weight": {
-          "from": 0.57,
-          "to": 0.59
-        },
-        "market_value": {
-          "from": 196002.21,
-          "to": 210388.38
-        },
-        "shares": {
-          "from": 196002.21,
-          "to": 210388.38
-        }
-      }
-    },
-    {
-      "ticker": "MPWR",
-      "changes": {
-        "market_value": {
-          "from": 123046.89,
-          "to": 130297.06
-        },
-        "shares": {
-          "from": 123046.89,
-          "to": 130297.06
-        },
-        "name": {
-          "from": "MONOLITHIC POWER SYSTEMS INC",
-          "to": "MONOLITHIC POWER SYSTEMS"
-        }
-      }
-    },
-    {
-      "ticker": "FLEX",
-      "changes": {
-        "market_value": {
-          "from": 300854.25,
-          "to": 312220.75
-        },
-        "shares": {
-          "from": 300854.25,
-          "to": 312220.75
-        }
-      }
+      "ticker": "AMZN",
+      "name": "AMAZON.COM INC",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 1243917.4,
+      "quantity_prior": 1196484.85,
+      "quantity_pct_change": 3.9643,
+      "pct_of_fund_today": 3.46,
+      "pct_of_fund_prior": 3.47,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 1243917.4,
+      "price_today": null
     },
     {
       "ticker": "ANET",
-      "changes": {
-        "weight": {
-          "from": 1.72,
-          "to": 1.76
-        },
-        "market_value": {
-          "from": 591675.92,
-          "to": 630425.84
-        },
-        "shares": {
-          "from": 591675.92,
-          "to": 630425.84
-        }
-      }
+      "name": "ARISTA NETWORKS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 630425.84,
+      "quantity_prior": 591675.92,
+      "quantity_pct_change": 6.5492,
+      "pct_of_fund_today": 1.76,
+      "pct_of_fund_prior": 1.72,
+      "pct_of_fund_change": 0.04,
+      "market_value_today": 630425.84,
+      "price_today": null
+    },
+    {
+      "ticker": "ANT",
+      "name": "ANTHROPIC CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 1967242.68,
+      "quantity_prior": 1772616.69,
+      "quantity_pct_change": 10.9796,
+      "pct_of_fund_today": 5.48,
+      "pct_of_fund_prior": 5.14,
+      "pct_of_fund_change": 0.34,
+      "market_value_today": 1967242.68,
+      "price_today": null
+    },
+    {
+      "ticker": "APP",
+      "name": "APPLOVIN CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 148905.33,
+      "quantity_prior": 141348.35,
+      "quantity_pct_change": 5.3464,
+      "pct_of_fund_today": 0.41,
+      "pct_of_fund_prior": 0.41,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 148905.33,
+      "price_today": null
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML HOLDING",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 127123.49,
+      "quantity_prior": 120176.45,
+      "quantity_pct_change": 5.7807,
+      "pct_of_fund_today": 0.35,
+      "pct_of_fund_prior": 0.35,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 127123.49,
+      "price_today": null
+    },
+    {
+      "ticker": "AVGO",
+      "name": "BROADCOM INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 2550880.78,
+      "quantity_prior": 2457123.62,
+      "quantity_pct_change": 3.8157,
+      "pct_of_fund_today": 7.1,
+      "pct_of_fund_prior": 7.12,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 2550880.78,
+      "price_today": null
+    },
+    {
+      "ticker": "CAD",
+      "name": "CAD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 97.08,
+      "quantity_prior": 97.17,
+      "quantity_pct_change": -0.0926,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 97.08,
+      "price_today": null
+    },
+    {
+      "ticker": "CBOE",
+      "name": "CBOE GLOBAL MARKETS",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 241219.44,
+      "quantity_prior": 241686.6,
+      "quantity_pct_change": -0.1933,
+      "pct_of_fund_today": 0.67,
+      "pct_of_fund_prior": 0.7,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 241219.44,
+      "price_today": null
+    },
+    {
+      "ticker": "CBRS",
+      "name": "CEREBRAS SYSTEMS INC CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 59559.68,
+      "quantity_prior": 56677.76,
+      "quantity_pct_change": 5.0847,
+      "pct_of_fund_today": 0.17,
+      "pct_of_fund_prior": 0.16,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 59559.68,
+      "price_today": null
+    },
+    {
+      "ticker": "COHR",
+      "name": "COHERENT",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 289584.26,
+      "quantity_prior": 253869.86,
+      "quantity_pct_change": 14.068,
+      "pct_of_fund_today": 0.81,
+      "pct_of_fund_prior": 0.74,
+      "pct_of_fund_change": 0.07,
+      "market_value_today": 289584.26,
+      "price_today": null
+    },
+    {
+      "ticker": "CRM",
+      "name": "SALESFORCE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 219418.47,
+      "quantity_prior": 218311.47,
+      "quantity_pct_change": 0.5071,
+      "pct_of_fund_today": 0.61,
+      "pct_of_fund_prior": 0.63,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 219418.47,
+      "price_today": null
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 947860.8,
+      "quantity_prior": 913385.2,
+      "quantity_pct_change": 3.7745,
+      "pct_of_fund_today": 2.64,
+      "pct_of_fund_prior": 2.65,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 947860.8,
+      "price_today": null
+    },
+    {
+      "ticker": "CSCO",
+      "name": "CISCO SYSTEMS INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 432119.12,
+      "quantity_prior": 419472.6,
+      "quantity_pct_change": 3.0149,
+      "pct_of_fund_today": 1.2,
+      "pct_of_fund_prior": 1.22,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 432119.12,
+      "price_today": null
+    },
+    {
+      "ticker": "DDOG",
+      "name": "DATADOG INC CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 142047.75,
+      "quantity_prior": 135620.25,
+      "quantity_pct_change": 4.7393,
+      "pct_of_fund_today": 0.4,
+      "pct_of_fund_prior": 0.39,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 142047.75,
+      "price_today": null
+    },
+    {
+      "ticker": "DELL",
+      "name": "DELL TECHNOLOGIES INC CLASS C",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 129319.68,
+      "quantity_prior": 121200.48,
+      "quantity_pct_change": 6.699,
+      "pct_of_fund_today": 0.36,
+      "pct_of_fund_prior": 0.35,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 129319.68,
+      "price_today": null
+    },
+    {
+      "ticker": "DOCN",
+      "name": "DIGITALOCEAN HOLDINGS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 99785.84,
+      "quantity_prior": 97395.76,
+      "quantity_pct_change": 2.454,
+      "pct_of_fund_today": 0.28,
+      "pct_of_fund_prior": 0.28,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 99785.84,
+      "price_today": null
+    },
+    {
+      "ticker": "ENTG",
+      "name": "ENTEGRIS INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 165499.83,
+      "quantity_prior": 156226.29,
+      "quantity_pct_change": 5.936,
+      "pct_of_fund_today": 0.46,
+      "pct_of_fund_prior": 0.45,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 165499.83,
+      "price_today": null
+    },
+    {
+      "ticker": "ESTC",
+      "name": "ELASTIC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 161059.08,
+      "quantity_prior": 158498.34,
+      "quantity_pct_change": 1.6156,
+      "pct_of_fund_today": 0.45,
+      "pct_of_fund_prior": 0.46,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 161059.08,
+      "price_today": null
+    },
+    {
+      "ticker": "FLEX",
+      "name": "FLEX LTD",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 312220.75,
+      "quantity_prior": 300854.25,
+      "quantity_pct_change": 3.7781,
+      "pct_of_fund_today": 0.87,
+      "pct_of_fund_prior": 0.87,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 312220.75,
+      "price_today": null
+    },
+    {
+      "ticker": "GBP",
+      "name": "GBP CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 509.28,
+      "quantity_prior": 507.57,
+      "quantity_pct_change": 0.3369,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 509.28,
+      "price_today": null
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "ALPHABET CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 555969.12,
+      "quantity_prior": 552208.2,
+      "quantity_pct_change": 0.6811,
+      "pct_of_fund_today": 1.55,
+      "pct_of_fund_prior": 1.6,
+      "pct_of_fund_change": -0.05,
+      "market_value_today": 555969.12,
+      "price_today": null
+    },
+    {
+      "ticker": "HKD",
+      "name": "HKD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 21.04,
+      "quantity_prior": 21.02,
+      "quantity_pct_change": 0.0951,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 21.04,
+      "price_today": null
+    },
+    {
+      "ticker": "INTC",
+      "name": "INTEL CORPORATION",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 541224.6,
+      "quantity_prior": 513597.63,
+      "quantity_pct_change": 5.3791,
+      "pct_of_fund_today": 1.51,
+      "pct_of_fund_prior": 1.49,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 541224.6,
+      "price_today": null
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA HOLDINGS INC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 179810.19,
+      "quantity_prior": 181057.52,
+      "quantity_pct_change": -0.6889,
+      "pct_of_fund_today": 0.5,
+      "pct_of_fund_prior": 0.52,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 179810.19,
+      "price_today": null
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 193964.22,
+      "quantity_prior": 184793.4,
+      "quantity_pct_change": 4.9627,
+      "pct_of_fund_today": 0.54,
+      "pct_of_fund_prior": 0.54,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 193964.22,
+      "price_today": null
+    },
+    {
+      "ticker": "KRW",
+      "name": "KRW CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 40824.83,
+      "quantity_prior": 32082.53,
+      "quantity_pct_change": 27.2494,
+      "pct_of_fund_today": 0.11,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 40824.83,
+      "price_today": null
+    },
+    {
+      "ticker": "LITE",
+      "name": "LUMENTUM HOLDINGS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 351492.29,
+      "quantity_prior": 325504.14,
+      "quantity_pct_change": 7.984,
+      "pct_of_fund_today": 0.98,
+      "pct_of_fund_prior": 0.94,
+      "pct_of_fund_change": 0.04,
+      "market_value_today": 351492.29,
+      "price_today": null
+    },
+    {
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 1001602.62,
+      "quantity_prior": 961681.98,
+      "quantity_pct_change": 4.1511,
+      "pct_of_fund_today": 2.79,
+      "pct_of_fund_prior": 2.79,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 1001602.62,
+      "price_today": null
+    },
+    {
+      "ticker": "LSCC",
+      "name": "LATTICE SEMICONDUCTOR",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 100096.92,
+      "quantity_prior": 94890.18,
+      "quantity_pct_change": 5.4871,
+      "pct_of_fund_today": 0.28,
+      "pct_of_fund_prior": 0.28,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 100096.92,
+      "price_today": null
+    },
+    {
+      "ticker": "META",
+      "name": "META PLATFORMS CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 339638.4,
+      "quantity_prior": 329340.6,
+      "quantity_pct_change": 3.1268,
+      "pct_of_fund_today": 0.95,
+      "pct_of_fund_prior": 0.95,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 339638.4,
+      "price_today": null
+    },
+    {
+      "ticker": "MPWR",
+      "name": "MONOLITHIC POWER SYSTEMS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 130297.06,
+      "quantity_prior": 123046.89,
+      "quantity_pct_change": 5.8922,
+      "pct_of_fund_today": 0.36,
+      "pct_of_fund_prior": 0.36,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 130297.06,
+      "price_today": null
+    },
+    {
+      "ticker": "MRVL",
+      "name": "MARVELL TECHNOLOGY",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 210388.38,
+      "quantity_prior": 196002.21,
+      "quantity_pct_change": 7.3398,
+      "pct_of_fund_today": 0.59,
+      "pct_of_fund_prior": 0.57,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 210388.38,
+      "price_today": null
+    },
+    {
+      "ticker": "MSFT",
+      "name": "MICROSOFT",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 3088690.95,
+      "quantity_prior": 3070391.31,
+      "quantity_pct_change": 0.596,
+      "pct_of_fund_today": 8.6,
+      "pct_of_fund_prior": 8.9,
+      "pct_of_fund_change": -0.3,
+      "market_value_today": 3088690.95,
+      "price_today": null
+    },
+    {
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 760813.2,
+      "quantity_prior": 707070.0,
+      "quantity_pct_change": 7.6008,
+      "pct_of_fund_today": 2.12,
+      "pct_of_fund_prior": 2.05,
+      "pct_of_fund_change": 0.07,
+      "market_value_today": 760813.2,
+      "price_today": null
+    },
+    {
+      "ticker": "NET",
+      "name": "CLOUDFLARE CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 149582.16,
+      "quantity_prior": 142783.2,
+      "quantity_pct_change": 4.7617,
+      "pct_of_fund_today": 0.42,
+      "pct_of_fund_prior": 0.41,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 149582.16,
+      "price_today": null
+    },
+    {
+      "ticker": "NOW",
+      "name": "SERVICENOW",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 168988.8,
+      "quantity_prior": 167823.36,
+      "quantity_pct_change": 0.6944,
+      "pct_of_fund_today": 0.47,
+      "pct_of_fund_prior": 0.49,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 168988.8,
+      "price_today": null
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 2173226.09,
+      "quantity_prior": 2156041.3,
+      "quantity_pct_change": 0.7971,
+      "pct_of_fund_today": 6.05,
+      "pct_of_fund_prior": 6.25,
+      "pct_of_fund_change": -0.2,
+      "market_value_today": 2173226.09,
+      "price_today": null
+    },
+    {
+      "ticker": "OKTA",
+      "name": "OKTA CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 330483.78,
+      "quantity_prior": 321419.61,
+      "quantity_pct_change": 2.82,
+      "pct_of_fund_today": 0.92,
+      "pct_of_fund_prior": 0.93,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 330483.78,
+      "price_today": null
+    },
+    {
+      "ticker": "ORCL",
+      "name": "ORACLE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 139054.74,
+      "quantity_prior": 134836.24,
+      "quantity_pct_change": 3.1286,
+      "pct_of_fund_today": 0.39,
+      "pct_of_fund_prior": 0.39,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 139054.74,
+      "price_today": null
+    },
+    {
+      "ticker": "PANW",
+      "name": "PALO ALTO NETWORKS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 1018492.52,
+      "quantity_prior": 989000.78,
+      "quantity_pct_change": 2.982,
+      "pct_of_fund_today": 2.84,
+      "pct_of_fund_prior": 2.87,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 1018492.52,
+      "price_today": null
+    },
+    {
+      "ticker": "PLTR",
+      "name": "PALANTIR TECHNOLOGIES CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 254811.6,
+      "quantity_prior": 242113.2,
+      "quantity_pct_change": 5.2448,
+      "pct_of_fund_today": 0.71,
+      "pct_of_fund_prior": 0.7,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 254811.6,
+      "price_today": null
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SANDISK",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 200083.84,
+      "quantity_prior": 172541.84,
+      "quantity_pct_change": 15.9625,
+      "pct_of_fund_today": 0.56,
+      "pct_of_fund_prior": 0.5,
+      "pct_of_fund_change": 0.06,
+      "market_value_today": 200083.84,
+      "price_today": null
+    },
+    {
+      "ticker": "SNOW",
+      "name": "SNOWFLAKE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 945464.38,
+      "quantity_prior": 916137.84,
+      "quantity_pct_change": 3.2011,
+      "pct_of_fund_today": 2.63,
+      "pct_of_fund_prior": 2.66,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 945464.38,
+      "price_today": null
+    },
+    {
+      "ticker": "SPCX",
+      "name": "SPACE EXPLORATION TECHNOLOGIES COR",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 1229295.18,
+      "quantity_prior": 1172702.88,
+      "quantity_pct_change": 4.8258,
+      "pct_of_fund_today": 3.42,
+      "pct_of_fund_prior": 3.4,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 1229295.18,
+      "price_today": null
+    },
+    {
+      "ticker": "TEM",
+      "name": "TEMPUS AI CLASS A",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 90686.02,
+      "quantity_prior": 88788.28,
+      "quantity_pct_change": 2.1374,
+      "pct_of_fund_today": 0.25,
+      "pct_of_fund_prior": 0.26,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 90686.02,
+      "price_today": null
+    },
+    {
+      "ticker": "TER",
+      "name": "TERADYNE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 190407.84,
+      "quantity_prior": 181176.1,
+      "quantity_pct_change": 5.0955,
+      "pct_of_fund_today": 0.53,
+      "pct_of_fund_prior": 0.53,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 190407.84,
+      "price_today": null
+    },
+    {
+      "ticker": "TSLA",
+      "name": "TESLA INC",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 482800.0,
+      "quantity_prior": 458828.98,
+      "quantity_pct_change": 5.2244,
+      "pct_of_fund_today": 1.34,
+      "pct_of_fund_prior": 1.33,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 482800.0,
+      "price_today": null
+    },
+    {
+      "ticker": "TSM",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 1865988.54,
+      "quantity_prior": 1807897.54,
+      "quantity_pct_change": 3.2132,
+      "pct_of_fund_today": 5.2,
+      "pct_of_fund_prior": 5.24,
+      "pct_of_fund_change": -0.04,
+      "market_value_today": 1865988.54,
+      "price_today": null
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": -7625.68,
+      "quantity_prior": -6964.41,
+      "quantity_pct_change": 9.495,
+      "pct_of_fund_today": -0.02,
+      "pct_of_fund_prior": -0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": -7625.68,
+      "price_today": null
+    },
+    {
+      "ticker": "V",
+      "name": "VISA CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 301121.56,
+      "quantity_prior": 297497.39,
+      "quantity_pct_change": 1.2182,
+      "pct_of_fund_today": 0.84,
+      "pct_of_fund_prior": 0.86,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 301121.56,
+      "price_today": null
+    },
+    {
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 424143.72,
+      "quantity_prior": 395597.4,
+      "quantity_pct_change": 7.216,
+      "pct_of_fund_today": 1.18,
+      "pct_of_fund_prior": 1.15,
+      "pct_of_fund_change": 0.03,
+      "market_value_today": 424143.72,
+      "price_today": null
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 240000.0,
+      "quantity_prior": 240000.0,
+      "quantity_pct_change": 0.0,
+      "pct_of_fund_today": 0.67,
+      "pct_of_fund_prior": 0.7,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 240000.0,
+      "price_today": null
     }
   ]
 }
