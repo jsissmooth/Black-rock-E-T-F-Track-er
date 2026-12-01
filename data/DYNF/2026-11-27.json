@@ -1,0 +1,2758 @@
+{
+  "date": "2026-11-27",
+  "run_date": "2026-12-01",
+  "ticker": "DYNF",
+  "count": 275,
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "name": "APPLE",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 8.63,
+      "market_value": 3535135560.32,
+      "shares": 3535135560.32,
+      "location": "United States"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 5.77,
+      "market_value": 2363054326.49,
+      "shares": 2363054326.49,
+      "location": "United States"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "MICROSOFT",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 4.65,
+      "market_value": 1905422170.5,
+      "shares": 1905422170.5,
+      "location": "United States"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "AMAZON.COM INC",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 4.38,
+      "market_value": 1793251907.56,
+      "shares": 1793251907.56,
+      "location": "United States"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 2.84,
+      "market_value": 1161886386.32,
+      "shares": 1161886386.32,
+      "location": "United States"
+    },
+    {
+      "ticker": "META",
+      "name": "META PLATFORMS CLASS A",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 2.49,
+      "market_value": 1019651083.2,
+      "shares": 1019651083.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "BROADCOM INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 2.38,
+      "market_value": 975920072.96,
+      "shares": 975920072.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "XOM",
+      "name": "EXXONMOBIL HOLDINGS CORP",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 2.26,
+      "market_value": 925505463.62,
+      "shares": 925505463.62,
+      "location": "United States"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "ALPHABET CLASS A",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 2.13,
+      "market_value": 872314724.4,
+      "shares": 872314724.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "JOHNSON & JOHNSON",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 1.9,
+      "market_value": 780297493.43,
+      "shares": 780297493.43,
+      "location": "United States"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "TESLA INC",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 1.8,
+      "market_value": 738557200.0,
+      "shares": 738557200.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "GOOG",
+      "name": "ALPHABET CLASS C",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 1.76,
+      "market_value": 719537469.84,
+      "shares": 719537469.84,
+      "location": "United States"
+    },
+    {
+      "ticker": "BAC",
+      "name": "BANK OF AMERICA",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 1.7,
+      "market_value": 695614995.11,
+      "shares": 695614995.11,
+      "location": "United States"
+    },
+    {
+      "ticker": "LLY",
+      "name": "ELI LILLY",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 1.61,
+      "market_value": 659266867.16,
+      "shares": 659266867.16,
+      "location": "United States"
+    },
+    {
+      "ticker": "TRV",
+      "name": "TRAVELERS COMPANIES",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 1.59,
+      "market_value": 650746782.92,
+      "shares": 650746782.92,
+      "location": "United States"
+    },
+    {
+      "ticker": "BRK B",
+      "name": "BERKSHIRE HATHAWAY INC CLASS B",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 1.51,
+      "market_value": 618931060.09,
+      "shares": 618931060.09,
+      "location": "United States"
+    },
+    {
+      "ticker": "CVX",
+      "name": "CHEVRON",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 1.43,
+      "market_value": 587937954.1,
+      "shares": 587937954.1,
+      "location": "United States"
+    },
+    {
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.36,
+      "market_value": 556232308.0,
+      "shares": 556232308.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRM",
+      "name": "SALESFORCE",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.33,
+      "market_value": 544310427.3,
+      "shares": 544310427.3,
+      "location": "United States"
+    },
+    {
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.3,
+      "market_value": 534165265.65,
+      "shares": 534165265.65,
+      "location": "United States"
+    },
+    {
+      "ticker": "C",
+      "name": "CITIGROUP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 1.23,
+      "market_value": 506014181.76,
+      "shares": 506014181.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "ALL",
+      "name": "ALLSTATE CORP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 1.23,
+      "market_value": 502506259.92,
+      "shares": 502506259.92,
+      "location": "United States"
+    },
+    {
+      "ticker": "CSCO",
+      "name": "CISCO SYSTEMS INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.22,
+      "market_value": 501264777.92,
+      "shares": 501264777.92,
+      "location": "United States"
+    },
+    {
+      "ticker": "WMT",
+      "name": "WALMART",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 1.19,
+      "market_value": 486028208.27,
+      "shares": 486028208.27,
+      "location": "United States"
+    },
+    {
+      "ticker": "PH",
+      "name": "PARKER-HANNIFIN",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 1.17,
+      "market_value": 481008052.68,
+      "shares": 481008052.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 1.12,
+      "market_value": 458707524.96,
+      "shares": 458707524.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "CAT",
+      "name": "CATERPILLAR INC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 1.06,
+      "market_value": 435652401.34,
+      "shares": 435652401.34,
+      "location": "United States"
+    },
+    {
+      "ticker": "DUK",
+      "name": "DUKE ENERGY CORP",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "weight": 1.05,
+      "market_value": 428763957.48,
+      "shares": 428763957.48,
+      "location": "United States"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.0,
+      "market_value": 411490265.76,
+      "shares": 411490265.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.97,
+      "market_value": 399432679.45,
+      "shares": 399432679.45,
+      "location": "United States"
+    },
+    {
+      "ticker": "WELL",
+      "name": "WELLTOWER",
+      "sector": "Real Estate",
+      "asset_class": "Equity",
+      "weight": 0.94,
+      "market_value": 385767304.65,
+      "shares": 385767304.65,
+      "location": "United States"
+    },
+    {
+      "ticker": "GS",
+      "name": "GOLDMAN SACHS GROUP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.94,
+      "market_value": 384140414.51,
+      "shares": 384140414.51,
+      "location": "United States"
+    },
+    {
+      "ticker": "AMAT",
+      "name": "APPLIED MATERIAL",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.89,
+      "market_value": 362953571.8,
+      "shares": 362953571.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "PG",
+      "name": "PROCTER & GAMBLE",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.88,
+      "market_value": 359043875.94,
+      "shares": 359043875.94,
+      "location": "United States"
+    },
+    {
+      "ticker": "O",
+      "name": "REALTY INCOME REIT",
+      "sector": "Real Estate",
+      "asset_class": "Equity",
+      "weight": 0.82,
+      "market_value": 334799712.15,
+      "shares": 334799712.15,
+      "location": "United States"
+    },
+    {
+      "ticker": "VZ",
+      "name": "VERIZON COMMUNICATIONS INC",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.78,
+      "market_value": 321220506.38,
+      "shares": 321220506.38,
+      "location": "United States"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "PALANTIR TECHNOLOGIES CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.75,
+      "market_value": 307272143.34,
+      "shares": 307272143.34,
+      "location": "United States"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "NETFLIX",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.73,
+      "market_value": 300021757.2,
+      "shares": 300021757.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "CME",
+      "name": "CME GROUP CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.7,
+      "market_value": 285563794.3,
+      "shares": 285563794.3,
+      "location": "United States"
+    },
+    {
+      "ticker": "MDT",
+      "name": "MEDTRONIC PLC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.69,
+      "market_value": 281592978.59,
+      "shares": 281592978.59,
+      "location": "United States"
+    },
+    {
+      "ticker": "TMO",
+      "name": "THERMO FISHER SCIENTIFIC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.68,
+      "market_value": 278310112.32,
+      "shares": 278310112.32,
+      "location": "United States"
+    },
+    {
+      "ticker": "V",
+      "name": "VISA CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.68,
+      "market_value": 277418009.64,
+      "shares": 277418009.64,
+      "location": "United States"
+    },
+    {
+      "ticker": "AIG",
+      "name": "AMERICAN INTERNATIONAL GROUP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.64,
+      "market_value": 261879226.05,
+      "shares": 261879226.05,
+      "location": "United States"
+    },
+    {
+      "ticker": "NEM",
+      "name": "NEWMONT",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.62,
+      "market_value": 253153121.65,
+      "shares": 253153121.65,
+      "location": "United States"
+    },
+    {
+      "ticker": "HIG",
+      "name": "HARTFORD INSURANCE GROUP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.61,
+      "market_value": 250718341.72,
+      "shares": 250718341.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "APH",
+      "name": "AMPHENOL CORP CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.6,
+      "market_value": 247576381.52,
+      "shares": 247576381.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "GILD",
+      "name": "GILEAD SCIENCES",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.59,
+      "market_value": 240044568.0,
+      "shares": 240044568.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "ANT",
+      "name": "ANTHROPIC CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.56,
+      "market_value": 229745204.96,
+      "shares": 229745204.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "ABBV",
+      "name": "ABBVIE",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.55,
+      "market_value": 225017005.24,
+      "shares": 225017005.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "GE",
+      "name": "GE AEROSPACE",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.54,
+      "market_value": 220919305.44,
+      "shares": 220919305.44,
+      "location": "United States"
+    },
+    {
+      "ticker": "TT",
+      "name": "TRANE TECHNOLOGIES PLC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.53,
+      "market_value": 216572071.54,
+      "shares": 216572071.54,
+      "location": "United States"
+    },
+    {
+      "ticker": "UNH",
+      "name": "UNITEDHEALTH GROUP",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.49,
+      "market_value": 202442732.67,
+      "shares": 202442732.67,
+      "location": "United States"
+    },
+    {
+      "ticker": "PANW",
+      "name": "PALO ALTO NETWORKS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.47,
+      "market_value": 192208646.72,
+      "shares": 192208646.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "DE",
+      "name": "DEERE",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.46,
+      "market_value": 188159424.0,
+      "shares": 188159424.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE VERNOVA",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.45,
+      "market_value": 186197404.13,
+      "shares": 186197404.13,
+      "location": "United States"
+    },
+    {
+      "ticker": "INTC",
+      "name": "INTEL CORPORATION",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.44,
+      "market_value": 180152081.2,
+      "shares": 180152081.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.43,
+      "market_value": 175860452.46,
+      "shares": 175860452.46,
+      "location": "United States"
+    },
+    {
+      "ticker": "VLO",
+      "name": "VALERO ENERGY CORP",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.41,
+      "market_value": 166578122.63,
+      "shares": 166578122.63,
+      "location": "United States"
+    },
+    {
+      "ticker": "BKNG",
+      "name": "BOOKING HOLDINGS",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.41,
+      "market_value": 166392999.9,
+      "shares": 166392999.9,
+      "location": "United States"
+    },
+    {
+      "ticker": "ETN",
+      "name": "EATON PLC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.39,
+      "market_value": 161185039.68,
+      "shares": 161185039.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "NOW",
+      "name": "SERVICENOW",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.38,
+      "market_value": 153939516.8,
+      "shares": 153939516.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "NEE",
+      "name": "NEXTERA ENERGY",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "weight": 0.37,
+      "market_value": 150059332.85,
+      "shares": 150059332.85,
+      "location": "United States"
+    },
+    {
+      "ticker": "PEP",
+      "name": "PEPSICO",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.37,
+      "market_value": 149850426.0,
+      "shares": 149850426.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.35,
+      "market_value": 143076590.4,
+      "shares": 143076590.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "ADBE",
+      "name": "ADOBE INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.34,
+      "market_value": 140995621.22,
+      "shares": 140995621.22,
+      "location": "United States"
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Money Market",
+      "weight": 0.33,
+      "market_value": 136560000.0,
+      "shares": 136560000.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.33,
+      "market_value": 135331641.9,
+      "shares": 135331641.9,
+      "location": "United States"
+    },
+    {
+      "ticker": "KO",
+      "name": "COCA-COLA",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.33,
+      "market_value": 134768581.4,
+      "shares": 134768581.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "PFE",
+      "name": "PFIZER",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.3,
+      "market_value": 122404132.4,
+      "shares": 122404132.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "GLW",
+      "name": "CORNING",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.3,
+      "market_value": 121805688.68,
+      "shares": 121805688.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "HD",
+      "name": "HOME DEPOT",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.28,
+      "market_value": 116373643.15,
+      "shares": 116373643.15,
+      "location": "United States"
+    },
+    {
+      "ticker": "PLD",
+      "name": "PROLOGIS REIT",
+      "sector": "Real Estate",
+      "asset_class": "Equity",
+      "weight": 0.27,
+      "market_value": 111896903.75,
+      "shares": 111896903.75,
+      "location": "United States"
+    },
+    {
+      "ticker": "DIS",
+      "name": "WALT DISNEY",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.27,
+      "market_value": 109949229.16,
+      "shares": 109949229.16,
+      "location": "United States"
+    },
+    {
+      "ticker": "SPCX",
+      "name": "SPACE EXPLORATION TECHNOLOGIES COR",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.27,
+      "market_value": 109723344.96,
+      "shares": 109723344.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "MCD",
+      "name": "MCDONALDS CORP",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.26,
+      "market_value": 107012649.9,
+      "shares": 107012649.9,
+      "location": "United States"
+    },
+    {
+      "ticker": "APP",
+      "name": "APPLOVIN CLASS A",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.26,
+      "market_value": 105358704.78,
+      "shares": 105358704.78,
+      "location": "United States"
+    },
+    {
+      "ticker": "IBM",
+      "name": "INTERNATIONAL BUSINESS MACHINES CO",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.25,
+      "market_value": 103991910.96,
+      "shares": 103991910.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "REGN",
+      "name": "REGENERON PHARMACEUTICALS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.25,
+      "market_value": 103114102.34,
+      "shares": 103114102.34,
+      "location": "United States"
+    },
+    {
+      "ticker": "ISRG",
+      "name": "INTUITIVE SURGICAL",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.25,
+      "market_value": 102676222.76,
+      "shares": 102676222.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "ACN",
+      "name": "ACCENTURE PLC CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.25,
+      "market_value": 101297344.24,
+      "shares": 101297344.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "PM",
+      "name": "PHILIP MORRIS INTERNATIONAL",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.24,
+      "market_value": 99781144.8,
+      "shares": 99781144.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.24,
+      "market_value": 99444859.2,
+      "shares": 99444859.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "INTU",
+      "name": "INTUIT",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.24,
+      "market_value": 98554863.16,
+      "shares": 98554863.16,
+      "location": "United States"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "MARVELL TECHNOLOGY",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.24,
+      "market_value": 98265286.92,
+      "shares": 98265286.92,
+      "location": "United States"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "ORACLE",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.23,
+      "market_value": 95937486.12,
+      "shares": 95937486.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "MCK",
+      "name": "MCKESSON CORP",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.23,
+      "market_value": 93927706.86,
+      "shares": 93927706.86,
+      "location": "United States"
+    },
+    {
+      "ticker": "LMT",
+      "name": "LOCKHEED MARTIN",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.23,
+      "market_value": 93747206.52,
+      "shares": 93747206.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "PGR",
+      "name": "PROGRESSIVE",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.23,
+      "market_value": 93352364.38,
+      "shares": 93352364.38,
+      "location": "United States"
+    },
+    {
+      "ticker": "UBER",
+      "name": "UBER TECHNOLOGIES",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.21,
+      "market_value": 86398388.07,
+      "shares": 86398388.07,
+      "location": "United States"
+    },
+    {
+      "ticker": "UNP",
+      "name": "UNION PACIFIC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.21,
+      "market_value": 84410110.4,
+      "shares": 84410110.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "SCHW",
+      "name": "CHARLES SCHWAB",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.2,
+      "market_value": 80950575.62,
+      "shares": 80950575.62,
+      "location": "United States"
+    },
+    {
+      "ticker": "EXC",
+      "name": "EXELON CORP",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "weight": 0.19,
+      "market_value": 78972096.66,
+      "shares": 78972096.66,
+      "location": "United States"
+    },
+    {
+      "ticker": "PSX",
+      "name": "PHILLIPS 66",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.18,
+      "market_value": 73484388.48,
+      "shares": 73484388.48,
+      "location": "United States"
+    },
+    {
+      "ticker": "HCA",
+      "name": "HCA HEALTHCARE",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.18,
+      "market_value": 72429741.63,
+      "shares": 72429741.63,
+      "location": "United States"
+    },
+    {
+      "ticker": "DELL",
+      "name": "DELL TECHNOLOGIES INC CLASS C",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.17,
+      "market_value": 71615210.24,
+      "shares": 71615210.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "USB",
+      "name": "US BANCORP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.17,
+      "market_value": 71548029.63,
+      "shares": 71548029.63,
+      "location": "United States"
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SANDISK",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.17,
+      "market_value": 70813375.6,
+      "shares": 70813375.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "GM",
+      "name": "GENERAL MOTORS",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.17,
+      "market_value": 69284299.2,
+      "shares": 69284299.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "MA",
+      "name": "MASTERCARD CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.15,
+      "market_value": 63173784.24,
+      "shares": 63173784.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "SNOW",
+      "name": "SNOWFLAKE",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.15,
+      "market_value": 63170669.31,
+      "shares": 63170669.31,
+      "location": "United States"
+    },
+    {
+      "ticker": "FDX",
+      "name": "FEDEX CORP",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.15,
+      "market_value": 61068614.4,
+      "shares": 61068614.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "CVS",
+      "name": "CVS HEALTH",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.14,
+      "market_value": 59286057.82,
+      "shares": 59286057.82,
+      "location": "United States"
+    },
+    {
+      "ticker": "LITE",
+      "name": "LUMENTUM HOLDINGS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.14,
+      "market_value": 58456821.7,
+      "shares": 58456821.7,
+      "location": "United States"
+    },
+    {
+      "ticker": "BSX",
+      "name": "BOSTON SCIENTIFIC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.14,
+      "market_value": 57859274.5,
+      "shares": 57859274.5,
+      "location": "United States"
+    },
+    {
+      "ticker": "HWM",
+      "name": "HOWMET AEROSPACE",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.14,
+      "market_value": 57461680.41,
+      "shares": 57461680.41,
+      "location": "United States"
+    },
+    {
+      "ticker": "FTNT",
+      "name": "FORTINET",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.14,
+      "market_value": 55595891.12,
+      "shares": 55595891.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.13,
+      "market_value": 54777382.66,
+      "shares": 54777382.66,
+      "location": "United States"
+    },
+    {
+      "ticker": "COF",
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.13,
+      "market_value": 54632575.39,
+      "shares": 54632575.39,
+      "location": "United States"
+    },
+    {
+      "ticker": "CBOE",
+      "name": "CBOE GLOBAL MARKETS",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.13,
+      "market_value": 53807033.28,
+      "shares": 53807033.28,
+      "location": "United States"
+    },
+    {
+      "ticker": "AMGN",
+      "name": "AMGEN INC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.12,
+      "market_value": 49602516.32,
+      "shares": 49602516.32,
+      "location": "United States"
+    },
+    {
+      "ticker": "DG",
+      "name": "DOLLAR GENERAL CORP",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.12,
+      "market_value": 49521451.2,
+      "shares": 49521451.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "FIX",
+      "name": "COMFORT SYSTEMS USA",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.12,
+      "market_value": 48600367.04,
+      "shares": 48600367.04,
+      "location": "United States"
+    },
+    {
+      "ticker": "UTHR",
+      "name": "UNITED THERAPEUTICS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.12,
+      "market_value": 48304144.08,
+      "shares": 48304144.08,
+      "location": "United States"
+    },
+    {
+      "ticker": "NUE",
+      "name": "NUCOR",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.12,
+      "market_value": 48071302.5,
+      "shares": 48071302.5,
+      "location": "United States"
+    },
+    {
+      "ticker": "ANET",
+      "name": "ARISTA NETWORKS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.12,
+      "market_value": 47609207.29,
+      "shares": 47609207.29,
+      "location": "United States"
+    },
+    {
+      "ticker": "TXN",
+      "name": "TEXAS INSTRUMENT",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.12,
+      "market_value": 47365174.35,
+      "shares": 47365174.35,
+      "location": "United States"
+    },
+    {
+      "ticker": "NET",
+      "name": "CLOUDFLARE CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.11,
+      "market_value": 46640251.71,
+      "shares": 46640251.71,
+      "location": "United States"
+    },
+    {
+      "ticker": "HST",
+      "name": "HOST HOTELS & RESORTS REIT",
+      "sector": "Real Estate",
+      "asset_class": "Equity",
+      "weight": 0.11,
+      "market_value": 45896025.05,
+      "shares": 45896025.05,
+      "location": "United States"
+    },
+    {
+      "ticker": "NOC",
+      "name": "NORTHROP GRUMMAN CORP",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.11,
+      "market_value": 45817074.94,
+      "shares": 45817074.94,
+      "location": "United States"
+    },
+    {
+      "ticker": "WWD",
+      "name": "WOODWARD",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.11,
+      "market_value": 44940149.8,
+      "shares": 44940149.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "VRTX",
+      "name": "VERTEX PHARMACEUTICALS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.1,
+      "market_value": 42502591.56,
+      "shares": 42502591.56,
+      "location": "United States"
+    },
+    {
+      "ticker": "DHR",
+      "name": "DANAHER",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.1,
+      "market_value": 39828920.01,
+      "shares": 39828920.01,
+      "location": "United States"
+    },
+    {
+      "ticker": "NKE",
+      "name": "NIKE CLASS B",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.1,
+      "market_value": 39477954.36,
+      "shares": 39477954.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "ABT",
+      "name": "ABBOTT LABORATORIES",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.1,
+      "market_value": 39236002.27,
+      "shares": 39236002.27,
+      "location": "United States"
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "weight": 0.1,
+      "market_value": 39135957.06,
+      "shares": 39135957.06,
+      "location": "United States"
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.1,
+      "market_value": 38952924.92,
+      "shares": 38952924.92,
+      "location": "United States"
+    },
+    {
+      "ticker": "RBLX",
+      "name": "ROBLOX CLASS A",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 38654438.66,
+      "shares": 38654438.66,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRH",
+      "name": "CRH PUBLIC LIMITED PLC",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 37658738.62,
+      "shares": 37658738.62,
+      "location": "United States"
+    },
+    {
+      "ticker": "WDAY",
+      "name": "WORKDAY CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 37050044.5,
+      "shares": 37050044.5,
+      "location": "United States"
+    },
+    {
+      "ticker": "DDOG",
+      "name": "DATADOG INC CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 36766996.5,
+      "shares": 36766996.5,
+      "location": "United States"
+    },
+    {
+      "ticker": "CASY",
+      "name": "CASEYS GENERAL STORES",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 36671945.76,
+      "shares": 36671945.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "ATI",
+      "name": "ATI",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 36370881.4,
+      "shares": 36370881.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "MS",
+      "name": "MORGAN STANLEY",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 35918463.36,
+      "shares": 35918463.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "CFG",
+      "name": "CITIZENS FINANCIAL GROUP INC",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.09,
+      "market_value": 34947039.3,
+      "shares": 34947039.3,
+      "location": "United States"
+    },
+    {
+      "ticker": "FIVE",
+      "name": "FIVE BELOW",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.08,
+      "market_value": 33561194.58,
+      "shares": 33561194.58,
+      "location": "United States"
+    },
+    {
+      "ticker": "ABNB",
+      "name": "AIRBNB CLASS A",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.08,
+      "market_value": 32964723.36,
+      "shares": 32964723.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "VRT",
+      "name": "VERTIV HOLDINGS CLASS A",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.08,
+      "market_value": 32839392.18,
+      "shares": 32839392.18,
+      "location": "United States"
+    },
+    {
+      "ticker": "TEAM",
+      "name": "ATLASSIAN CORP CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.08,
+      "market_value": 31864533.75,
+      "shares": 31864533.75,
+      "location": "United States"
+    },
+    {
+      "ticker": "RCL",
+      "name": "ROYAL CARIBBEAN GROUP",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.08,
+      "market_value": 31426519.6,
+      "shares": 31426519.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "NBIX",
+      "name": "NEUROCRINE BIOSCIENCES",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.08,
+      "market_value": 31166492.76,
+      "shares": 31166492.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "CIEN",
+      "name": "CIENA",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.07,
+      "market_value": 30664132.38,
+      "shares": 30664132.38,
+      "location": "United States"
+    },
+    {
+      "ticker": "HPE",
+      "name": "HEWLETT PACKARD ENTERPRISE",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.07,
+      "market_value": 30497672.04,
+      "shares": 30497672.04,
+      "location": "United States"
+    },
+    {
+      "ticker": "CAH",
+      "name": "CARDINAL HEALTH",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.07,
+      "market_value": 30247634.1,
+      "shares": 30247634.1,
+      "location": "United States"
+    },
+    {
+      "ticker": "VICI",
+      "name": "VICI PPTYS INC",
+      "sector": "Real Estate",
+      "asset_class": "Equity",
+      "weight": 0.07,
+      "market_value": 27818415.52,
+      "shares": 27818415.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "STT",
+      "name": "STATE STREET",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.07,
+      "market_value": 27305931.38,
+      "shares": 27305931.38,
+      "location": "United States"
+    },
+    {
+      "ticker": "INSM",
+      "name": "INSMED",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.07,
+      "market_value": 26643862.56,
+      "shares": 26643862.56,
+      "location": "United States"
+    },
+    {
+      "ticker": "CTSH",
+      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CLA",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.06,
+      "market_value": 25977529.62,
+      "shares": 25977529.62,
+      "location": "United States"
+    },
+    {
+      "ticker": "ALAB",
+      "name": "ASTERA LABS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.06,
+      "market_value": 25252475.08,
+      "shares": 25252475.08,
+      "location": "United States"
+    },
+    {
+      "ticker": "COHR",
+      "name": "COHERENT",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.06,
+      "market_value": 25194278.2,
+      "shares": 25194278.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "BE",
+      "name": "BLOOM ENERGY CLASS A",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.06,
+      "market_value": 24315900.18,
+      "shares": 24315900.18,
+      "location": "United States"
+    },
+    {
+      "ticker": "PWR",
+      "name": "QUANTA SERVICES INC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.06,
+      "market_value": 23288446.6,
+      "shares": 23288446.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "OKTA",
+      "name": "OKTA CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.06,
+      "market_value": 22753797.88,
+      "shares": 22753797.88,
+      "location": "United States"
+    },
+    {
+      "ticker": "HOOD",
+      "name": "ROBINHOOD MARKETS CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 21948755.52,
+      "shares": 21948755.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "BMY",
+      "name": "BRISTOL MYERS SQUIBB",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 21527686.4,
+      "shares": 21527686.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "MDB",
+      "name": "MONGODB CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 21388497.68,
+      "shares": 21388497.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "RVMD",
+      "name": "REVOLUTION MEDICINES",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 21199289.02,
+      "shares": 21199289.02,
+      "location": "United States"
+    },
+    {
+      "ticker": "OMC",
+      "name": "OMNICOM GROUP INC",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 20108906.9,
+      "shares": 20108906.9,
+      "location": "United States"
+    },
+    {
+      "ticker": "CMI",
+      "name": "CUMMINS INC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 20065755.24,
+      "shares": 20065755.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "WM",
+      "name": "WASTE MANAGEMENT INC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 19787970.71,
+      "shares": 19787970.71,
+      "location": "United States"
+    },
+    {
+      "ticker": "TPR",
+      "name": "TAPESTRY",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 19734154.98,
+      "shares": 19734154.98,
+      "location": "United States"
+    },
+    {
+      "ticker": "MRK",
+      "name": "MERCK & CO",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.05,
+      "market_value": 18971644.72,
+      "shares": 18971644.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SOFI TECHNOLOGIES",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 18430531.63,
+      "shares": 18430531.63,
+      "location": "United States"
+    },
+    {
+      "ticker": "ADM",
+      "name": "ARCHER DANIELS MIDLAND",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 18249276.88,
+      "shares": 18249276.88,
+      "location": "United States"
+    },
+    {
+      "ticker": "TJX",
+      "name": "TJX",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 17634971.97,
+      "shares": 17634971.97,
+      "location": "United States"
+    },
+    {
+      "ticker": "TWLO",
+      "name": "TWILIO CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 17611604.85,
+      "shares": 17611604.85,
+      "location": "United States"
+    },
+    {
+      "ticker": "ADI",
+      "name": "ANALOG DEVICES",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 16947772.0,
+      "shares": 16947772.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "HALO",
+      "name": "HALOZYME THERAPEUTICS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 16519279.2,
+      "shares": 16519279.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "BIIB",
+      "name": "BIOGEN",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 16458867.4,
+      "shares": 16458867.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "ILMN",
+      "name": "ILLUMINA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 16129193.04,
+      "shares": 16129193.04,
+      "location": "United States"
+    },
+    {
+      "ticker": "BNY",
+      "name": "BANK OF NEW YORK MELLON CORP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 15851238.9,
+      "shares": 15851238.9,
+      "location": "United States"
+    },
+    {
+      "ticker": "DXCM",
+      "name": "DEXCOM INC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 15492787.05,
+      "shares": 15492787.05,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRDO",
+      "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 15081422.72,
+      "shares": 15081422.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "ZS",
+      "name": "ZSCALER",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.04,
+      "market_value": 14478367.95,
+      "shares": 14478367.95,
+      "location": "United States"
+    },
+    {
+      "ticker": "AEP",
+      "name": "AMERICAN ELECTRIC POWER INC",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 14314488.07,
+      "shares": 14314488.07,
+      "location": "United States"
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA HOLDINGS INC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 14148393.48,
+      "shares": 14148393.48,
+      "location": "United States"
+    },
+    {
+      "ticker": "ADSK",
+      "name": "AUTODESK",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13908561.72,
+      "shares": 13908561.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "DT",
+      "name": "DYNATRACE INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13795992.6,
+      "shares": 13795992.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "HUBS",
+      "name": "HUBSPOT",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13769493.75,
+      "shares": 13769493.75,
+      "location": "United States"
+    },
+    {
+      "ticker": "MTZ",
+      "name": "MASTEC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13669989.15,
+      "shares": 13669989.15,
+      "location": "United States"
+    },
+    {
+      "ticker": "CDNS",
+      "name": "CADENCE DESIGN SYSTEMS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13621854.02,
+      "shares": 13621854.02,
+      "location": "United States"
+    },
+    {
+      "ticker": "SYK",
+      "name": "STRYKER",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13603451.92,
+      "shares": 13603451.92,
+      "location": "United States"
+    },
+    {
+      "ticker": "LHX",
+      "name": "L3HARRIS TECHNOLOGIES",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13339889.97,
+      "shares": 13339889.97,
+      "location": "United States"
+    },
+    {
+      "ticker": "VEEV",
+      "name": "VEEVA SYSTEMS CLASS A",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 13263586.0,
+      "shares": 13263586.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "TGT",
+      "name": "TARGET CORP",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 12429647.66,
+      "shares": 12429647.66,
+      "location": "United States"
+    },
+    {
+      "ticker": "JCI",
+      "name": "JOHNSON CONTROLS INTERNATIONAL PLC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 12198050.28,
+      "shares": 12198050.28,
+      "location": "United States"
+    },
+    {
+      "ticker": "HUM",
+      "name": "HUMANA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 11804562.44,
+      "shares": 11804562.44,
+      "location": "United States"
+    },
+    {
+      "ticker": "NTRA",
+      "name": "NATERA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 11616074.21,
+      "shares": 11616074.21,
+      "location": "United States"
+    },
+    {
+      "ticker": "LEN",
+      "name": "LENNAR A CLASS A",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 11445751.59,
+      "shares": 11445751.59,
+      "location": "United States"
+    },
+    {
+      "ticker": "CACI",
+      "name": "CACI INTERNATIONAL INC CLASS A",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 11135222.16,
+      "shares": 11135222.16,
+      "location": "United States"
+    },
+    {
+      "ticker": "DASH",
+      "name": "DOORDASH CLASS A",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 10727466.8,
+      "shares": 10727466.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "ICE",
+      "name": "INTERCONTINENTAL EXCHANGE INC",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 10478790.92,
+      "shares": 10478790.92,
+      "location": "United States"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "SYNOPSYS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.03,
+      "market_value": 10285413.95,
+      "shares": 10285413.95,
+      "location": "United States"
+    },
+    {
+      "ticker": "HON",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 10117551.36,
+      "shares": 10117551.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "WFC",
+      "name": "WELLS FARGO",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9917126.12,
+      "shares": 9917126.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "SPGI",
+      "name": "S&P GLOBAL",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9830408.12,
+      "shares": 9830408.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "KEYS",
+      "name": "KEYSIGHT TECHNOLOGIES",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9799662.18,
+      "shares": 9799662.18,
+      "location": "United States"
+    },
+    {
+      "ticker": "FTAI",
+      "name": "FTAI AVIATION",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9789515.21,
+      "shares": 9789515.21,
+      "location": "United States"
+    },
+    {
+      "ticker": "EXPE",
+      "name": "EXPEDIA GROUP",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9663064.84,
+      "shares": 9663064.84,
+      "location": "United States"
+    },
+    {
+      "ticker": "MPWR",
+      "name": "MONOLITHIC POWER SYSTEMS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9598971.76,
+      "shares": 9598971.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "DLTR",
+      "name": "DOLLAR TREE INC",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9353231.16,
+      "shares": 9353231.16,
+      "location": "United States"
+    },
+    {
+      "ticker": "RKLB",
+      "name": "ROCKET LAB CORP",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9250747.2,
+      "shares": 9250747.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRS",
+      "name": "CARPENTER TECHNOLOGY",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9218221.86,
+      "shares": 9218221.86,
+      "location": "United States"
+    },
+    {
+      "ticker": "AZO",
+      "name": "AUTOZONE",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 9072491.49,
+      "shares": 9072491.49,
+      "location": "United States"
+    },
+    {
+      "ticker": "LDOS",
+      "name": "LEIDOS HOLDINGS",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 8867080.86,
+      "shares": 8867080.86,
+      "location": "United States"
+    },
+    {
+      "ticker": "ZM",
+      "name": "ZOOM COMMUNICATIONS CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 8371226.24,
+      "shares": 8371226.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "DVN",
+      "name": "DEVON ENERGY",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 8227850.4,
+      "shares": 8227850.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "DHI",
+      "name": "D R HORTON",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 7509308.8,
+      "shares": 7509308.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "FDXF",
+      "name": "FEDEX FREIGHT HOLDING COMPANY INC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 7445441.79,
+      "shares": 7445441.79,
+      "location": "United States"
+    },
+    {
+      "ticker": "MELI",
+      "name": "MERCADOLIBRE",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 7391740.24,
+      "shares": 7391740.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "DECK",
+      "name": "DECKERS OUTDOOR",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 7284615.66,
+      "shares": 7284615.66,
+      "location": "United States"
+    },
+    {
+      "ticker": "RDDT",
+      "name": "REDDIT CLASS A",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 7259439.44,
+      "shares": 7259439.44,
+      "location": "United States"
+    },
+    {
+      "ticker": "MSTR",
+      "name": "STRATEGY INC CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 6852407.1,
+      "shares": 6852407.1,
+      "location": "United States"
+    },
+    {
+      "ticker": "ON",
+      "name": "ON SEMICONDUCTOR CORP",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 6643143.36,
+      "shares": 6643143.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "THC",
+      "name": "TENET HEALTHCARE CORP",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 6465573.36,
+      "shares": 6465573.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "FIG",
+      "name": "FIGMA CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.02,
+      "market_value": 6204932.64,
+      "shares": 6204932.64,
+      "location": "United States"
+    },
+    {
+      "ticker": "CMG",
+      "name": "CHIPOTLE MEXICAN GRILL",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 6077412.72,
+      "shares": 6077412.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "CHRW",
+      "name": "CH ROBINSON WORLDWIDE",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 6041171.96,
+      "shares": 6041171.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "MRNA",
+      "name": "MODERNA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 6001571.36,
+      "shares": 6001571.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "RBRK",
+      "name": "RUBRIK CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 5697558.3,
+      "shares": 5697558.3,
+      "location": "United States"
+    },
+    {
+      "ticker": "ELV",
+      "name": "ELEVANCE HEALTH",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 5462219.02,
+      "shares": 5462219.02,
+      "location": "United States"
+    },
+    {
+      "ticker": "UPS",
+      "name": "UNITED PARCEL SERVICE INC CLASS B",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 5138631.12,
+      "shares": 5138631.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "FOXA",
+      "name": "FOX CLASS A",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 5054118.02,
+      "shares": 5054118.02,
+      "location": "United States"
+    },
+    {
+      "ticker": "TER",
+      "name": "TERADYNE",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 5050266.96,
+      "shares": 5050266.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "KHC",
+      "name": "KRAFT HEINZ",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 4874981.19,
+      "shares": 4874981.19,
+      "location": "United States"
+    },
+    {
+      "ticker": "ALNY",
+      "name": "ALNYLAM PHARMACEUTICALS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 4671442.4,
+      "shares": 4671442.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "CVNA",
+      "name": "CARVANA CLASS A",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 4379649.6,
+      "shares": 4379649.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "ODFL",
+      "name": "OLD DOMINION FREIGHT LINE",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.01,
+      "market_value": 4001411.34,
+      "shares": 4001411.34,
+      "location": "United States"
+    },
+    {
+      "ticker": "ADP",
+      "name": "AUTOMATIC DATA PROCESSING",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 121383.4,
+      "shares": 121383.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "AU",
+      "name": "ANGLOGOLD ASHANTI PLC",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 62745.3,
+      "shares": 62745.3,
+      "location": "South Africa"
+    },
+    {
+      "ticker": "TIGO",
+      "name": "MILLICOM INTERNATIONAL CELLULAR",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 20021.4,
+      "shares": 20021.4,
+      "location": "Sweden"
+    },
+    {
+      "ticker": "AA",
+      "name": "ALCOA CORP",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 21223.8,
+      "shares": 21223.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "CF",
+      "name": "CF INDUSTRIES HOLDINGS INC",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 21510.0,
+      "shares": 21510.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "MPC",
+      "name": "MARATHON PETROLEUM",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 15111.6,
+      "shares": 15111.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "EIX",
+      "name": "EDISON INTERNATIONAL",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 16263.68,
+      "shares": 16263.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "OXY",
+      "name": "OCCIDENTAL PETROLEUM CORP",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 10400.64,
+      "shares": 10400.64,
+      "location": "United States"
+    },
+    {
+      "ticker": "LVS",
+      "name": "LAS VEGAS SANDS",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 10534.4,
+      "shares": 10534.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "HII",
+      "name": "HUNTINGTON INGALLS INDUSTRIES",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 10961.28,
+      "shares": 10961.28,
+      "location": "United States"
+    },
+    {
+      "ticker": "ALB",
+      "name": "ALBEMARLE CORP",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 11195.55,
+      "shares": 11195.55,
+      "location": "United States"
+    },
+    {
+      "ticker": "INCY",
+      "name": "INCYTE CORP",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 11772.48,
+      "shares": 11772.48,
+      "location": "United States"
+    },
+    {
+      "ticker": "DINO",
+      "name": "HF SINCLAIR",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 12509.28,
+      "shares": 12509.28,
+      "location": "United States"
+    },
+    {
+      "ticker": "ORLY",
+      "name": "OREILLY AUTOMOTIVE INC",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 12708.96,
+      "shares": 12708.96,
+      "location": "United States"
+    },
+    {
+      "ticker": "EXEL",
+      "name": "EXELIXIS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 12981.12,
+      "shares": 12981.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "AMG",
+      "name": "AFFILIATED MANAGERS GROUP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 13520.88,
+      "shares": 13520.88,
+      "location": "United States"
+    },
+    {
+      "ticker": "PEN",
+      "name": "PENUMBRA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 13547.94,
+      "shares": 13547.94,
+      "location": "United States"
+    },
+    {
+      "ticker": "RKT",
+      "name": "ROCKET COMPANIES INC CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 6536.04,
+      "shares": 6536.04,
+      "location": "United States"
+    },
+    {
+      "ticker": "RBC",
+      "name": "RBC BEARINGS",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 6847.82,
+      "shares": 6847.82,
+      "location": "United States"
+    },
+    {
+      "ticker": "PCAR",
+      "name": "PACCAR INC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 7697.9,
+      "shares": 7697.9,
+      "location": "United States"
+    },
+    {
+      "ticker": "IONS",
+      "name": "IONIS PHARMACEUTICALS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 7698.24,
+      "shares": 7698.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "LNG",
+      "name": "CHENIERE ENERGY",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 8541.12,
+      "shares": 8541.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "ZBH",
+      "name": "ZIMMER BIOMET HOLDINGS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 8834.4,
+      "shares": 8834.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "APA",
+      "name": "APA",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 8851.2,
+      "shares": 8851.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "JAZZ",
+      "name": "JAZZ PHARMACEUTICALS PLC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 8865.0,
+      "shares": 8865.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "UHS",
+      "name": "UNIVERSAL HEALTH SERVICES CLASS B",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 9262.08,
+      "shares": 9262.08,
+      "location": "United States"
+    },
+    {
+      "ticker": "OHI",
+      "name": "OMEGA HEALTHCARE INVESTORS REIT",
+      "sector": "Real Estate",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 9280.6,
+      "shares": 9280.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "PNC",
+      "name": "PNC FINANCIAL SERVICES GROUP",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 9353.4,
+      "shares": 9353.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "DGX",
+      "name": "QUEST DIAGNOSTICS INC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 9478.44,
+      "shares": 9478.44,
+      "location": "United States"
+    },
+    {
+      "ticker": "CELH",
+      "name": "CELSIUS HOLDINGS",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 9516.15,
+      "shares": 9516.15,
+      "location": "United States"
+    },
+    {
+      "ticker": "VIRT",
+      "name": "VIRTU FINANCIAL INC CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 9623.04,
+      "shares": 9623.04,
+      "location": "United States"
+    },
+    {
+      "ticker": "MOH",
+      "name": "MOLINA HEALTHCARE",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 9738.24,
+      "shares": 9738.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "YUM",
+      "name": "YUM BRANDS",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 10018.2,
+      "shares": 10018.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "MO",
+      "name": "ALTRIA GROUP",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 10149.48,
+      "shares": 10149.48,
+      "location": "United States"
+    },
+    {
+      "ticker": "M",
+      "name": "MACYS",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 2197.8,
+      "shares": 2197.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "AXP",
+      "name": "AMERICAN EXPRESS",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 2531.2,
+      "shares": 2531.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG ENERGY INC",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 3002.56,
+      "shares": 3002.56,
+      "location": "United States"
+    },
+    {
+      "ticker": "DVA",
+      "name": "DAVITA INC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 3947.76,
+      "shares": 3947.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "SOLS",
+      "name": "SOLSTICE ADVANCED MATERIALS INC",
+      "sector": "Materials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 3967.38,
+      "shares": 3967.38,
+      "location": "United States"
+    },
+    {
+      "ticker": "NU",
+      "name": "NU HOLDINGS CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 4066.65,
+      "shares": 4066.65,
+      "location": "Brazil"
+    },
+    {
+      "ticker": "MNST",
+      "name": "MONSTER BEVERAGE",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 4088.64,
+      "shares": 4088.64,
+      "location": "United States"
+    },
+    {
+      "ticker": "NTNX",
+      "name": "NUTANIX CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 4185.0,
+      "shares": 4185.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "MET",
+      "name": "METLIFE",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 4447.08,
+      "shares": 4447.08,
+      "location": "United States"
+    },
+    {
+      "ticker": "BURL",
+      "name": "BURLINGTON STORES",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 5062.0,
+      "shares": 5062.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "DAR",
+      "name": "DARLING INGREDIENTS",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 5280.12,
+      "shares": 5280.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "KR",
+      "name": "KROGER",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 5826.24,
+      "shares": 5826.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "MRP",
+      "name": "MILLROSE PROPERTIES INC CLASS A",
+      "sector": "Real Estate",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 104.52,
+      "shares": 104.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "CPNG",
+      "name": "COUPANG CLASS A",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "weight": 0.0,
+      "market_value": 734.85,
+      "shares": 734.85,
+      "location": "United States"
+    }
+  ]
+}

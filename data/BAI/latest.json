@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-25",
-  "run_date": "2026-11-27",
+  "date": "2026-11-27",
+  "run_date": "2026-12-01",
   "ticker": "BAI",
-  "count": 46,
+  "count": 47,
   "holdings": [
     {
       "ticker": "AVGO",
       "name": "BROADCOM INC",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 6.16,
-      "market_value": 633443580.98,
-      "shares": 633443580.98,
+      "weight": 6.07,
+      "market_value": 657614066.62,
+      "shares": 657614066.62,
       "location": "United States"
     },
     {
@@ -19,9 +19,9 @@
       "name": "ADVANCED MICRO DEVICES",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 5.79,
-      "market_value": 595316719.67,
-      "shares": 595316719.67,
+      "weight": 5.75,
+      "market_value": 622455878.06,
+      "shares": 622455878.06,
       "location": "United States"
     },
     {
@@ -29,29 +29,29 @@
       "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 5.54,
-      "market_value": 570115919.0,
-      "shares": 570115919.0,
+      "weight": 5.44,
+      "market_value": 588434769.0,
+      "shares": 588434769.0,
       "location": "Taiwan"
-    },
-    {
-      "ticker": "MU",
-      "name": "MICRON TECHNOLOGY",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "weight": 4.82,
-      "market_value": 495945271.25,
-      "shares": 495945271.25,
-      "location": "United States"
     },
     {
       "ticker": "ANT",
       "name": "ANTHROPIC CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 4.75,
-      "market_value": 488960720.44,
-      "shares": 488960720.44,
+      "weight": 5.01,
+      "market_value": 542646587.68,
+      "shares": 542646587.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 4.93,
+      "market_value": 533641236.15,
+      "shares": 533641236.15,
       "location": "United States"
     },
     {
@@ -59,9 +59,9 @@
       "name": "SPACE EXPLORATION TECHNOLOGIES COR",
       "sector": "Communication",
       "asset_class": "Equity",
-      "weight": 4.29,
-      "market_value": 441261000.0,
-      "shares": 441261000.0,
+      "weight": 4.27,
+      "market_value": 462555375.0,
+      "shares": 462555375.0,
       "location": "United States"
     },
     {
@@ -69,9 +69,9 @@
       "name": "SNOWFLAKE",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 3.43,
-      "market_value": 352601429.16,
-      "shares": 352601429.16,
+      "weight": 3.36,
+      "market_value": 363888573.37,
+      "shares": 363888573.37,
       "location": "United States"
     },
     {
@@ -79,9 +79,9 @@
       "name": "MICROSOFT",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 3.38,
-      "market_value": 347886064.89,
-      "shares": 347886064.89,
+      "weight": 3.23,
+      "market_value": 349959478.05,
+      "shares": 349959478.05,
       "location": "United States"
     },
     {
@@ -89,9 +89,9 @@
       "name": "AMAZON.COM INC",
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
-      "weight": 3.09,
-      "market_value": 318240527.1,
-      "shares": 318240527.1,
+      "weight": 3.06,
+      "market_value": 330856616.4,
+      "shares": 330856616.4,
       "location": "United States"
     },
     {
@@ -99,9 +99,9 @@
       "name": "NVIDIA",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 3.05,
-      "market_value": 313306050.0,
-      "shares": 313306050.0,
+      "weight": 2.92,
+      "market_value": 315803265.0,
+      "shares": 315803265.0,
       "location": "United States"
     },
     {
@@ -109,9 +109,9 @@
       "name": "ARISTA NETWORKS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 2.7,
-      "market_value": 277873347.47,
-      "shares": 277873347.47,
+      "weight": 2.73,
+      "market_value": 296071772.69,
+      "shares": 296071772.69,
       "location": "United States"
     },
     {
@@ -119,9 +119,9 @@
       "name": "LAM RESEARCH",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 2.61,
-      "market_value": 267984394.86,
-      "shares": 267984394.86,
+      "weight": 2.58,
+      "market_value": 279108767.34,
+      "shares": 279108767.34,
       "location": "United States"
     },
     {
@@ -129,9 +129,9 @@
       "name": "CROWDSTRIKE HOLDINGS CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 2.55,
-      "market_value": 261822997.8,
-      "shares": 261822997.8,
+      "weight": 2.51,
+      "market_value": 271705471.2,
+      "shares": 271705471.2,
       "location": "United States"
     },
     {
@@ -139,9 +139,9 @@
       "name": "PALO ALTO NETWORKS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 2.34,
-      "market_value": 240200759.84,
-      "shares": 240200759.84,
+      "weight": 2.29,
+      "market_value": 247363482.56,
+      "shares": 247363482.56,
       "location": "United States"
     },
     {
@@ -149,9 +149,9 @@
       "name": "WESTERN DIGITAL CORP",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 2.18,
-      "market_value": 224304270.7,
-      "shares": 224304270.7,
+      "weight": 2.22,
+      "market_value": 240490073.46,
+      "shares": 240490073.46,
       "location": "United States"
     },
     {
@@ -159,9 +159,9 @@
       "name": "MARVELL TECHNOLOGY",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 2.15,
-      "market_value": 221077530.81,
-      "shares": 221077530.81,
+      "weight": 2.19,
+      "market_value": 237304179.18,
+      "shares": 237304179.18,
       "location": "United States"
     },
     {
@@ -169,9 +169,9 @@
       "name": "OKTA CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 1.72,
-      "market_value": 176414976.49,
-      "shares": 176414976.49,
+      "weight": 1.68,
+      "market_value": 181389954.02,
+      "shares": 181389954.02,
       "location": "United States"
     },
     {
@@ -180,8 +180,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "weight": 1.59,
-      "market_value": 163307763.86,
-      "shares": 163307763.86,
+      "market_value": 171839600.0,
+      "shares": 171839600.0,
       "location": "United States"
     },
     {
@@ -189,9 +189,9 @@
       "name": "LUMENTUM HOLDINGS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 1.5,
-      "market_value": 154214615.88,
-      "shares": 154214615.88,
+      "weight": 1.54,
+      "market_value": 166527063.18,
+      "shares": 166527063.18,
       "location": "United States"
     },
     {
@@ -200,18 +200,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "weight": 1.44,
-      "market_value": 148609003.92,
-      "shares": 148609003.92,
-      "location": "United States"
-    },
-    {
-      "ticker": "CRWV",
-      "name": "COREWEAVE CLASS A",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "weight": 1.29,
-      "market_value": 132872676.75,
-      "shares": 132872676.75,
+      "market_value": 155751809.4,
+      "shares": 155751809.4,
       "location": "United States"
     },
     {
@@ -219,9 +209,19 @@
       "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 1.26,
-      "market_value": 129996106.95,
-      "shares": 129996106.95,
+      "weight": 1.3,
+      "market_value": 140677466.93,
+      "shares": 140677466.93,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRWV",
+      "name": "COREWEAVE CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.27,
+      "market_value": 137804291.25,
+      "shares": 137804291.25,
       "location": "United States"
     },
     {
@@ -229,9 +229,9 @@
       "name": "FLEX LTD",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 1.21,
-      "market_value": 124466058.81,
-      "shares": 124466058.81,
+      "weight": 1.19,
+      "market_value": 129168480.19,
+      "shares": 129168480.19,
       "location": "United States"
     },
     {
@@ -240,18 +240,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "weight": 1.14,
-      "market_value": 117531389.69,
-      "shares": 117531389.69,
-      "location": "United States"
-    },
-    {
-      "ticker": "AKAM",
-      "name": "AKAMAI TECHNOLOGIES INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "weight": 1.14,
-      "market_value": 117231216.96,
-      "shares": 117231216.96,
+      "market_value": 123853529.8,
+      "shares": 123853529.8,
       "location": "United States"
     },
     {
@@ -259,19 +249,19 @@
       "name": "BLOOM ENERGY CLASS A",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "weight": 1.13,
-      "market_value": 115895359.59,
-      "shares": 115895359.59,
+      "weight": 1.14,
+      "market_value": 123574213.62,
+      "shares": 123574213.62,
       "location": "United States"
     },
     {
-      "ticker": "ESTC",
-      "name": "ELASTIC",
+      "ticker": "AKAM",
+      "name": "AKAMAI TECHNOLOGIES",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 1.1,
-      "market_value": 112948106.7,
-      "shares": 112948106.7,
+      "weight": 1.11,
+      "market_value": 119822838.72,
+      "shares": 119822838.72,
       "location": "United States"
     },
     {
@@ -279,19 +269,9 @@
       "name": "BLK CSH FND TREASURY SL AGENCY",
       "sector": "Cash and/or Derivatives",
       "asset_class": "Money Market",
-      "weight": 1.06,
-      "market_value": 109300000.0,
-      "shares": 109300000.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "ENTG",
-      "name": "ENTEGRIS INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "weight": 1.06,
-      "market_value": 109273807.17,
-      "shares": 109273807.17,
+      "weight": 1.08,
+      "market_value": 117190000.0,
+      "shares": 117190000.0,
       "location": "United States"
     },
     {
@@ -299,10 +279,30 @@
       "name": "TOWER SEMICONDUCTOR",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 1.06,
-      "market_value": 108602184.42,
-      "shares": 108602184.42,
+      "weight": 1.07,
+      "market_value": 115872660.87,
+      "shares": 115872660.87,
       "location": "Israel"
+    },
+    {
+      "ticker": "ENTG",
+      "name": "ENTEGRIS INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.07,
+      "market_value": 115760263.59,
+      "shares": 115760263.59,
+      "location": "United States"
+    },
+    {
+      "ticker": "ESTC",
+      "name": "ELASTIC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 1.06,
+      "market_value": 114772925.4,
+      "shares": 114772925.4,
+      "location": "United States"
     },
     {
       "ticker": "CLS",
@@ -310,8 +310,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "weight": 1.01,
-      "market_value": 103421316.35,
-      "shares": 103421316.35,
+      "market_value": 109504289.32,
+      "shares": 109504289.32,
       "location": "Canada"
     },
     {
@@ -319,9 +319,9 @@
       "name": "SUPER MICRO COMPUTER INC",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 0.97,
-      "market_value": 99922464.18,
-      "shares": 99922464.18,
+      "weight": 0.94,
+      "market_value": 101851469.28,
+      "shares": 101851469.28,
       "location": "United States"
     },
     {
@@ -329,9 +329,9 @@
       "name": "ONTO INNOVATION",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 0.9,
-      "market_value": 92417694.6,
-      "shares": 92417694.6,
+      "weight": 0.88,
+      "market_value": 95783706.48,
+      "shares": 95783706.48,
       "location": "United States"
     },
     {
@@ -340,8 +340,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "weight": 0.8,
-      "market_value": 82589882.4,
-      "shares": 82589882.4,
+      "market_value": 86522595.12,
+      "shares": 86522595.12,
       "location": "United States"
     },
     {
@@ -349,9 +349,9 @@
       "name": "IQVIA HOLDINGS INC",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "weight": 0.69,
-      "market_value": 71455693.76,
-      "shares": 71455693.76,
+      "weight": 0.66,
+      "market_value": 70963425.72,
+      "shares": 70963425.72,
       "location": "United States"
     },
     {
@@ -359,9 +359,19 @@
       "name": "OPENAI SERIES C PREF EQ Prvt",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 0.66,
+      "weight": 0.63,
       "market_value": 67802497.89,
       "shares": 67802497.89,
+      "location": "United States"
+    },
+    {
+      "ticker": "MPWR",
+      "name": "MONOLITHIC POWER SYSTEMS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.6,
+      "market_value": 65333222.92,
+      "shares": 65333222.92,
       "location": "United States"
     },
     {
@@ -369,39 +379,9 @@
       "name": "WORKDAY CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 0.6,
-      "market_value": 61995936.08,
-      "shares": 61995936.08,
-      "location": "United States"
-    },
-    {
-      "ticker": "MPWR",
-      "name": "MONOLITHIC POWER SYSTEMS INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "weight": 0.6,
-      "market_value": 61697860.98,
-      "shares": 61697860.98,
-      "location": "United States"
-    },
-    {
-      "ticker": "TWLO",
-      "name": "TWILIO CLASS A",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "weight": 0.56,
-      "market_value": 57218407.89,
-      "shares": 57218407.89,
-      "location": "United States"
-    },
-    {
-      "ticker": "TWST",
-      "name": "TWIST BIOSCIENCE",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "weight": 0.53,
-      "market_value": 54542172.51,
-      "shares": 54542172.51,
+      "weight": 0.58,
+      "market_value": 62507873.26,
+      "shares": 62507873.26,
       "location": "United States"
     },
     {
@@ -409,40 +389,70 @@
       "name": "SANDISK",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "weight": 0.5,
-      "market_value": 51497408.78,
-      "shares": 51497408.78,
+      "weight": 0.55,
+      "market_value": 59717685.28,
+      "shares": 59717685.28,
       "location": "United States"
     },
     {
-      "ticker": "TEM",
-      "name": "TEMPUS AI CLASS A",
+      "ticker": "TWLO",
+      "name": "TWILIO CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "weight": 0.54,
+      "market_value": 58743894.51,
+      "shares": 58743894.51,
+      "location": "United States"
+    },
+    {
+      "ticker": "TWST",
+      "name": "TWIST BIOSCIENCE",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "weight": 0.3,
-      "market_value": 31092757.92,
-      "shares": 31092757.92,
+      "weight": 0.51,
+      "market_value": 55455666.84,
+      "shares": 55455666.84,
       "location": "United States"
-    },
-    {
-      "ticker": "JPY",
-      "name": "JPY CASH",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Cash",
-      "weight": 0.03,
-      "market_value": 3524819.63,
-      "shares": 3524819.63,
-      "location": "Japan"
     },
     {
       "ticker": "TWD",
       "name": "TWD CASH",
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
-      "weight": 0.0,
-      "market_value": 294641.22,
-      "shares": 294641.22,
+      "weight": 0.3,
+      "market_value": 32707545.53,
+      "shares": 32707545.53,
       "location": "Taiwan"
+    },
+    {
+      "ticker": "TEM",
+      "name": "TEMPUS AI CLASS A",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "weight": 0.29,
+      "market_value": 31757327.28,
+      "shares": 31757327.28,
+      "location": "United States"
+    },
+    {
+      "ticker": "KRW",
+      "name": "KRW CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "weight": 0.06,
+      "market_value": 6304361.45,
+      "shares": 6304361.45,
+      "location": "Korea (South)"
+    },
+    {
+      "ticker": "JPY",
+      "name": "JPY CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "weight": 0.02,
+      "market_value": 1676806.13,
+      "shares": 1676806.13,
+      "location": "Japan"
     },
     {
       "ticker": "AUD",
@@ -450,8 +460,8 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
       "weight": 0.0,
-      "market_value": 25.92,
-      "shares": 25.92,
+      "market_value": 26.16,
+      "shares": 26.16,
       "location": "Australia"
     },
     {
@@ -459,9 +469,9 @@
       "name": "USD CASH",
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
-      "weight": -0.43,
-      "market_value": -44311048.8,
-      "shares": -44311048.8,
+      "weight": -0.46,
+      "market_value": -49552257.09,
+      "shares": -49552257.09,
       "location": "United States"
     }
   ]

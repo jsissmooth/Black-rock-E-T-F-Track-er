@@ -1,94 +1,34 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-27",
   "ticker": "BAI",
-  "added": [],
-  "removed": [
+  "added": [
     {
       "ticker": "KRW",
       "name": "KRW CASH",
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
-      "weight": 0.03,
-      "market_value": 3381470.31,
-      "shares": 3381470.31,
+      "weight": 0.06,
+      "market_value": 6304361.45,
+      "shares": 6304361.45,
       "location": "Korea (South)"
     }
   ],
+  "removed": [],
   "changed": [
     {
-      "ticker": "AUD",
-      "changes": {
-        "market_value": {
-          "from": 26.14,
-          "to": 25.92
-        },
-        "shares": {
-          "from": 26.14,
-          "to": 25.92
-        }
-      }
-    },
-    {
-      "ticker": "TSEM",
+      "ticker": "JPY",
       "changes": {
         "weight": {
-          "from": 1.05,
-          "to": 1.06
+          "from": 0.03,
+          "to": 0.02
         },
         "market_value": {
-          "from": 112970481.61,
-          "to": 108602184.42
+          "from": 3524819.63,
+          "to": 1676806.13
         },
         "shares": {
-          "from": 112970481.61,
-          "to": 108602184.42
-        }
-      }
-    },
-    {
-      "ticker": "LRCX",
-      "changes": {
-        "weight": {
-          "from": 2.71,
-          "to": 2.61
-        },
-        "market_value": {
-          "from": 291397641.6,
-          "to": 267984394.86
-        },
-        "shares": {
-          "from": 291397641.6,
-          "to": 267984394.86
-        }
-      }
-    },
-    {
-      "ticker": "LITE",
-      "changes": {
-        "market_value": {
-          "from": 161678050.72,
-          "to": 154214615.88
-        },
-        "shares": {
-          "from": 161678050.72,
-          "to": 154214615.88
-        }
-      }
-    },
-    {
-      "ticker": "IQV",
-      "changes": {
-        "weight": {
-          "from": 0.68,
-          "to": 0.69
-        },
-        "market_value": {
-          "from": 73543574.28,
-          "to": 71455693.76
-        },
-        "shares": {
-          "from": 73543574.28,
-          "to": 71455693.76
+          "from": 3524819.63,
+          "to": 1676806.13
         }
       }
     },
@@ -96,182 +36,16 @@
       "ticker": "ONTO",
       "changes": {
         "weight": {
-          "from": 0.89,
-          "to": 0.9
+          "from": 0.9,
+          "to": 0.88
         },
         "market_value": {
-          "from": 95513230.56,
-          "to": 92417694.6
+          "from": 92417694.6,
+          "to": 95783706.48
         },
         "shares": {
-          "from": 95513230.56,
-          "to": 92417694.6
-        }
-      }
-    },
-    {
-      "ticker": "WDC",
-      "changes": {
-        "weight": {
-          "from": 2.15,
-          "to": 2.18
-        },
-        "market_value": {
-          "from": 231294341.3,
-          "to": 224304270.7
-        },
-        "shares": {
-          "from": 231294341.3,
-          "to": 224304270.7
-        }
-      }
-    },
-    {
-      "ticker": "OKTA",
-      "changes": {
-        "weight": {
-          "from": 1.65,
-          "to": 1.72
-        },
-        "market_value": {
-          "from": 177674214.12,
-          "to": 176414976.49
-        },
-        "shares": {
-          "from": 177674214.12,
-          "to": 176414976.49
-        }
-      }
-    },
-    {
-      "ticker": "TWD",
-      "changes": {
-        "weight": {
-          "from": 0.25,
-          "to": 0.0
-        },
-        "market_value": {
-          "from": 26641435.04,
-          "to": 294641.22
-        },
-        "shares": {
-          "from": 26641435.04,
-          "to": 294641.22
-        }
-      }
-    },
-    {
-      "ticker": "CRDO",
-      "changes": {
-        "weight": {
-          "from": 1.24,
-          "to": 1.26
-        },
-        "market_value": {
-          "from": 132909880.54,
-          "to": 129996106.95
-        },
-        "shares": {
-          "from": 132909880.54,
-          "to": 129996106.95
-        }
-      }
-    },
-    {
-      "ticker": "WDAY",
-      "changes": {
-        "weight": {
-          "from": 0.59,
-          "to": 0.6
-        },
-        "market_value": {
-          "from": 63145955.14,
-          "to": 61995936.08
-        },
-        "shares": {
-          "from": 63145955.14,
-          "to": 61995936.08
-        }
-      }
-    },
-    {
-      "ticker": "ESTC",
-      "changes": {
-        "weight": {
-          "from": 1.07,
-          "to": 1.1
-        },
-        "market_value": {
-          "from": 114575320.47,
-          "to": 112948106.7
-        },
-        "shares": {
-          "from": 114575320.47,
-          "to": 112948106.7
-        }
-      }
-    },
-    {
-      "ticker": "INTC",
-      "changes": {
-        "weight": {
-          "from": 1.13,
-          "to": 1.14
-        },
-        "market_value": {
-          "from": 121275414.0,
-          "to": 117531389.69
-        },
-        "shares": {
-          "from": 121275414.0,
-          "to": 117531389.69
-        }
-      }
-    },
-    {
-      "ticker": "ANET",
-      "changes": {
-        "weight": {
-          "from": 2.73,
-          "to": 2.7
-        },
-        "market_value": {
-          "from": 292944638.0,
-          "to": 277873347.47
-        },
-        "shares": {
-          "from": 292944638.0,
-          "to": 277873347.47
-        }
-      }
-    },
-    {
-      "ticker": "MRVL",
-      "changes": {
-        "weight": {
-          "from": 2.12,
-          "to": 2.15
-        },
-        "market_value": {
-          "from": 227850426.17,
-          "to": 221077530.81
-        },
-        "shares": {
-          "from": 227850426.17,
-          "to": 221077530.81
-        }
-      }
-    },
-    {
-      "ticker": "NET",
-      "changes": {
-        "market_value": {
-          "from": 85904306.64,
-          "to": 82589882.4
-        },
-        "shares": {
-          "from": 85904306.64,
-          "to": 82589882.4
+          "from": 92417694.6,
+          "to": 95783706.48
         }
       }
     },
@@ -279,336 +53,16 @@
       "ticker": "AMZN",
       "changes": {
         "weight": {
-          "from": 3.13,
-          "to": 3.09
+          "from": 3.09,
+          "to": 3.06
         },
         "market_value": {
-          "from": 336870222.5,
-          "to": 318240527.1
+          "from": 318240527.1,
+          "to": 330856616.4
         },
         "shares": {
-          "from": 336870222.5,
-          "to": 318240527.1
-        }
-      }
-    },
-    {
-      "ticker": "SPCX",
-      "changes": {
-        "weight": {
-          "from": 4.16,
-          "to": 4.29
-        },
-        "market_value": {
-          "from": 446764897.48,
-          "to": 441261000.0
-        },
-        "shares": {
-          "from": 446764897.48,
-          "to": 441261000.0
-        }
-      }
-    },
-    {
-      "ticker": "FLEX",
-      "changes": {
-        "weight": {
-          "from": 1.17,
-          "to": 1.21
-        },
-        "market_value": {
-          "from": 126154345.24,
-          "to": 124466058.81
-        },
-        "shares": {
-          "from": 126154345.24,
-          "to": 124466058.81
-        }
-      }
-    },
-    {
-      "ticker": "TWST",
-      "changes": {
-        "weight": {
-          "from": 0.52,
-          "to": 0.53
-        },
-        "market_value": {
-          "from": 56355090.32,
-          "to": 54542172.51
-        },
-        "shares": {
-          "from": 56355090.32,
-          "to": 54542172.51
-        }
-      }
-    },
-    {
-      "ticker": "JPY",
-      "changes": {
-        "market_value": {
-          "from": 3525927.4,
-          "to": 3524819.63
-        },
-        "shares": {
-          "from": 3525927.4,
-          "to": 3524819.63
-        }
-      }
-    },
-    {
-      "ticker": "USD",
-      "changes": {
-        "weight": {
-          "from": -0.73,
-          "to": -0.43
-        },
-        "market_value": {
-          "from": -78482332.38,
-          "to": -44311048.8
-        },
-        "shares": {
-          "from": -78482332.38,
-          "to": -44311048.8
-        }
-      }
-    },
-    {
-      "ticker": "AVGO",
-      "changes": {
-        "weight": {
-          "from": 6.05,
-          "to": 6.16
-        },
-        "market_value": {
-          "from": 650126560.2,
-          "to": 633443580.98
-        },
-        "shares": {
-          "from": 650126560.2,
-          "to": 633443580.98
-        }
-      }
-    },
-    {
-      "ticker": "SNOW",
-      "changes": {
-        "weight": {
-          "from": 3.41,
-          "to": 3.43
-        },
-        "market_value": {
-          "from": 366174546.41,
-          "to": 352601429.16
-        },
-        "shares": {
-          "from": 366174546.41,
-          "to": 352601429.16
-        }
-      }
-    },
-    {
-      "ticker": "OPNAI",
-      "changes": {
-        "weight": {
-          "from": 0.63,
-          "to": 0.66
-        }
-      }
-    },
-    {
-      "ticker": "ENTG",
-      "changes": {
-        "weight": {
-          "from": 1.04,
-          "to": 1.06
-        },
-        "market_value": {
-          "from": 111597213.42,
-          "to": 109273807.17
-        },
-        "shares": {
-          "from": 111597213.42,
-          "to": 109273807.17
-        }
-      }
-    },
-    {
-      "ticker": "TWLO",
-      "changes": {
-        "weight": {
-          "from": 0.55,
-          "to": 0.56
-        },
-        "market_value": {
-          "from": 58626547.83,
-          "to": 57218407.89
-        },
-        "shares": {
-          "from": 58626547.83,
-          "to": 57218407.89
-        }
-      }
-    },
-    {
-      "ticker": "MTSI",
-      "changes": {
-        "weight": {
-          "from": 1.42,
-          "to": 1.44
-        },
-        "market_value": {
-          "from": 152591639.2,
-          "to": 148609003.92
-        },
-        "shares": {
-          "from": 152591639.2,
-          "to": 148609003.92
-        }
-      }
-    },
-    {
-      "ticker": "CLS",
-      "changes": {
-        "market_value": {
-          "from": 108647729.44,
-          "to": 103421316.35
-        },
-        "shares": {
-          "from": 108647729.44,
-          "to": 103421316.35
-        }
-      }
-    },
-    {
-      "ticker": "ANT",
-      "changes": {
-        "weight": {
-          "from": 4.62,
-          "to": 4.75
-        },
-        "market_value": {
-          "from": 496119225.06,
-          "to": 488960720.44
-        },
-        "shares": {
-          "from": 496119225.06,
-          "to": 488960720.44
-        }
-      }
-    },
-    {
-      "ticker": "BE",
-      "changes": {
-        "market_value": {
-          "from": 121589223.75,
-          "to": 115895359.59
-        },
-        "shares": {
-          "from": 121589223.75,
-          "to": 115895359.59
-        }
-      }
-    },
-    {
-      "ticker": "MPWR",
-      "changes": {
-        "weight": {
-          "from": 0.59,
-          "to": 0.6
-        },
-        "market_value": {
-          "from": 62952323.04,
-          "to": 61697860.98
-        },
-        "shares": {
-          "from": 62952323.04,
-          "to": 61697860.98
-        }
-      }
-    },
-    {
-      "ticker": "TSLA",
-      "changes": {
-        "weight": {
-          "from": 1.58,
-          "to": 1.59
-        },
-        "market_value": {
-          "from": 169498855.64,
-          "to": 163307763.86
-        },
-        "shares": {
-          "from": 169498855.64,
-          "to": 163307763.86
-        }
-      }
-    },
-    {
-      "ticker": "XTSLA",
-      "changes": {
-        "weight": {
-          "from": 1.45,
-          "to": 1.06
-        },
-        "market_value": {
-          "from": 155490000.0,
-          "to": 109300000.0
-        },
-        "shares": {
-          "from": 155490000.0,
-          "to": 109300000.0
-        }
-      }
-    },
-    {
-      "ticker": "PANW",
-      "changes": {
-        "weight": {
-          "from": 2.27,
-          "to": 2.34
-        },
-        "market_value": {
-          "from": 244170242.8,
-          "to": 240200759.84
-        },
-        "shares": {
-          "from": 244170242.8,
-          "to": 240200759.84
-        }
-      }
-    },
-    {
-      "ticker": "MU",
-      "changes": {
-        "weight": {
-          "from": 4.96,
-          "to": 4.82
-        },
-        "market_value": {
-          "from": 532848314.67,
-          "to": 495945271.25
-        },
-        "shares": {
-          "from": 532848314.67,
-          "to": 495945271.25
-        }
-      }
-    },
-    {
-      "ticker": "SMCI",
-      "changes": {
-        "weight": {
-          "from": 0.93,
-          "to": 0.97
-        },
-        "market_value": {
-          "from": 99448875.24,
-          "to": 99922464.18
-        },
-        "shares": {
-          "from": 99448875.24,
-          "to": 99922464.18
+          "from": 318240527.1,
+          "to": 330856616.4
         }
       }
     },
@@ -616,80 +70,72 @@
       "ticker": "TSM",
       "changes": {
         "weight": {
-          "from": 5.55,
-          "to": 5.54
+          "from": 5.54,
+          "to": 5.44
         },
         "market_value": {
-          "from": 596430108.0,
-          "to": 570115919.0
+          "from": 570115919.0,
+          "to": 588434769.0
         },
         "shares": {
-          "from": 596430108.0,
-          "to": 570115919.0
+          "from": 570115919.0,
+          "to": 588434769.0
         }
       }
     },
     {
-      "ticker": "CRWD",
+      "ticker": "TSLA",
       "changes": {
-        "weight": {
-          "from": 2.52,
-          "to": 2.55
-        },
         "market_value": {
-          "from": 270528741.08,
-          "to": 261822997.8
+          "from": 163307763.86,
+          "to": 171839600.0
         },
         "shares": {
-          "from": 270528741.08,
-          "to": 261822997.8
+          "from": 163307763.86,
+          "to": 171839600.0
         }
       }
     },
     {
-      "ticker": "SNDK",
+      "ticker": "OPNAI",
       "changes": {
         "weight": {
-          "from": 0.52,
-          "to": 0.5
-        },
-        "market_value": {
-          "from": 55928033.7,
-          "to": 51497408.78
-        },
-        "shares": {
-          "from": 55928033.7,
-          "to": 51497408.78
+          "from": 0.66,
+          "to": 0.63
         }
       }
     },
     {
-      "ticker": "NVDA",
+      "ticker": "TWST",
       "changes": {
         "weight": {
-          "from": 3.11,
-          "to": 3.05
+          "from": 0.53,
+          "to": 0.51
         },
         "market_value": {
-          "from": 334403242.32,
-          "to": 313306050.0
+          "from": 54542172.51,
+          "to": 55455666.84
         },
         "shares": {
-          "from": 334403242.32,
-          "to": 313306050.0
+          "from": 54542172.51,
+          "to": 55455666.84
         }
       }
     },
     {
       "ticker": "TEM",
       "changes": {
+        "weight": {
+          "from": 0.3,
+          "to": 0.29
+        },
         "market_value": {
-          "from": 31942203.44,
-          "to": 31092757.92
+          "from": 31092757.92,
+          "to": 31757327.28
         },
         "shares": {
-          "from": 31942203.44,
-          "to": 31092757.92
+          "from": 31092757.92,
+          "to": 31757327.28
         }
       }
     },
@@ -697,50 +143,438 @@
       "ticker": "CRWV",
       "changes": {
         "weight": {
-          "from": 1.27,
-          "to": 1.29
+          "from": 1.29,
+          "to": 1.27
         },
         "market_value": {
-          "from": 136384867.94,
-          "to": 132872676.75
+          "from": 132872676.75,
+          "to": 137804291.25
         },
         "shares": {
-          "from": 136384867.94,
-          "to": 132872676.75
+          "from": 132872676.75,
+          "to": 137804291.25
         }
       }
     },
     {
-      "ticker": "MSFT",
+      "ticker": "TWLO",
       "changes": {
         "weight": {
-          "from": 3.36,
-          "to": 3.38
+          "from": 0.56,
+          "to": 0.54
         },
         "market_value": {
-          "from": 361266485.97,
-          "to": 347886064.89
+          "from": 57218407.89,
+          "to": 58743894.51
         },
         "shares": {
-          "from": 361266485.97,
-          "to": 347886064.89
+          "from": 57218407.89,
+          "to": 58743894.51
         }
       }
     },
     {
-      "ticker": "AKAM",
+      "ticker": "ANT",
+      "changes": {
+        "weight": {
+          "from": 4.75,
+          "to": 5.01
+        },
+        "market_value": {
+          "from": 488960720.44,
+          "to": 542646587.68
+        },
+        "shares": {
+          "from": 488960720.44,
+          "to": 542646587.68
+        }
+      }
+    },
+    {
+      "ticker": "BE",
       "changes": {
         "weight": {
           "from": 1.13,
           "to": 1.14
         },
         "market_value": {
-          "from": 121132211.2,
-          "to": 117231216.96
+          "from": 115895359.59,
+          "to": 123574213.62
         },
         "shares": {
-          "from": 121132211.2,
-          "to": 117231216.96
+          "from": 115895359.59,
+          "to": 123574213.62
+        }
+      }
+    },
+    {
+      "ticker": "AUD",
+      "changes": {
+        "market_value": {
+          "from": 25.92,
+          "to": 26.16
+        },
+        "shares": {
+          "from": 25.92,
+          "to": 26.16
+        }
+      }
+    },
+    {
+      "ticker": "TWD",
+      "changes": {
+        "weight": {
+          "from": 0.0,
+          "to": 0.3
+        },
+        "market_value": {
+          "from": 294641.22,
+          "to": 32707545.53
+        },
+        "shares": {
+          "from": 294641.22,
+          "to": 32707545.53
+        }
+      }
+    },
+    {
+      "ticker": "SNOW",
+      "changes": {
+        "weight": {
+          "from": 3.43,
+          "to": 3.36
+        },
+        "market_value": {
+          "from": 352601429.16,
+          "to": 363888573.37
+        },
+        "shares": {
+          "from": 352601429.16,
+          "to": 363888573.37
+        }
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "changes": {
+        "weight": {
+          "from": 6.16,
+          "to": 6.07
+        },
+        "market_value": {
+          "from": 633443580.98,
+          "to": 657614066.62
+        },
+        "shares": {
+          "from": 633443580.98,
+          "to": 657614066.62
+        }
+      }
+    },
+    {
+      "ticker": "LITE",
+      "changes": {
+        "weight": {
+          "from": 1.5,
+          "to": 1.54
+        },
+        "market_value": {
+          "from": 154214615.88,
+          "to": 166527063.18
+        },
+        "shares": {
+          "from": 154214615.88,
+          "to": 166527063.18
+        }
+      }
+    },
+    {
+      "ticker": "CRDO",
+      "changes": {
+        "weight": {
+          "from": 1.26,
+          "to": 1.3
+        },
+        "market_value": {
+          "from": 129996106.95,
+          "to": 140677466.93
+        },
+        "shares": {
+          "from": 129996106.95,
+          "to": 140677466.93
+        }
+      }
+    },
+    {
+      "ticker": "CLS",
+      "changes": {
+        "market_value": {
+          "from": 103421316.35,
+          "to": 109504289.32
+        },
+        "shares": {
+          "from": 103421316.35,
+          "to": 109504289.32
+        }
+      }
+    },
+    {
+      "ticker": "XTSLA",
+      "changes": {
+        "weight": {
+          "from": 1.06,
+          "to": 1.08
+        },
+        "market_value": {
+          "from": 109300000.0,
+          "to": 117190000.0
+        },
+        "shares": {
+          "from": 109300000.0,
+          "to": 117190000.0
+        }
+      }
+    },
+    {
+      "ticker": "CRWD",
+      "changes": {
+        "weight": {
+          "from": 2.55,
+          "to": 2.51
+        },
+        "market_value": {
+          "from": 261822997.8,
+          "to": 271705471.2
+        },
+        "shares": {
+          "from": 261822997.8,
+          "to": 271705471.2
+        }
+      }
+    },
+    {
+      "ticker": "LRCX",
+      "changes": {
+        "weight": {
+          "from": 2.61,
+          "to": 2.58
+        },
+        "market_value": {
+          "from": 267984394.86,
+          "to": 279108767.34
+        },
+        "shares": {
+          "from": 267984394.86,
+          "to": 279108767.34
+        }
+      }
+    },
+    {
+      "ticker": "SMCI",
+      "changes": {
+        "weight": {
+          "from": 0.97,
+          "to": 0.94
+        },
+        "market_value": {
+          "from": 99922464.18,
+          "to": 101851469.28
+        },
+        "shares": {
+          "from": 99922464.18,
+          "to": 101851469.28
+        }
+      }
+    },
+    {
+      "ticker": "NET",
+      "changes": {
+        "market_value": {
+          "from": 82589882.4,
+          "to": 86522595.12
+        },
+        "shares": {
+          "from": 82589882.4,
+          "to": 86522595.12
+        }
+      }
+    },
+    {
+      "ticker": "IQV",
+      "changes": {
+        "weight": {
+          "from": 0.69,
+          "to": 0.66
+        },
+        "market_value": {
+          "from": 71455693.76,
+          "to": 70963425.72
+        },
+        "shares": {
+          "from": 71455693.76,
+          "to": 70963425.72
+        }
+      }
+    },
+    {
+      "ticker": "USD",
+      "changes": {
+        "weight": {
+          "from": -0.43,
+          "to": -0.46
+        },
+        "market_value": {
+          "from": -44311048.8,
+          "to": -49552257.09
+        },
+        "shares": {
+          "from": -44311048.8,
+          "to": -49552257.09
+        }
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "changes": {
+        "weight": {
+          "from": 3.05,
+          "to": 2.92
+        },
+        "market_value": {
+          "from": 313306050.0,
+          "to": 315803265.0
+        },
+        "shares": {
+          "from": 313306050.0,
+          "to": 315803265.0
+        }
+      }
+    },
+    {
+      "ticker": "WDC",
+      "changes": {
+        "weight": {
+          "from": 2.18,
+          "to": 2.22
+        },
+        "market_value": {
+          "from": 224304270.7,
+          "to": 240490073.46
+        },
+        "shares": {
+          "from": 224304270.7,
+          "to": 240490073.46
+        }
+      }
+    },
+    {
+      "ticker": "TSEM",
+      "changes": {
+        "weight": {
+          "from": 1.06,
+          "to": 1.07
+        },
+        "market_value": {
+          "from": 108602184.42,
+          "to": 115872660.87
+        },
+        "shares": {
+          "from": 108602184.42,
+          "to": 115872660.87
+        }
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "changes": {
+        "weight": {
+          "from": 0.5,
+          "to": 0.55
+        },
+        "market_value": {
+          "from": 51497408.78,
+          "to": 59717685.28
+        },
+        "shares": {
+          "from": 51497408.78,
+          "to": 59717685.28
+        }
+      }
+    },
+    {
+      "ticker": "MTSI",
+      "changes": {
+        "market_value": {
+          "from": 148609003.92,
+          "to": 155751809.4
+        },
+        "shares": {
+          "from": 148609003.92,
+          "to": 155751809.4
+        }
+      }
+    },
+    {
+      "ticker": "MU",
+      "changes": {
+        "weight": {
+          "from": 4.82,
+          "to": 4.93
+        },
+        "market_value": {
+          "from": 495945271.25,
+          "to": 533641236.15
+        },
+        "shares": {
+          "from": 495945271.25,
+          "to": 533641236.15
+        }
+      }
+    },
+    {
+      "ticker": "SPCX",
+      "changes": {
+        "weight": {
+          "from": 4.29,
+          "to": 4.27
+        },
+        "market_value": {
+          "from": 441261000.0,
+          "to": 462555375.0
+        },
+        "shares": {
+          "from": 441261000.0,
+          "to": 462555375.0
+        }
+      }
+    },
+    {
+      "ticker": "PANW",
+      "changes": {
+        "weight": {
+          "from": 2.34,
+          "to": 2.29
+        },
+        "market_value": {
+          "from": 240200759.84,
+          "to": 247363482.56
+        },
+        "shares": {
+          "from": 240200759.84,
+          "to": 247363482.56
+        }
+      }
+    },
+    {
+      "ticker": "INTC",
+      "changes": {
+        "market_value": {
+          "from": 117531389.69,
+          "to": 123853529.8
+        },
+        "shares": {
+          "from": 117531389.69,
+          "to": 123853529.8
         }
       }
     },
@@ -748,16 +582,190 @@
       "ticker": "AMD",
       "changes": {
         "weight": {
-          "from": 5.78,
-          "to": 5.79
+          "from": 5.79,
+          "to": 5.75
         },
         "market_value": {
-          "from": 621404756.83,
-          "to": 595316719.67
+          "from": 595316719.67,
+          "to": 622455878.06
         },
         "shares": {
-          "from": 621404756.83,
-          "to": 595316719.67
+          "from": 595316719.67,
+          "to": 622455878.06
+        }
+      }
+    },
+    {
+      "ticker": "AKAM",
+      "changes": {
+        "weight": {
+          "from": 1.14,
+          "to": 1.11
+        },
+        "market_value": {
+          "from": 117231216.96,
+          "to": 119822838.72
+        },
+        "shares": {
+          "from": 117231216.96,
+          "to": 119822838.72
+        },
+        "name": {
+          "from": "AKAMAI TECHNOLOGIES INC",
+          "to": "AKAMAI TECHNOLOGIES"
+        }
+      }
+    },
+    {
+      "ticker": "WDAY",
+      "changes": {
+        "weight": {
+          "from": 0.6,
+          "to": 0.58
+        },
+        "market_value": {
+          "from": 61995936.08,
+          "to": 62507873.26
+        },
+        "shares": {
+          "from": 61995936.08,
+          "to": 62507873.26
+        }
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "changes": {
+        "weight": {
+          "from": 3.38,
+          "to": 3.23
+        },
+        "market_value": {
+          "from": 347886064.89,
+          "to": 349959478.05
+        },
+        "shares": {
+          "from": 347886064.89,
+          "to": 349959478.05
+        }
+      }
+    },
+    {
+      "ticker": "OKTA",
+      "changes": {
+        "weight": {
+          "from": 1.72,
+          "to": 1.68
+        },
+        "market_value": {
+          "from": 176414976.49,
+          "to": 181389954.02
+        },
+        "shares": {
+          "from": 176414976.49,
+          "to": 181389954.02
+        }
+      }
+    },
+    {
+      "ticker": "ESTC",
+      "changes": {
+        "weight": {
+          "from": 1.1,
+          "to": 1.06
+        },
+        "market_value": {
+          "from": 112948106.7,
+          "to": 114772925.4
+        },
+        "shares": {
+          "from": 112948106.7,
+          "to": 114772925.4
+        }
+      }
+    },
+    {
+      "ticker": "ENTG",
+      "changes": {
+        "weight": {
+          "from": 1.06,
+          "to": 1.07
+        },
+        "market_value": {
+          "from": 109273807.17,
+          "to": 115760263.59
+        },
+        "shares": {
+          "from": 109273807.17,
+          "to": 115760263.59
+        }
+      }
+    },
+    {
+      "ticker": "MRVL",
+      "changes": {
+        "weight": {
+          "from": 2.15,
+          "to": 2.19
+        },
+        "market_value": {
+          "from": 221077530.81,
+          "to": 237304179.18
+        },
+        "shares": {
+          "from": 221077530.81,
+          "to": 237304179.18
+        }
+      }
+    },
+    {
+      "ticker": "MPWR",
+      "changes": {
+        "market_value": {
+          "from": 61697860.98,
+          "to": 65333222.92
+        },
+        "shares": {
+          "from": 61697860.98,
+          "to": 65333222.92
+        },
+        "name": {
+          "from": "MONOLITHIC POWER SYSTEMS INC",
+          "to": "MONOLITHIC POWER SYSTEMS"
+        }
+      }
+    },
+    {
+      "ticker": "FLEX",
+      "changes": {
+        "weight": {
+          "from": 1.21,
+          "to": 1.19
+        },
+        "market_value": {
+          "from": 124466058.81,
+          "to": 129168480.19
+        },
+        "shares": {
+          "from": 124466058.81,
+          "to": 129168480.19
+        }
+      }
+    },
+    {
+      "ticker": "ANET",
+      "changes": {
+        "weight": {
+          "from": 2.7,
+          "to": 2.73
+        },
+        "market_value": {
+          "from": 277873347.47,
+          "to": 296071772.69
+        },
+        "shares": {
+          "from": 277873347.47,
+          "to": 296071772.69
         }
       }
     }
