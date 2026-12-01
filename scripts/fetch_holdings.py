@@ -262,9 +262,9 @@ def _parse_rows(header_line: str, data_lines: list, stop_at_header: bool = True)
             "name":         name,
             "sector":       g(row, sect_i),
             "asset_class":  g(row, asset_i),
-            "weight":       _to_float(weight),
+            "pct_of_fund":  _to_float(weight),
             "market_value": _to_float(mv),
-            "shares":       _to_float(g(row, shr_i)),
+            "quantity":     _to_float(g(row, shr_i)),
             "location":     g(row, loc_i),
         }
         if ticker in seen:
@@ -339,20 +339,72 @@ def load_latest(ticker: str):
     return None
 
 def compute_diff(old: list, new: list) -> dict:
+    """
+    Compute a diff between old and new holdings lists.
+    Returns a dict ready to spread into diff.json, with a flat 'diff' array
+    of row objects that the frontend JS can read directly.
+    Fields match the JS: quantity_today/prior, pct_of_fund_today/prior, etc.
+    Handles both old field names (shares/weight) and new (quantity/pct_of_fund).
+    """
+    def _qty(h):
+        return h.get("quantity") if h.get("quantity") is not None else h.get("shares")
+    def _pct(h):
+        return h.get("pct_of_fund") if h.get("pct_of_fund") is not None else h.get("weight")
+
     old_m = {h["ticker"]: h for h in old}
     new_m = {h["ticker"]: h for h in new}
-    added   = [h for t, h in new_m.items() if t not in old_m]
-    removed = [h for t, h in old_m.items() if t not in new_m]
-    changed = []
-    for t in set(old_m) & set(new_m):
-        diffs = {
-            k: {"from": old_m[t].get(k), "to": new_m[t].get(k)}
-            for k in ("weight", "market_value", "shares", "sector", "name")
-            if old_m[t].get(k) != new_m[t].get(k)
-        }
-        if diffs:
-            changed.append({"ticker": t, "changes": diffs})
-    return {"added": added, "removed": removed, "changed": changed}
+    all_keys = sorted(set(list(old_m) + list(new_m)))
+
+    rows = []
+    for key in all_keys:
+        p = old_m.get(key)
+        c = new_m.get(key)
+        if c and p:
+            qt = _qty(c) or 0
+            qp = _qty(p) or 0
+            pt = _pct(c) or 0
+            pp = _pct(p) or 0
+            q_chg = round((qt - qp) / qp * 100, 4) if qp else 0.0
+            status = "changed" if abs(q_chg) > 0.0001 or abs(pt - pp) > 0.0001 else "unchanged"
+            rows.append({
+                "ticker": c["ticker"], "name": c.get("name", ""),
+                "sector": c.get("sector", ""), "status": status,
+                "quantity_today": qt, "quantity_prior": qp,
+                "quantity_pct_change": q_chg,
+                "pct_of_fund_today": pt, "pct_of_fund_prior": pp,
+                "pct_of_fund_change": round(pt - pp, 4),
+                "market_value_today": c.get("market_value"),
+                "price_today": c.get("price"),
+            })
+        elif c:
+            rows.append({
+                "ticker": c["ticker"], "name": c.get("name", ""),
+                "sector": c.get("sector", ""), "status": "added",
+                "quantity_today": _qty(c), "quantity_prior": None,
+                "quantity_pct_change": None,
+                "pct_of_fund_today": _pct(c), "pct_of_fund_prior": None,
+                "pct_of_fund_change": None,
+                "market_value_today": c.get("market_value"),
+                "price_today": c.get("price"),
+            })
+        else:
+            rows.append({
+                "ticker": p["ticker"], "name": p.get("name", ""),
+                "sector": p.get("sector", ""), "status": "removed",
+                "quantity_today": None, "quantity_prior": _qty(p),
+                "quantity_pct_change": None,
+                "pct_of_fund_today": None, "pct_of_fund_prior": _pct(p),
+                "pct_of_fund_change": None,
+                "market_value_today": None, "price_today": None,
+            })
+
+    added_n   = sum(1 for r in rows if r["status"] == "added")
+    removed_n = sum(1 for r in rows if r["status"] == "removed")
+    changed_n = sum(1 for r in rows if r["status"] == "changed")
+    return {
+        "added_count": added_n, "removed_count": removed_n, "changed_count": changed_n,
+        "diff": rows,
+    }
 
 def _append_history(ticker: str, today_str: str, entry: dict) -> None:
     p = DATA_DIR / ticker / "history.json"
@@ -367,7 +419,7 @@ def _append_history(ticker: str, today_str: str, entry: dict) -> None:
     p.write_text(json.dumps(history[-365:], indent=2))
 
 def save_snapshot(ticker: str, run_date: str, data_date: str,
-                  holdings: list, diff: dict) -> None:
+                  prior_date: str | None, holdings: list, diff: dict) -> None:
     folder = DATA_DIR / ticker
     folder.mkdir(parents=True, exist_ok=True)
     snapshot = {
@@ -379,8 +431,12 @@ def save_snapshot(ticker: str, run_date: str, data_date: str,
     }
     for path in [folder / f"{data_date}.json", folder / "latest.json"]:
         path.write_text(json.dumps(snapshot, indent=2))
-    (folder / "diff.json").write_text(
-        json.dumps({"date": data_date, "ticker": ticker, **diff}, indent=2))
+    (folder / "diff.json").write_text(json.dumps({
+        "date":       data_date,
+        "prior_date": prior_date,
+        "ticker":     ticker,
+        **diff,          # adds "diff", "added_count", "removed_count", "changed_count"
+    }, indent=2))
     _append_history(ticker, data_date, {"date": data_date, "count": len(holdings)})
     print(f"  → Saved {len(holdings)} holdings ({data_date}) to data/{ticker}/")
 
@@ -420,11 +476,12 @@ def main() -> None:
             continue
 
         prior_holdings = prior.get("holdings", []) if prior else []
+        prior_date     = prior.get("date") if prior else None
         diff = compute_diff(prior_holdings, holdings)
-        print(f"  Diff: +{len(diff['added'])} added, "
-              f"-{len(diff['removed'])} removed, "
-              f"{len(diff['changed'])} changed")
-        save_snapshot(ticker, today_str, csv_date, holdings, diff)
+        print(f"  Diff: +{diff['added_count']} added, "
+              f"-{diff['removed_count']} removed, "
+              f"{diff['changed_count']} changed")
+        save_snapshot(ticker, today_str, csv_date, prior_date, holdings, diff)
         any_saved = True
         print()
 
