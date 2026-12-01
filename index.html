@@ -224,14 +224,15 @@
       fetchJSON(base + "history.json")
         .then(function(history) {
           if (!history || !history.length) throw new Error("No history yet.");
-          var todayEntry = history[0];
-          var priorIdx   = Math.min(activePeriod, history.length - 1);
+          // history is oldest-first (Python appends); newest entry is last
+          var todayEntry = history[history.length - 1];
+          var priorIdx   = Math.max(0, history.length - 1 - activePeriod);
           var priorEntry = history[priorIdx];
           if (!priorEntry || priorEntry.date === todayEntry.date)
             throw new Error("Not enough history for " + activePeriod + "D yet.");
           return Promise.all([
             fetchJSON(base + todayEntry.date + ".json"),
-            fetchJSON(base + priorEntry.date + ".json")
+            fetchJSON(base + priorEntry.date + ".json"),
           ]);
         })
         .then(function(res) {
@@ -242,6 +243,9 @@
   }
 
   function computeClientDiff(todayRec, priorRec, todayDate, priorDate) {
+    // Helper: handles both old field names (shares/weight) and new (quantity/pct_of_fund)
+    function _qty(h) { return h.quantity != null ? h.quantity : (h.shares != null ? h.shares : 0); }
+    function _pct(h) { return h.pct_of_fund != null ? h.pct_of_fund : (h.weight != null ? h.weight : 0); }
     var tMap = {}, pMap = {};
     todayRec.forEach(function(r) { tMap[r.ticker] = r; });
     priorRec.forEach(function(r) { pMap[r.ticker] = r; });
@@ -252,25 +256,26 @@
     Object.keys(keys).sort().forEach(function(key) {
       var t = tMap[key], p = pMap[key];
       if (t && p) {
-        var qt = t.quantity||0, qp = p.quantity||0;
-        var pt = t.pct_of_fund||0, pp = p.pct_of_fund||0;
+        var qt = _qty(t), qp = _qty(p);
+        var pt = _pct(t), pp = _pct(p);
         var qc = qp !== 0 ? (qt-qp)/qp*100 : 0;
+        var status = (Math.abs(qc)>0.0001 || Math.abs(pt-pp)>0.0001) ? "changed" : "unchanged";
         rows.push({ ticker:t.ticker, name:t.name||p.name||"", sector:t.sector||p.sector||"",
-          status: Math.abs(qc)>0.0001?"changed":"unchanged",
+          status: status,
           quantity_today:qt, quantity_prior:qp,
           quantity_pct_change: Math.round(qc*10000)/10000,
           pct_of_fund_today:pt, pct_of_fund_prior:pp,
           pct_of_fund_change: Math.round((pt-pp)*10000)/10000,
-          market_value_today:t.market_value, price_today:t.price });
+          market_value_today:t.market_value, price_today:t.price||null });
       } else if (t) {
         rows.push({ ticker:t.ticker, name:t.name||"", sector:t.sector||"", status:"added",
-          quantity_today:t.quantity||0, quantity_prior:null, quantity_pct_change:null,
-          pct_of_fund_today:t.pct_of_fund||0, pct_of_fund_prior:null, pct_of_fund_change:null,
-          market_value_today:t.market_value, price_today:t.price });
+          quantity_today:_qty(t), quantity_prior:null, quantity_pct_change:null,
+          pct_of_fund_today:_pct(t), pct_of_fund_prior:null, pct_of_fund_change:null,
+          market_value_today:t.market_value, price_today:t.price||null });
       } else {
         rows.push({ ticker:p.ticker, name:p.name||"", sector:p.sector||"", status:"removed",
-          quantity_today:null, quantity_prior:p.quantity||0, quantity_pct_change:null,
-          pct_of_fund_today:null, pct_of_fund_prior:p.pct_of_fund||0, pct_of_fund_change:null,
+          quantity_today:null, quantity_prior:_qty(p), quantity_pct_change:null,
+          pct_of_fund_today:null, pct_of_fund_prior:_pct(p), pct_of_fund_change:null,
           market_value_today:null, price_today:null });
       }
     });
