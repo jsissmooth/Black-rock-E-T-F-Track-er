@@ -1,503 +1,444 @@
 {
   "date": "2026-11-27",
+  "prior_date": "2026-11-25",
   "ticker": "CORO",
-  "added": [],
-  "removed": [],
-  "changed": [
-    {
-      "ticker": "EWL",
-      "changes": {
-        "weight": {
-          "from": 8.66,
-          "to": 8.49
-        },
-        "market_value": {
-          "from": 1386138095.32,
-          "to": 1387200473.56
-        },
-        "shares": {
-          "from": 1386138095.32,
-          "to": 1387200473.56
-        }
-      }
-    },
-    {
-      "ticker": "EWJ",
-      "changes": {
-        "weight": {
-          "from": 19.64,
-          "to": 19.65
-        },
-        "market_value": {
-          "from": 3142787839.75,
-          "to": 3212310529.77
-        },
-        "shares": {
-          "from": 3142787839.75,
-          "to": 3212310529.77
-        }
-      }
-    },
-    {
-      "ticker": "TSM",
-      "changes": {
-        "weight": {
-          "from": 4.17,
-          "to": 4.21
-        },
-        "market_value": {
-          "from": 666345981.3,
-          "to": 688604892.3
-        },
-        "shares": {
-          "from": 666345981.3,
-          "to": 688604892.3
-        }
-      }
-    },
-    {
-      "ticker": "MCHI",
-      "changes": {
-        "weight": {
-          "from": 2.72,
-          "to": 2.75
-        },
-        "market_value": {
-          "from": 435043249.82,
-          "to": 450169070.19
-        },
-        "shares": {
-          "from": 435043249.82,
-          "to": 450169070.19
-        }
-      }
-    },
-    {
-      "ticker": "EWO",
-      "changes": {
-        "market_value": {
-          "from": 6113459.2,
-          "to": 6157664.76
-        },
-        "shares": {
-          "from": 6113459.2,
-          "to": 6157664.76
-        }
-      }
-    },
-    {
-      "ticker": "THD",
-      "changes": {
-        "weight": {
-          "from": 0.68,
-          "to": 0.67
-        },
-        "market_value": {
-          "from": 108831882.0,
-          "to": 109708726.84
-        },
-        "shares": {
-          "from": 108831882.0,
-          "to": 109708726.84
-        }
-      }
-    },
-    {
-      "ticker": "EPHE",
-      "changes": {
-        "market_value": {
-          "from": 39011692.57,
-          "to": 39240908.07
-        },
-        "shares": {
-          "from": 39011692.57,
-          "to": 39240908.07
-        }
-      }
-    },
-    {
-      "ticker": "EPOL",
-      "changes": {
-        "weight": {
-          "from": 2.74,
-          "to": 2.72
-        },
-        "market_value": {
-          "from": 438528421.05,
-          "to": 444267136.83
-        },
-        "shares": {
-          "from": 438528421.05,
-          "to": 444267136.83
-        }
-      }
-    },
+  "added_count": 0,
+  "removed_count": 0,
+  "changed_count": 31,
+  "diff": [
     {
       "ticker": "ASML",
-      "changes": {
-        "market_value": {
-          "from": 113837068.8,
-          "to": 115942959.0
-        },
-        "shares": {
-          "from": 113837068.8,
-          "to": 115942959.0
-        }
-      }
-    },
-    {
-      "ticker": "EWK",
-      "changes": {
-        "weight": {
-          "from": 1.24,
-          "to": 1.23
-        },
-        "market_value": {
-          "from": 198745024.76,
-          "to": 201418176.6
-        },
-        "shares": {
-          "from": 198745024.76,
-          "to": 201418176.6
-        }
-      }
-    },
-    {
-      "ticker": "EWT",
-      "changes": {
-        "weight": {
-          "from": 5.45,
-          "to": 5.54
-        },
-        "market_value": {
-          "from": 871227082.36,
-          "to": 905846089.33
-        },
-        "shares": {
-          "from": 871227082.36,
-          "to": 905846089.33
-        }
-      }
-    },
-    {
-      "ticker": "EWZ",
-      "changes": {
-        "weight": {
-          "from": 1.48,
-          "to": 1.59
-        },
-        "market_value": {
-          "from": 236248919.92,
-          "to": 259755092.64
-        },
-        "shares": {
-          "from": 236248919.92,
-          "to": 259755092.64
-        }
-      }
-    },
-    {
-      "ticker": "SKHY",
-      "changes": {
-        "weight": {
-          "from": 0.44,
-          "to": 0.47
-        },
-        "market_value": {
-          "from": 71161052.62,
-          "to": 76607028.5
-        },
-        "shares": {
-          "from": 71161052.62,
-          "to": 76607028.5
-        }
-      }
-    },
-    {
-      "ticker": "INDA",
-      "changes": {
-        "weight": {
-          "from": 0.46,
-          "to": 0.44
-        },
-        "market_value": {
-          "from": 72875381.6,
-          "to": 72375004.86
-        },
-        "shares": {
-          "from": 72875381.6,
-          "to": 72375004.86
-        }
-      }
-    },
-    {
-      "ticker": "XTSLA",
-      "changes": {
-        "market_value": {
-          "from": 23130000.0,
-          "to": 23440000.0
-        },
-        "shares": {
-          "from": 23130000.0,
-          "to": 23440000.0
-        }
-      }
-    },
-    {
-      "ticker": "USD",
-      "changes": {
-        "market_value": {
-          "from": -266822.45,
-          "to": -600347.1
-        },
-        "shares": {
-          "from": -266822.45,
-          "to": -600347.1
-        }
-      }
-    },
-    {
-      "ticker": "EWP",
-      "changes": {
-        "weight": {
-          "from": 3.9,
-          "to": 3.91
-        },
-        "market_value": {
-          "from": 623819893.48,
-          "to": 639364162.16
-        },
-        "shares": {
-          "from": 623819893.48,
-          "to": 639364162.16
-        }
-      }
-    },
-    {
-      "ticker": "EWG",
-      "changes": {
-        "weight": {
-          "from": 4.47,
-          "to": 4.42
-        },
-        "market_value": {
-          "from": 714538464.48,
-          "to": 723274949.52
-        },
-        "shares": {
-          "from": 714538464.48,
-          "to": 723274949.52
-        }
-      }
-    },
-    {
-      "ticker": "EWC",
-      "changes": {
-        "weight": {
-          "from": 13.12,
-          "to": 13.05
-        },
-        "market_value": {
-          "from": 2098649628.45,
-          "to": 2133746792.85
-        },
-        "shares": {
-          "from": 2098649628.45,
-          "to": 2133746792.85
-        }
-      }
-    },
-    {
-      "ticker": "ENOR",
-      "changes": {
-        "market_value": {
-          "from": 307634491.08,
-          "to": 313446502.68
-        },
-        "shares": {
-          "from": 307634491.08,
-          "to": 313446502.68
-        }
-      }
-    },
-    {
-      "ticker": "IVV",
-      "changes": {
-        "market_value": {
-          "from": 39779832.49,
-          "to": 40480657.1
-        },
-        "shares": {
-          "from": 39779832.49,
-          "to": 40480657.1
-        }
-      }
-    },
-    {
-      "ticker": "EFNL",
-      "changes": {
-        "weight": {
-          "from": 2.66,
-          "to": 2.64
-        },
-        "market_value": {
-          "from": 424847552.5,
-          "to": 431640591.8
-        },
-        "shares": {
-          "from": 424847552.5,
-          "to": 431640591.8
-        }
-      }
-    },
-    {
-      "ticker": "KSA",
-      "changes": {
-        "weight": {
-          "from": 0.44,
-          "to": 0.43
-        },
-        "market_value": {
-          "from": 69979400.64,
-          "to": 70025174.8
-        },
-        "shares": {
-          "from": 69979400.64,
-          "to": 70025174.8
-        }
-      }
-    },
-    {
-      "ticker": "EWU",
-      "changes": {
-        "weight": {
-          "from": 4.06,
-          "to": 4.04
-        },
-        "market_value": {
-          "from": 649361206.16,
-          "to": 660313691.12
-        },
-        "shares": {
-          "from": 649361206.16,
-          "to": 660313691.12
-        }
-      }
-    },
-    {
-      "ticker": "EWY",
-      "changes": {
-        "weight": {
-          "from": 4.43,
-          "to": 4.57
-        },
-        "market_value": {
-          "from": 708894210.18,
-          "to": 746415111.72
-        },
-        "shares": {
-          "from": 708894210.18,
-          "to": 746415111.72
-        }
-      }
-    },
-    {
-      "ticker": "UAE",
-      "changes": {
-        "weight": {
-          "from": 0.98,
-          "to": 0.97
-        },
-        "market_value": {
-          "from": 156882932.82,
-          "to": 158002497.03
-        },
-        "shares": {
-          "from": 156882932.82,
-          "to": 158002497.03
-        }
-      }
-    },
-    {
-      "ticker": "EWI",
-      "changes": {
-        "weight": {
-          "from": 2.52,
-          "to": 2.53
-        },
-        "market_value": {
-          "from": 403351824.42,
-          "to": 413179079.4
-        },
-        "shares": {
-          "from": 403351824.42,
-          "to": 413179079.4
-        }
-      }
-    },
-    {
-      "ticker": "EWH",
-      "changes": {
-        "weight": {
-          "from": 4.22,
-          "to": 4.19
-        },
-        "market_value": {
-          "from": 675209945.85,
-          "to": 684285281.58
-        },
-        "shares": {
-          "from": 675209945.85,
-          "to": 684285281.58
-        }
-      }
-    },
-    {
-      "ticker": "EWD",
-      "changes": {
-        "weight": {
-          "from": 6.33,
-          "to": 6.31
-        },
-        "market_value": {
-          "from": 1012243515.9,
-          "to": 1031009649.75
-        },
-        "shares": {
-          "from": 1012243515.9,
-          "to": 1031009649.75
-        }
-      }
+      "name": "ASML HOLDING ADR REPRESENTING",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 115942959.0,
+      "quantity_prior": 113837068.8,
+      "quantity_pct_change": 1.8499,
+      "pct_of_fund_today": 0.71,
+      "pct_of_fund_prior": 0.71,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 115942959.0,
+      "price_today": null
     },
     {
       "ticker": "ECH",
-      "changes": {
-        "weight": {
-          "from": 0.32,
-          "to": 0.33
-        },
-        "market_value": {
-          "from": 51397251.3,
-          "to": 53407330.56
-        },
-        "shares": {
-          "from": 51397251.3,
-          "to": 53407330.56
-        }
-      }
+      "name": "ISHARES MSCI CHILE ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 53407330.56,
+      "quantity_prior": 51397251.3,
+      "quantity_pct_change": 3.9109,
+      "pct_of_fund_today": 0.33,
+      "pct_of_fund_prior": 0.32,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 53407330.56,
+      "price_today": null
+    },
+    {
+      "ticker": "EFNL",
+      "name": "ISHARES MSCI FINLAND ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 431640591.8,
+      "quantity_prior": 424847552.5,
+      "quantity_pct_change": 1.5989,
+      "pct_of_fund_today": 2.64,
+      "pct_of_fund_prior": 2.66,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 431640591.8,
+      "price_today": null
+    },
+    {
+      "ticker": "ENOR",
+      "name": "ISHARES MSCI NORWAY ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 313446502.68,
+      "quantity_prior": 307634491.08,
+      "quantity_pct_change": 1.8893,
+      "pct_of_fund_today": 1.92,
+      "pct_of_fund_prior": 1.92,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 313446502.68,
+      "price_today": null
+    },
+    {
+      "ticker": "EPHE",
+      "name": "ISHARES MSCI PHILIPPINES ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 39240908.07,
+      "quantity_prior": 39011692.57,
+      "quantity_pct_change": 0.5876,
+      "pct_of_fund_today": 0.24,
+      "pct_of_fund_prior": 0.24,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 39240908.07,
+      "price_today": null
+    },
+    {
+      "ticker": "EPOL",
+      "name": "ISHARES MSCI POLAND ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 444267136.83,
+      "quantity_prior": 438528421.05,
+      "quantity_pct_change": 1.3086,
+      "pct_of_fund_today": 2.72,
+      "pct_of_fund_prior": 2.74,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 444267136.83,
+      "price_today": null
+    },
+    {
+      "ticker": "EWC",
+      "name": "ISHARES MSCI CANADA ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 2133746792.85,
+      "quantity_prior": 2098649628.45,
+      "quantity_pct_change": 1.6724,
+      "pct_of_fund_today": 13.05,
+      "pct_of_fund_prior": 13.12,
+      "pct_of_fund_change": -0.07,
+      "market_value_today": 2133746792.85,
+      "price_today": null
+    },
+    {
+      "ticker": "EWD",
+      "name": "ISHARES MSCI SWEDEN ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 1031009649.75,
+      "quantity_prior": 1012243515.9,
+      "quantity_pct_change": 1.8539,
+      "pct_of_fund_today": 6.31,
+      "pct_of_fund_prior": 6.33,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 1031009649.75,
+      "price_today": null
+    },
+    {
+      "ticker": "EWG",
+      "name": "ISHARES MSCI GERMANY ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 723274949.52,
+      "quantity_prior": 714538464.48,
+      "quantity_pct_change": 1.2227,
+      "pct_of_fund_today": 4.42,
+      "pct_of_fund_prior": 4.47,
+      "pct_of_fund_change": -0.05,
+      "market_value_today": 723274949.52,
+      "price_today": null
+    },
+    {
+      "ticker": "EWH",
+      "name": "ISHARES MSCI HONG KONG ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 684285281.58,
+      "quantity_prior": 675209945.85,
+      "quantity_pct_change": 1.3441,
+      "pct_of_fund_today": 4.19,
+      "pct_of_fund_prior": 4.22,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 684285281.58,
+      "price_today": null
+    },
+    {
+      "ticker": "EWI",
+      "name": "ISHARES MSCI ITALY ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 413179079.4,
+      "quantity_prior": 403351824.42,
+      "quantity_pct_change": 2.4364,
+      "pct_of_fund_today": 2.53,
+      "pct_of_fund_prior": 2.52,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 413179079.4,
+      "price_today": null
+    },
+    {
+      "ticker": "EWJ",
+      "name": "ISHARES MSCI JAPAN ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 3212310529.77,
+      "quantity_prior": 3142787839.75,
+      "quantity_pct_change": 2.2121,
+      "pct_of_fund_today": 19.65,
+      "pct_of_fund_prior": 19.64,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 3212310529.77,
+      "price_today": null
+    },
+    {
+      "ticker": "EWK",
+      "name": "ISHARES MSCI BELGIUM ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 201418176.6,
+      "quantity_prior": 198745024.76,
+      "quantity_pct_change": 1.345,
+      "pct_of_fund_today": 1.23,
+      "pct_of_fund_prior": 1.24,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 201418176.6,
+      "price_today": null
+    },
+    {
+      "ticker": "EWL",
+      "name": "ISHARES MSCI SWITZERLAND ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 1387200473.56,
+      "quantity_prior": 1386138095.32,
+      "quantity_pct_change": 0.0766,
+      "pct_of_fund_today": 8.49,
+      "pct_of_fund_prior": 8.66,
+      "pct_of_fund_change": -0.17,
+      "market_value_today": 1387200473.56,
+      "price_today": null
     },
     {
       "ticker": "EWN",
-      "changes": {
-        "market_value": {
-          "from": 251835094.35,
-          "to": 256822102.56
-        },
-        "shares": {
-          "from": 251835094.35,
-          "to": 256822102.56
-        }
-      }
+      "name": "ISHARES MSCI NETHERLANDS ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 256822102.56,
+      "quantity_prior": 251835094.35,
+      "quantity_pct_change": 1.9803,
+      "pct_of_fund_today": 1.57,
+      "pct_of_fund_prior": 1.57,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 256822102.56,
+      "price_today": null
+    },
+    {
+      "ticker": "EWO",
+      "name": "ISHARES MSCI AUSTRIA ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 6157664.76,
+      "quantity_prior": 6113459.2,
+      "quantity_pct_change": 0.7231,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 6157664.76,
+      "price_today": null
+    },
+    {
+      "ticker": "EWP",
+      "name": "ISHARES MSCI SPAIN ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 639364162.16,
+      "quantity_prior": 623819893.48,
+      "quantity_pct_change": 2.4918,
+      "pct_of_fund_today": 3.91,
+      "pct_of_fund_prior": 3.9,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 639364162.16,
+      "price_today": null
+    },
+    {
+      "ticker": "EWT",
+      "name": "ISHARES MSCI TAIWAN CAP ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 905846089.33,
+      "quantity_prior": 871227082.36,
+      "quantity_pct_change": 3.9736,
+      "pct_of_fund_today": 5.54,
+      "pct_of_fund_prior": 5.45,
+      "pct_of_fund_change": 0.09,
+      "market_value_today": 905846089.33,
+      "price_today": null
+    },
+    {
+      "ticker": "EWU",
+      "name": "ISHARES MSCI UNITED KINGDOM ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 660313691.12,
+      "quantity_prior": 649361206.16,
+      "quantity_pct_change": 1.6867,
+      "pct_of_fund_today": 4.04,
+      "pct_of_fund_prior": 4.06,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 660313691.12,
+      "price_today": null
+    },
+    {
+      "ticker": "EWY",
+      "name": "ISHARES MSCI SOUTH KOREA ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 746415111.72,
+      "quantity_prior": 708894210.18,
+      "quantity_pct_change": 5.2929,
+      "pct_of_fund_today": 4.57,
+      "pct_of_fund_prior": 4.43,
+      "pct_of_fund_change": 0.14,
+      "market_value_today": 746415111.72,
+      "price_today": null
+    },
+    {
+      "ticker": "EWZ",
+      "name": "ISHARES MSCI BRAZIL ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 259755092.64,
+      "quantity_prior": 236248919.92,
+      "quantity_pct_change": 9.9497,
+      "pct_of_fund_today": 1.59,
+      "pct_of_fund_prior": 1.48,
+      "pct_of_fund_change": 0.11,
+      "market_value_today": 259755092.64,
+      "price_today": null
+    },
+    {
+      "ticker": "INDA",
+      "name": "ISHARES MSCI INDIA ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 72375004.86,
+      "quantity_prior": 72875381.6,
+      "quantity_pct_change": -0.6866,
+      "pct_of_fund_today": 0.44,
+      "pct_of_fund_prior": 0.46,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 72375004.86,
+      "price_today": null
+    },
+    {
+      "ticker": "IVV",
+      "name": "ISHARES CORE S&P ETF TRUST",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 40480657.1,
+      "quantity_prior": 39779832.49,
+      "quantity_pct_change": 1.7618,
+      "pct_of_fund_today": 0.25,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 40480657.1,
+      "price_today": null
+    },
+    {
+      "ticker": "KSA",
+      "name": "ISHARES MSCI SAUDI ARABIA ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 70025174.8,
+      "quantity_prior": 69979400.64,
+      "quantity_pct_change": 0.0654,
+      "pct_of_fund_today": 0.43,
+      "pct_of_fund_prior": 0.44,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 70025174.8,
+      "price_today": null
+    },
+    {
+      "ticker": "MCHI",
+      "name": "ISHARES MSCI CHINA ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 450169070.19,
+      "quantity_prior": 435043249.82,
+      "quantity_pct_change": 3.4769,
+      "pct_of_fund_today": 2.75,
+      "pct_of_fund_prior": 2.72,
+      "pct_of_fund_change": 0.03,
+      "market_value_today": 450169070.19,
+      "price_today": null
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK HYNIX AMERICAN DEPOSITARY SHARE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 76607028.5,
+      "quantity_prior": 71161052.62,
+      "quantity_pct_change": 7.653,
+      "pct_of_fund_today": 0.47,
+      "pct_of_fund_prior": 0.44,
+      "pct_of_fund_change": 0.03,
+      "market_value_today": 76607028.5,
+      "price_today": null
+    },
+    {
+      "ticker": "THD",
+      "name": "ISHARES MSCI THAILAND ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 109708726.84,
+      "quantity_prior": 108831882.0,
+      "quantity_pct_change": 0.8057,
+      "pct_of_fund_today": 0.67,
+      "pct_of_fund_prior": 0.68,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 109708726.84,
+      "price_today": null
+    },
+    {
+      "ticker": "TSM",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 688604892.3,
+      "quantity_prior": 666345981.3,
+      "quantity_pct_change": 3.3404,
+      "pct_of_fund_today": 4.21,
+      "pct_of_fund_prior": 4.17,
+      "pct_of_fund_change": 0.04,
+      "market_value_today": 688604892.3,
+      "price_today": null
+    },
+    {
+      "ticker": "UAE",
+      "name": "ISHARES MSCI UAE ETF",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 158002497.03,
+      "quantity_prior": 156882932.82,
+      "quantity_pct_change": 0.7136,
+      "pct_of_fund_today": 0.97,
+      "pct_of_fund_prior": 0.98,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 158002497.03,
+      "price_today": null
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": -600347.1,
+      "quantity_prior": -266822.45,
+      "quantity_pct_change": 124.9987,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": -600347.1,
+      "price_today": null
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 23440000.0,
+      "quantity_prior": 23130000.0,
+      "quantity_pct_change": 1.3403,
+      "pct_of_fund_today": 0.14,
+      "pct_of_fund_prior": 0.14,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 23440000.0,
+      "price_today": null
     }
   ]
 }
