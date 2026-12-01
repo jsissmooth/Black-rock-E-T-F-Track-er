@@ -1,3926 +1,3860 @@
 {
   "date": "2026-11-27",
+  "prior_date": "2026-11-25",
   "ticker": "DYNF",
-  "added": [],
-  "removed": [],
-  "changed": [
+  "added_count": 0,
+  "removed_count": 0,
+  "changed_count": 274,
+  "diff": [
     {
-      "ticker": "DELL",
-      "changes": {
-        "market_value": {
-          "from": 67108230.48,
-          "to": 71615210.24
-        },
-        "shares": {
-          "from": 67108230.48,
-          "to": 71615210.24
-        }
-      }
-    },
-    {
-      "ticker": "MA",
-      "changes": {
-        "weight": {
-          "from": 0.16,
-          "to": 0.15
-        },
-        "market_value": {
-          "from": 62502458.85,
-          "to": 63173784.24
-        },
-        "shares": {
-          "from": 62502458.85,
-          "to": 63173784.24
-        }
-      }
-    },
-    {
-      "ticker": "ALL",
-      "changes": {
-        "weight": {
-          "from": 1.24,
-          "to": 1.23
-        },
-        "market_value": {
-          "from": 500440988.88,
-          "to": 502506259.92
-        },
-        "shares": {
-          "from": 500440988.88,
-          "to": 502506259.92
-        }
-      }
-    },
-    {
-      "ticker": "THC",
-      "changes": {
-        "market_value": {
-          "from": 6337077.0,
-          "to": 6465573.36
-        },
-        "shares": {
-          "from": 6337077.0,
-          "to": 6465573.36
-        }
-      }
-    },
-    {
-      "ticker": "TT",
-      "changes": {
-        "market_value": {
-          "from": 215125045.52,
-          "to": 216572071.54
-        },
-        "shares": {
-          "from": 215125045.52,
-          "to": 216572071.54
-        }
-      }
-    },
-    {
-      "ticker": "CVS",
-      "changes": {
-        "market_value": {
-          "from": 58164603.0,
-          "to": 59286057.82
-        },
-        "shares": {
-          "from": 58164603.0,
-          "to": 59286057.82
-        }
-      }
-    },
-    {
-      "ticker": "O",
-      "changes": {
-        "weight": {
-          "from": 0.83,
-          "to": 0.82
-        },
-        "market_value": {
-          "from": 333308844.25,
-          "to": 334799712.15
-        },
-        "shares": {
-          "from": 333308844.25,
-          "to": 334799712.15
-        }
-      }
-    },
-    {
-      "ticker": "COST",
-      "changes": {
-        "weight": {
-          "from": 0.98,
-          "to": 0.97
-        },
-        "market_value": {
-          "from": 395367349.47,
-          "to": 399432679.45
-        },
-        "shares": {
-          "from": 395367349.47,
-          "to": 399432679.45
-        }
-      }
-    },
-    {
-      "ticker": "EXC",
-      "changes": {
-        "weight": {
-          "from": 0.2,
-          "to": 0.19
-        },
-        "market_value": {
-          "from": 78705849.85,
-          "to": 78972096.66
-        },
-        "shares": {
-          "from": 78705849.85,
-          "to": 78972096.66
-        }
-      }
-    },
-    {
-      "ticker": "BSX",
-      "changes": {
-        "market_value": {
-          "from": 57684024.96,
-          "to": 57859274.5
-        },
-        "shares": {
-          "from": 57684024.96,
-          "to": 57859274.5
-        }
-      }
-    },
-    {
-      "ticker": "USB",
-      "changes": {
-        "weight": {
-          "from": 0.18,
-          "to": 0.17
-        },
-        "market_value": {
-          "from": 70643912.35,
-          "to": 71548029.63
-        },
-        "shares": {
-          "from": 70643912.35,
-          "to": 71548029.63
-        }
-      }
-    },
-    {
-      "ticker": "PEN",
-      "changes": {
-        "market_value": {
-          "from": 13589.1,
-          "to": 13547.94
-        },
-        "shares": {
-          "from": 13589.1,
-          "to": 13547.94
-        }
-      }
-    },
-    {
-      "ticker": "AEP",
-      "changes": {
-        "weight": {
-          "from": 0.04,
-          "to": 0.03
-        },
-        "market_value": {
-          "from": 14303221.77,
-          "to": 14314488.07
-        },
-        "shares": {
-          "from": 14303221.77,
-          "to": 14314488.07
-        }
-      }
-    },
-    {
-      "ticker": "CDNS",
-      "changes": {
-        "market_value": {
-          "from": 13215200.46,
-          "to": 13621854.02
-        },
-        "shares": {
-          "from": 13215200.46,
-          "to": 13621854.02
-        }
-      }
-    },
-    {
-      "ticker": "ADP",
-      "changes": {
-        "market_value": {
-          "from": 120353.6,
-          "to": 121383.4
-        },
-        "shares": {
-          "from": 120353.6,
-          "to": 121383.4
-        },
-        "name": {
-          "from": "AUTOMATIC DATA PROCESSING INC",
-          "to": "AUTOMATIC DATA PROCESSING"
-        }
-      }
-    },
-    {
-      "ticker": "CF",
-      "changes": {
-        "market_value": {
-          "from": 21150.0,
-          "to": 21510.0
-        },
-        "shares": {
-          "from": 21150.0,
-          "to": 21510.0
-        }
-      }
-    },
-    {
-      "ticker": "ABT",
-      "changes": {
-        "market_value": {
-          "from": 39204540.0,
-          "to": 39236002.27
-        },
-        "shares": {
-          "from": 39204540.0,
-          "to": 39236002.27
-        }
-      }
-    },
-    {
-      "ticker": "VZ",
-      "changes": {
-        "weight": {
-          "from": 0.79,
-          "to": 0.78
-        },
-        "market_value": {
-          "from": 319413609.36,
-          "to": 321220506.38
-        },
-        "shares": {
-          "from": 319413609.36,
-          "to": 321220506.38
-        }
-      }
-    },
-    {
-      "ticker": "ANT",
-      "changes": {
-        "weight": {
-          "from": 0.51,
-          "to": 0.56
-        },
-        "market_value": {
-          "from": 206983279.0,
-          "to": 229745204.96
-        },
-        "shares": {
-          "from": 206983279.0,
-          "to": 229745204.96
-        }
-      }
-    },
-    {
-      "ticker": "EXEL",
-      "changes": {
-        "market_value": {
-          "from": 12912.0,
-          "to": 12981.12
-        },
-        "shares": {
-          "from": 12912.0,
-          "to": 12981.12
-        },
-        "name": {
-          "from": "EXELIXIS INC",
-          "to": "EXELIXIS"
-        }
-      }
-    },
-    {
-      "ticker": "BE",
-      "changes": {
-        "market_value": {
-          "from": 22801250.15,
-          "to": 24315900.18
-        },
-        "shares": {
-          "from": 22801250.15,
-          "to": 24315900.18
-        }
-      }
-    },
-    {
-      "ticker": "BIIB",
-      "changes": {
-        "market_value": {
-          "from": 16284313.28,
-          "to": 16458867.4
-        },
-        "shares": {
-          "from": 16284313.28,
-          "to": 16458867.4
-        }
-      }
-    },
-    {
-      "ticker": "CSX",
-      "changes": {
-        "market_value": {
-          "from": 38780098.56,
-          "to": 38952924.92
-        },
-        "shares": {
-          "from": 38780098.56,
-          "to": 38952924.92
-        }
-      }
-    },
-    {
-      "ticker": "SNOW",
-      "changes": {
-        "market_value": {
-          "from": 61201595.16,
-          "to": 63170669.31
-        },
-        "shares": {
-          "from": 61201595.16,
-          "to": 63170669.31
-        }
-      }
-    },
-    {
-      "ticker": "VICI",
-      "changes": {
-        "market_value": {
-          "from": 27814044.64,
-          "to": 27818415.52
-        },
-        "shares": {
-          "from": 27814044.64,
-          "to": 27818415.52
-        }
-      }
-    },
-    {
-      "ticker": "AVGO",
-      "changes": {
-        "weight": {
-          "from": 2.33,
-          "to": 2.38
-        },
-        "market_value": {
-          "from": 939902886.44,
-          "to": 975920072.96
-        },
-        "shares": {
-          "from": 939902886.44,
-          "to": 975920072.96
-        }
-      }
-    },
-    {
-      "ticker": "GLW",
-      "changes": {
-        "weight": {
-          "from": 0.29,
-          "to": 0.3
-        },
-        "market_value": {
-          "from": 116177057.36,
-          "to": 121805688.68
-        },
-        "shares": {
-          "from": 116177057.36,
-          "to": 121805688.68
-        }
-      }
-    },
-    {
-      "ticker": "LITE",
-      "changes": {
-        "weight": {
-          "from": 0.13,
-          "to": 0.14
-        },
-        "market_value": {
-          "from": 54126143.76,
-          "to": 58456821.7
-        },
-        "shares": {
-          "from": 54126143.76,
-          "to": 58456821.7
-        }
-      }
-    },
-    {
-      "ticker": "V",
-      "changes": {
-        "market_value": {
-          "from": 274035837.63,
-          "to": 277418009.64
-        },
-        "shares": {
-          "from": 274035837.63,
-          "to": 277418009.64
-        }
-      }
-    },
-    {
-      "ticker": "AMAT",
-      "changes": {
-        "weight": {
-          "from": 0.87,
-          "to": 0.89
-        },
-        "market_value": {
-          "from": 350659095.42,
-          "to": 362953571.8
-        },
-        "shares": {
-          "from": 350659095.42,
-          "to": 362953571.8
-        },
-        "name": {
-          "from": "APPLIED MATERIAL INC",
-          "to": "APPLIED MATERIAL"
-        }
-      }
-    },
-    {
-      "ticker": "META",
-      "changes": {
-        "weight": {
-          "from": 2.46,
-          "to": 2.49
-        },
-        "market_value": {
-          "from": 988580459.24,
-          "to": 1019651083.2
-        },
-        "shares": {
-          "from": 988580459.24,
-          "to": 1019651083.2
-        }
-      }
-    },
-    {
-      "ticker": "IBM",
-      "changes": {
-        "market_value": {
-          "from": 102043389.87,
-          "to": 103991910.96
-        },
-        "shares": {
-          "from": 102043389.87,
-          "to": 103991910.96
-        }
-      }
-    },
-    {
-      "ticker": "NOW",
-      "changes": {
-        "market_value": {
-          "from": 152853903.36,
-          "to": 153939516.8
-        },
-        "shares": {
-          "from": 152853903.36,
-          "to": 153939516.8
-        }
-      }
-    },
-    {
-      "ticker": "INSM",
-      "changes": {
-        "market_value": {
-          "from": 26619453.0,
-          "to": 26643862.56
-        },
-        "shares": {
-          "from": 26619453.0,
-          "to": 26643862.56
-        }
-      }
-    },
-    {
-      "ticker": "DVA",
-      "changes": {
-        "market_value": {
-          "from": 3906.48,
-          "to": 3947.76
-        },
-        "shares": {
-          "from": 3906.48,
-          "to": 3947.76
-        }
-      }
-    },
-    {
-      "ticker": "MDB",
-      "changes": {
-        "market_value": {
-          "from": 20945058.12,
-          "to": 21388497.68
-        },
-        "shares": {
-          "from": 20945058.12,
-          "to": 21388497.68
-        }
-      }
-    },
-    {
-      "ticker": "ZBH",
-      "changes": {
-        "market_value": {
-          "from": 8804.8,
-          "to": 8834.4
-        },
-        "shares": {
-          "from": 8804.8,
-          "to": 8834.4
-        }
-      }
-    },
-    {
-      "ticker": "QCOM",
-      "changes": {
-        "market_value": {
-          "from": 51527316.6,
-          "to": 54777382.66
-        },
-        "shares": {
-          "from": 51527316.6,
-          "to": 54777382.66
-        }
-      }
-    },
-    {
-      "ticker": "CACI",
-      "changes": {
-        "market_value": {
-          "from": 10919153.04,
-          "to": 11135222.16
-        },
-        "shares": {
-          "from": 10919153.04,
-          "to": 11135222.16
-        }
-      }
-    },
-    {
-      "ticker": "ADI",
-      "changes": {
-        "market_value": {
-          "from": 16313484.27,
-          "to": 16947772.0
-        },
-        "shares": {
-          "from": 16313484.27,
-          "to": 16947772.0
-        }
-      }
-    },
-    {
-      "ticker": "HALO",
-      "changes": {
-        "market_value": {
-          "from": 16570634.86,
-          "to": 16519279.2
-        },
-        "shares": {
-          "from": 16570634.86,
-          "to": 16519279.2
-        }
-      }
-    },
-    {
-      "ticker": "SOFI",
-      "changes": {
-        "market_value": {
-          "from": 18014158.81,
-          "to": 18430531.63
-        },
-        "shares": {
-          "from": 18014158.81,
-          "to": 18430531.63
-        }
-      }
-    },
-    {
-      "ticker": "ILMN",
-      "changes": {
-        "market_value": {
-          "from": 15707369.76,
-          "to": 16129193.04
-        },
-        "shares": {
-          "from": 15707369.76,
-          "to": 16129193.04
-        },
-        "name": {
-          "from": "ILLUMINA INC",
-          "to": "ILLUMINA"
-        }
-      }
-    },
-    {
-      "ticker": "YUM",
-      "changes": {
-        "market_value": {
-          "from": 10027.2,
-          "to": 10018.2
-        },
-        "shares": {
-          "from": 10027.2,
-          "to": 10018.2
-        }
-      }
-    },
-    {
-      "ticker": "ABNB",
-      "changes": {
-        "market_value": {
-          "from": 31670091.2,
-          "to": 32964723.36
-        },
-        "shares": {
-          "from": 31670091.2,
-          "to": 32964723.36
-        }
-      }
-    },
-    {
-      "ticker": "MCD",
-      "changes": {
-        "weight": {
-          "from": 0.27,
-          "to": 0.26
-        },
-        "market_value": {
-          "from": 107328847.5,
-          "to": 107012649.9
-        },
-        "shares": {
-          "from": 107328847.5,
-          "to": 107012649.9
-        }
-      }
+      "ticker": "AA",
+      "name": "ALCOA CORP",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 21223.8,
+      "quantity_prior": 20515.95,
+      "quantity_pct_change": 3.4502,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 21223.8,
+      "price_today": null
     },
     {
       "ticker": "AAPL",
-      "changes": {
-        "weight": {
-          "from": 8.71,
-          "to": 8.63
-        },
-        "market_value": {
-          "from": 3505400801.96,
-          "to": 3535135560.32
-        },
-        "shares": {
-          "from": 3505400801.96,
-          "to": 3535135560.32
-        }
-      }
-    },
-    {
-      "ticker": "AMGN",
-      "changes": {
-        "market_value": {
-          "from": 49088604.12,
-          "to": 49602516.32
-        },
-        "shares": {
-          "from": 49088604.12,
-          "to": 49602516.32
-        }
-      }
-    },
-    {
-      "ticker": "MCK",
-      "changes": {
-        "market_value": {
-          "from": 94057577.24,
-          "to": 93927706.86
-        },
-        "shares": {
-          "from": 94057577.24,
-          "to": 93927706.86
-        }
-      }
-    },
-    {
-      "ticker": "SCHW",
-      "changes": {
-        "market_value": {
-          "from": 80413070.85,
-          "to": 80950575.62
-        },
-        "shares": {
-          "from": 80413070.85,
-          "to": 80950575.62
-        }
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "changes": {
-        "weight": {
-          "from": 5.82,
-          "to": 5.77
-        },
-        "market_value": {
-          "from": 2344000892.7,
-          "to": 2363054326.49
-        },
-        "shares": {
-          "from": 2344000892.7,
-          "to": 2363054326.49
-        }
-      }
-    },
-    {
-      "ticker": "SYK",
-      "changes": {
-        "market_value": {
-          "from": 13545701.0,
-          "to": 13603451.92
-        },
-        "shares": {
-          "from": 13545701.0,
-          "to": 13603451.92
-        }
-      }
-    },
-    {
-      "ticker": "MSTR",
-      "changes": {
-        "market_value": {
-          "from": 6711922.36,
-          "to": 6852407.1
-        },
-        "shares": {
-          "from": 6711922.36,
-          "to": 6852407.1
-        }
-      }
-    },
-    {
-      "ticker": "APA",
-      "changes": {
-        "market_value": {
-          "from": 8732.16,
-          "to": 8851.2
-        },
-        "shares": {
-          "from": 8732.16,
-          "to": 8851.2
-        }
-      }
-    },
-    {
-      "ticker": "ZS",
-      "changes": {
-        "weight": {
-          "from": 0.03,
-          "to": 0.04
-        },
-        "market_value": {
-          "from": 13954332.7,
-          "to": 14478367.95
-        },
-        "shares": {
-          "from": 13954332.7,
-          "to": 14478367.95
-        }
-      }
-    },
-    {
-      "ticker": "DT",
-      "changes": {
-        "market_value": {
-          "from": 13770553.74,
-          "to": 13795992.6
-        },
-        "shares": {
-          "from": 13770553.74,
-          "to": 13795992.6
-        }
-      }
-    },
-    {
-      "ticker": "HWM",
-      "changes": {
-        "market_value": {
-          "from": 55777147.13,
-          "to": 57461680.41
-        },
-        "shares": {
-          "from": 55777147.13,
-          "to": 57461680.41
-        }
-      }
-    },
-    {
-      "ticker": "PG",
-      "changes": {
-        "weight": {
-          "from": 0.89,
-          "to": 0.88
-        },
-        "market_value": {
-          "from": 359755922.19,
-          "to": 359043875.94
-        },
-        "shares": {
-          "from": 359755922.19,
-          "to": 359043875.94
-        }
-      }
-    },
-    {
-      "ticker": "JAZZ",
-      "changes": {
-        "market_value": {
-          "from": 8830.44,
-          "to": 8865.0
-        },
-        "shares": {
-          "from": 8830.44,
-          "to": 8865.0
-        }
-      }
-    },
-    {
-      "ticker": "PNC",
-      "changes": {
-        "market_value": {
-          "from": 9253.86,
-          "to": 9353.4
-        },
-        "shares": {
-          "from": 9253.86,
-          "to": 9353.4
-        }
-      }
-    },
-    {
-      "ticker": "NBIX",
-      "changes": {
-        "market_value": {
-          "from": 31316232.0,
-          "to": 31166492.76
-        },
-        "shares": {
-          "from": 31316232.0,
-          "to": 31166492.76
-        }
-      }
-    },
-    {
-      "ticker": "INTC",
-      "changes": {
-        "weight": {
-          "from": 0.42,
-          "to": 0.44
-        },
-        "market_value": {
-          "from": 170929365.62,
-          "to": 180152081.2
-        },
-        "shares": {
-          "from": 170929365.62,
-          "to": 180152081.2
-        }
-      }
-    },
-    {
-      "ticker": "CSCO",
-      "changes": {
-        "weight": {
-          "from": 1.21,
-          "to": 1.22
-        },
-        "market_value": {
-          "from": 486518319.6,
-          "to": 501264777.92
-        },
-        "shares": {
-          "from": 486518319.6,
-          "to": 501264777.92
-        }
-      }
-    },
-    {
-      "ticker": "VIRT",
-      "changes": {
-        "market_value": {
-          "from": 9476.88,
-          "to": 9623.04
-        },
-        "shares": {
-          "from": 9476.88,
-          "to": 9623.04
-        }
-      }
-    },
-    {
-      "ticker": "EIX",
-      "changes": {
-        "market_value": {
-          "from": 16227.84,
-          "to": 16263.68
-        },
-        "shares": {
-          "from": 16227.84,
-          "to": 16263.68
-        }
-      }
-    },
-    {
-      "ticker": "SOLS",
-      "changes": {
-        "market_value": {
-          "from": 3945.06,
-          "to": 3967.38
-        },
-        "shares": {
-          "from": 3945.06,
-          "to": 3967.38
-        }
-      }
-    },
-    {
-      "ticker": "KEYS",
-      "changes": {
-        "market_value": {
-          "from": 9409571.19,
-          "to": 9799662.18
-        },
-        "shares": {
-          "from": 9409571.19,
-          "to": 9799662.18
-        }
-      }
-    },
-    {
-      "ticker": "VLO",
-      "changes": {
-        "market_value": {
-          "from": 163320751.0,
-          "to": 166578122.63
-        },
-        "shares": {
-          "from": 163320751.0,
-          "to": 166578122.63
-        }
-      }
-    },
-    {
-      "ticker": "GS",
-      "changes": {
-        "market_value": {
-          "from": 378485873.97,
-          "to": 384140414.51
-        },
-        "shares": {
-          "from": 378485873.97,
-          "to": 384140414.51
-        }
-      }
-    },
-    {
-      "ticker": "TXN",
-      "changes": {
-        "weight": {
-          "from": 0.11,
-          "to": 0.12
-        },
-        "market_value": {
-          "from": 45398674.75,
-          "to": 47365174.35
-        },
-        "shares": {
-          "from": 45398674.75,
-          "to": 47365174.35
-        }
-      }
-    },
-    {
-      "ticker": "BAC",
-      "changes": {
-        "weight": {
-          "from": 1.71,
-          "to": 1.7
-        },
-        "market_value": {
-          "from": 687993873.54,
-          "to": 695614995.11
-        },
-        "shares": {
-          "from": 687993873.54,
-          "to": 695614995.11
-        }
-      }
-    },
-    {
-      "ticker": "GE",
-      "changes": {
-        "market_value": {
-          "from": 216139152.6,
-          "to": 220919305.44
-        },
-        "shares": {
-          "from": 216139152.6,
-          "to": 220919305.44
-        }
-      }
-    },
-    {
-      "ticker": "ODFL",
-      "changes": {
-        "market_value": {
-          "from": 3970021.8,
-          "to": 4001411.34
-        },
-        "shares": {
-          "from": 3970021.8,
-          "to": 4001411.34
-        }
-      }
-    },
-    {
-      "ticker": "FDXF",
-      "changes": {
-        "market_value": {
-          "from": 7299121.77,
-          "to": 7445441.79
-        },
-        "shares": {
-          "from": 7299121.77,
-          "to": 7445441.79
-        }
-      }
-    },
-    {
-      "ticker": "CRH",
-      "changes": {
-        "market_value": {
-          "from": 37341988.6,
-          "to": 37658738.62
-        },
-        "shares": {
-          "from": 37341988.6,
-          "to": 37658738.62
-        }
-      }
-    },
-    {
-      "ticker": "FIX",
-      "changes": {
-        "market_value": {
-          "from": 47342416.9,
-          "to": 48600367.04
-        },
-        "shares": {
-          "from": 47342416.9,
-          "to": 48600367.04
-        }
-      }
-    },
-    {
-      "ticker": "CBOE",
-      "changes": {
-        "market_value": {
-          "from": 53911239.2,
-          "to": 53807033.28
-        },
-        "shares": {
-          "from": 53911239.2,
-          "to": 53807033.28
-        }
-      }
-    },
-    {
-      "ticker": "DUK",
-      "changes": {
-        "weight": {
-          "from": 1.06,
-          "to": 1.05
-        },
-        "market_value": {
-          "from": 428664184.2,
-          "to": 428763957.48
-        },
-        "shares": {
-          "from": 428664184.2,
-          "to": 428763957.48
-        }
-      }
-    },
-    {
-      "ticker": "SNPS",
-      "changes": {
-        "weight": {
-          "from": 0.02,
-          "to": 0.03
-        },
-        "market_value": {
-          "from": 9917008.29,
-          "to": 10285413.95
-        },
-        "shares": {
-          "from": 9917008.29,
-          "to": 10285413.95
-        }
-      }
-    },
-    {
-      "ticker": "VRTX",
-      "changes": {
-        "weight": {
-          "from": 0.11,
-          "to": 0.1
-        },
-        "market_value": {
-          "from": 44845283.52,
-          "to": 42502591.56
-        },
-        "shares": {
-          "from": 44845283.52,
-          "to": 42502591.56
-        }
-      }
-    },
-    {
-      "ticker": "MDT",
-      "changes": {
-        "weight": {
-          "from": 0.7,
-          "to": 0.69
-        },
-        "market_value": {
-          "from": 283467008.22,
-          "to": 281592978.59
-        },
-        "shares": {
-          "from": 283467008.22,
-          "to": 281592978.59
-        }
-      }
-    },
-    {
-      "ticker": "PWR",
-      "changes": {
-        "market_value": {
-          "from": 22678174.35,
-          "to": 23288446.6
-        },
-        "shares": {
-          "from": 22678174.35,
-          "to": 23288446.6
-        }
-      }
-    },
-    {
-      "ticker": "TWLO",
-      "changes": {
-        "market_value": {
-          "from": 17151728.09,
-          "to": 17611604.85
-        },
-        "shares": {
-          "from": 17151728.09,
-          "to": 17611604.85
-        }
-      }
-    },
-    {
-      "ticker": "GILD",
-      "changes": {
-        "weight": {
-          "from": 0.6,
-          "to": 0.59
-        },
-        "market_value": {
-          "from": 239654491.28,
-          "to": 240044568.0
-        },
-        "shares": {
-          "from": 239654491.28,
-          "to": 240044568.0
-        }
-      }
-    },
-    {
-      "ticker": "HUBS",
-      "changes": {
-        "market_value": {
-          "from": 13950586.65,
-          "to": 13769493.75
-        },
-        "shares": {
-          "from": 13950586.65,
-          "to": 13769493.75
-        }
-      }
-    },
-    {
-      "ticker": "LNG",
-      "changes": {
-        "market_value": {
-          "from": 8455.72,
-          "to": 8541.12
-        },
-        "shares": {
-          "from": 8455.72,
-          "to": 8541.12
-        }
-      }
-    },
-    {
-      "ticker": "UTHR",
-      "changes": {
-        "market_value": {
-          "from": 47727317.34,
-          "to": 48304144.08
-        },
-        "shares": {
-          "from": 47727317.34,
-          "to": 48304144.08
-        }
-      }
-    },
-    {
-      "ticker": "DGX",
-      "changes": {
-        "market_value": {
-          "from": 9563.04,
-          "to": 9478.44
-        },
-        "shares": {
-          "from": 9563.04,
-          "to": 9478.44
-        }
-      }
-    },
-    {
-      "ticker": "MPC",
-      "changes": {
-        "market_value": {
-          "from": 14543.34,
-          "to": 15111.6
-        },
-        "shares": {
-          "from": 14543.34,
-          "to": 15111.6
-        }
-      }
+      "name": "APPLE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 3535135560.32,
+      "quantity_prior": 3505400801.96,
+      "quantity_pct_change": 0.8483,
+      "pct_of_fund_today": 8.63,
+      "pct_of_fund_prior": 8.71,
+      "pct_of_fund_change": -0.08,
+      "market_value_today": 3535135560.32,
+      "price_today": null
     },
     {
       "ticker": "ABBV",
-      "changes": {
-        "weight": {
-          "from": 0.56,
-          "to": 0.55
-        },
-        "market_value": {
-          "from": 226986067.44,
-          "to": 225017005.24
-        },
-        "shares": {
-          "from": 226986067.44,
-          "to": 225017005.24
-        }
-      }
-    },
-    {
-      "ticker": "HOOD",
-      "changes": {
-        "market_value": {
-          "from": 21253912.68,
-          "to": 21948755.52
-        },
-        "shares": {
-          "from": 21253912.68,
-          "to": 21948755.52
-        }
-      }
-    },
-    {
-      "ticker": "FIVE",
-      "changes": {
-        "market_value": {
-          "from": 34016151.57,
-          "to": 33561194.58
-        },
-        "shares": {
-          "from": 34016151.57,
-          "to": 33561194.58
-        }
-      }
-    },
-    {
-      "ticker": "BNY",
-      "changes": {
-        "market_value": {
-          "from": 15584096.84,
-          "to": 15851238.9
-        },
-        "shares": {
-          "from": 15584096.84,
-          "to": 15851238.9
-        }
-      }
-    },
-    {
-      "ticker": "FTAI",
-      "changes": {
-        "market_value": {
-          "from": 9528961.89,
-          "to": 9789515.21
-        },
-        "shares": {
-          "from": 9528961.89,
-          "to": 9789515.21
-        }
-      }
-    },
-    {
-      "ticker": "JPM",
-      "changes": {
-        "weight": {
-          "from": 2.83,
-          "to": 2.84
-        },
-        "market_value": {
-          "from": 1139330567.22,
-          "to": 1161886386.32
-        },
-        "shares": {
-          "from": 1139330567.22,
-          "to": 1161886386.32
-        }
-      }
-    },
-    {
-      "ticker": "INCY",
-      "changes": {
-        "market_value": {
-          "from": 11745.6,
-          "to": 11772.48
-        },
-        "shares": {
-          "from": 11745.6,
-          "to": 11772.48
-        }
-      }
-    },
-    {
-      "ticker": "APH",
-      "changes": {
-        "market_value": {
-          "from": 240751244.16,
-          "to": 247576381.52
-        },
-        "shares": {
-          "from": 240751244.16,
-          "to": 247576381.52
-        }
-      }
-    },
-    {
-      "ticker": "XTSLA",
-      "changes": {
-        "weight": {
-          "from": 0.32,
-          "to": 0.33
-        },
-        "market_value": {
-          "from": 127840000.0,
-          "to": 136560000.0
-        },
-        "shares": {
-          "from": 127840000.0,
-          "to": 136560000.0
-        }
-      }
-    },
-    {
-      "ticker": "TPR",
-      "changes": {
-        "market_value": {
-          "from": 19974600.0,
-          "to": 19734154.98
-        },
-        "shares": {
-          "from": 19974600.0,
-          "to": 19734154.98
-        }
-      }
-    },
-    {
-      "ticker": "CRWD",
-      "changes": {
-        "weight": {
-          "from": 0.34,
-          "to": 0.35
-        },
-        "market_value": {
-          "from": 137850840.4,
-          "to": 143076590.4
-        },
-        "shares": {
-          "from": 137850840.4,
-          "to": 143076590.4
-        }
-      }
-    },
-    {
-      "ticker": "DECK",
-      "changes": {
-        "market_value": {
-          "from": 7167789.0,
-          "to": 7284615.66
-        },
-        "shares": {
-          "from": 7167789.0,
-          "to": 7284615.66
-        }
-      }
-    },
-    {
-      "ticker": "STX",
-      "changes": {
-        "weight": {
-          "from": 0.23,
-          "to": 0.24
-        },
-        "market_value": {
-          "from": 92146859.7,
-          "to": 99444859.2
-        },
-        "shares": {
-          "from": 92146859.7,
-          "to": 99444859.2
-        }
-      }
-    },
-    {
-      "ticker": "NFLX",
-      "changes": {
-        "market_value": {
-          "from": 292491351.88,
-          "to": 300021757.2
-        },
-        "shares": {
-          "from": 292491351.88,
-          "to": 300021757.2
-        }
-      }
-    },
-    {
-      "ticker": "OMC",
-      "changes": {
-        "market_value": {
-          "from": 19772237.2,
-          "to": 20108906.9
-        },
-        "shares": {
-          "from": 19772237.2,
-          "to": 20108906.9
-        }
-      }
-    },
-    {
-      "ticker": "NTRA",
-      "changes": {
-        "market_value": {
-          "from": 11511107.33,
-          "to": 11616074.21
-        },
-        "shares": {
-          "from": 11511107.33,
-          "to": 11616074.21
-        }
-      }
-    },
-    {
-      "ticker": "AU",
-      "changes": {
-        "market_value": {
-          "from": 59624.1,
-          "to": 62745.3
-        },
-        "shares": {
-          "from": 59624.1,
-          "to": 62745.3
-        }
-      }
-    },
-    {
-      "ticker": "ALAB",
-      "changes": {
-        "market_value": {
-          "from": 23234232.78,
-          "to": 25252475.08
-        },
-        "shares": {
-          "from": 23234232.78,
-          "to": 25252475.08
-        }
-      }
-    },
-    {
-      "ticker": "MTZ",
-      "changes": {
-        "market_value": {
-          "from": 13366076.49,
-          "to": 13669989.15
-        },
-        "shares": {
-          "from": 13366076.49,
-          "to": 13669989.15
-        }
-      }
-    },
-    {
-      "ticker": "MRNA",
-      "changes": {
-        "market_value": {
-          "from": 5795945.8,
-          "to": 6001571.36
-        },
-        "shares": {
-          "from": 5795945.8,
-          "to": 6001571.36
-        }
-      }
-    },
-    {
-      "ticker": "STT",
-      "changes": {
-        "market_value": {
-          "from": 26860685.28,
-          "to": 27305931.38
-        },
-        "shares": {
-          "from": 26860685.28,
-          "to": 27305931.38
-        }
-      }
-    },
-    {
-      "ticker": "LDOS",
-      "changes": {
-        "market_value": {
-          "from": 8787721.74,
-          "to": 8867080.86
-        },
-        "shares": {
-          "from": 8787721.74,
-          "to": 8867080.86
-        }
-      }
-    },
-    {
-      "ticker": "JCI",
-      "changes": {
-        "market_value": {
-          "from": 12137443.5,
-          "to": 12198050.28
-        },
-        "shares": {
-          "from": 12137443.5,
-          "to": 12198050.28
-        }
-      }
-    },
-    {
-      "ticker": "MOH",
-      "changes": {
-        "market_value": {
-          "from": 9870.24,
-          "to": 9738.24
-        },
-        "shares": {
-          "from": 9870.24,
-          "to": 9738.24
-        },
-        "name": {
-          "from": "MOLINA HEALTHCARE INC",
-          "to": "MOLINA HEALTHCARE"
-        }
-      }
-    },
-    {
-      "ticker": "TIGO",
-      "changes": {
-        "market_value": {
-          "from": 19948.32,
-          "to": 20021.4
-        },
-        "shares": {
-          "from": 19948.32,
-          "to": 20021.4
-        }
-      }
-    },
-    {
-      "ticker": "MNST",
-      "changes": {
-        "market_value": {
-          "from": 4089.6,
-          "to": 4088.64
-        },
-        "shares": {
-          "from": 4089.6,
-          "to": 4088.64
-        }
-      }
-    },
-    {
-      "ticker": "CVNA",
-      "changes": {
-        "market_value": {
-          "from": 4238982.4,
-          "to": 4379649.6
-        },
-        "shares": {
-          "from": 4238982.4,
-          "to": 4379649.6
-        }
-      }
-    },
-    {
-      "ticker": "RBLX",
-      "changes": {
-        "market_value": {
-          "from": 37469642.13,
-          "to": 38654438.66
-        },
-        "shares": {
-          "from": 37469642.13,
-          "to": 38654438.66
-        }
-      }
-    },
-    {
-      "ticker": "ICE",
-      "changes": {
-        "market_value": {
-          "from": 10437091.38,
-          "to": 10478790.92
-        },
-        "shares": {
-          "from": 10437091.38,
-          "to": 10478790.92
-        }
-      }
-    },
-    {
-      "ticker": "NU",
-      "changes": {
-        "market_value": {
-          "from": 3893.4,
-          "to": 4066.65
-        },
-        "shares": {
-          "from": 3893.4,
-          "to": 4066.65
-        }
-      }
-    },
-    {
-      "ticker": "KHC",
-      "changes": {
-        "market_value": {
-          "from": 4877919.53,
-          "to": 4874981.19
-        },
-        "shares": {
-          "from": 4877919.53,
-          "to": 4874981.19
-        }
-      }
-    },
-    {
-      "ticker": "AMD",
-      "changes": {
-        "weight": {
-          "from": 1.32,
-          "to": 1.36
-        },
-        "market_value": {
-          "from": 531896863.82,
-          "to": 556232308.0
-        },
-        "shares": {
-          "from": 531896863.82,
-          "to": 556232308.0
-        }
-      }
-    },
-    {
-      "ticker": "AZO",
-      "changes": {
-        "market_value": {
-          "from": 9086503.74,
-          "to": 9072491.49
-        },
-        "shares": {
-          "from": 9086503.74,
-          "to": 9072491.49
-        }
-      }
-    },
-    {
-      "ticker": "NOC",
-      "changes": {
-        "market_value": {
-          "from": 45346906.1,
-          "to": 45817074.94
-        },
-        "shares": {
-          "from": 45346906.1,
-          "to": 45817074.94
-        }
-      }
-    },
-    {
-      "ticker": "SPGI",
-      "changes": {
-        "market_value": {
-          "from": 9817908.66,
-          "to": 9830408.12
-        },
-        "shares": {
-          "from": 9817908.66,
-          "to": 9830408.12
-        }
-      }
-    },
-    {
-      "ticker": "PFE",
-      "changes": {
-        "market_value": {
-          "from": 122127495.08,
-          "to": 122404132.4
-        },
-        "shares": {
-          "from": 122127495.08,
-          "to": 122404132.4
-        }
-      }
-    },
-    {
-      "ticker": "M",
-      "changes": {
-        "market_value": {
-          "from": 2170.8,
-          "to": 2197.8
-        },
-        "shares": {
-          "from": 2170.8,
-          "to": 2197.8
-        }
-      }
-    },
-    {
-      "ticker": "MPWR",
-      "changes": {
-        "market_value": {
-          "from": 9062463.18,
-          "to": 9598971.76
-        },
-        "shares": {
-          "from": 9062463.18,
-          "to": 9598971.76
-        },
-        "name": {
-          "from": "MONOLITHIC POWER SYSTEMS INC",
-          "to": "MONOLITHIC POWER SYSTEMS"
-        }
-      }
-    },
-    {
-      "ticker": "HII",
-      "changes": {
-        "market_value": {
-          "from": 10776.24,
-          "to": 10961.28
-        },
-        "shares": {
-          "from": 10776.24,
-          "to": 10961.28
-        }
-      }
-    },
-    {
-      "ticker": "PLD",
-      "changes": {
-        "weight": {
-          "from": 0.28,
-          "to": 0.27
-        },
-        "market_value": {
-          "from": 111949887.61,
-          "to": 111896903.75
-        },
-        "shares": {
-          "from": 111949887.61,
-          "to": 111896903.75
-        }
-      }
-    },
-    {
-      "ticker": "PM",
-      "changes": {
-        "market_value": {
-          "from": 97916682.24,
-          "to": 99781144.8
-        },
-        "shares": {
-          "from": 97916682.24,
-          "to": 99781144.8
-        }
-      }
-    },
-    {
-      "ticker": "DE",
-      "changes": {
-        "market_value": {
-          "from": 184327865.08,
-          "to": 188159424.0
-        },
-        "shares": {
-          "from": 184327865.08,
-          "to": 188159424.0
-        }
-      }
-    },
-    {
-      "ticker": "MRP",
-      "changes": {
-        "market_value": {
-          "from": 104.32,
-          "to": 104.52
-        },
-        "shares": {
-          "from": 104.32,
-          "to": 104.52
-        }
-      }
-    },
-    {
-      "ticker": "ORCL",
-      "changes": {
-        "market_value": {
-          "from": 93012489.92,
-          "to": 95937486.12
-        },
-        "shares": {
-          "from": 93012489.92,
-          "to": 95937486.12
-        }
-      }
-    },
-    {
-      "ticker": "HIG",
-      "changes": {
-        "weight": {
-          "from": 0.62,
-          "to": 0.61
-        },
-        "market_value": {
-          "from": 251038170.56,
-          "to": 250718341.72
-        },
-        "shares": {
-          "from": 251038170.56,
-          "to": 250718341.72
-        }
-      }
-    },
-    {
-      "ticker": "RVMD",
-      "changes": {
-        "market_value": {
-          "from": 21401700.43,
-          "to": 21199289.02
-        },
-        "shares": {
-          "from": 21401700.43,
-          "to": 21199289.02
-        }
-      }
-    },
-    {
-      "ticker": "TSLA",
-      "changes": {
-        "weight": {
-          "from": 1.74,
-          "to": 1.8
-        },
-        "market_value": {
-          "from": 701777594.42,
-          "to": 738557200.0
-        },
-        "shares": {
-          "from": 701777594.42,
-          "to": 738557200.0
-        }
-      }
-    },
-    {
-      "ticker": "TRV",
-      "changes": {
-        "weight": {
-          "from": 1.61,
-          "to": 1.59
-        },
-        "market_value": {
-          "from": 649958036.28,
-          "to": 650746782.92
-        },
-        "shares": {
-          "from": 649958036.28,
-          "to": 650746782.92
-        }
-      }
-    },
-    {
-      "ticker": "WM",
-      "changes": {
-        "market_value": {
-          "from": 19849226.43,
-          "to": 19787970.71
-        },
-        "shares": {
-          "from": 19849226.43,
-          "to": 19787970.71
-        }
-      }
-    },
-    {
-      "ticker": "BRK B",
-      "changes": {
-        "weight": {
-          "from": 1.53,
-          "to": 1.51
-        },
-        "market_value": {
-          "from": 617267197.96,
-          "to": 618931060.09
-        },
-        "shares": {
-          "from": 617267197.96,
-          "to": 618931060.09
-        }
-      }
-    },
-    {
-      "ticker": "WMT",
-      "changes": {
-        "weight": {
-          "from": 1.2,
-          "to": 1.19
-        },
-        "market_value": {
-          "from": 481608311.58,
-          "to": 486028208.27
-        },
-        "shares": {
-          "from": 481608311.58,
-          "to": 486028208.27
-        }
-      }
-    },
-    {
-      "ticker": "NTNX",
-      "changes": {
-        "market_value": {
-          "from": 4167.0,
-          "to": 4185.0
-        },
-        "shares": {
-          "from": 4167.0,
-          "to": 4185.0
-        }
-      }
-    },
-    {
-      "ticker": "DIS",
-      "changes": {
-        "market_value": {
-          "from": 108515008.8,
-          "to": 109949229.16
-        },
-        "shares": {
-          "from": 108515008.8,
-          "to": 109949229.16
-        }
-      }
-    },
-    {
-      "ticker": "HD",
-      "changes": {
-        "weight": {
-          "from": 0.29,
-          "to": 0.28
-        },
-        "market_value": {
-          "from": 116069586.66,
-          "to": 116373643.15
-        },
-        "shares": {
-          "from": 116069586.66,
-          "to": 116373643.15
-        }
-      }
-    },
-    {
-      "ticker": "ISRG",
-      "changes": {
-        "market_value": {
-          "from": 101943943.92,
-          "to": 102676222.76
-        },
-        "shares": {
-          "from": 101943943.92,
-          "to": 102676222.76
-        }
-      }
-    },
-    {
-      "ticker": "WWD",
-      "changes": {
-        "market_value": {
-          "from": 43932411.6,
-          "to": 44940149.8
-        },
-        "shares": {
-          "from": 43932411.6,
-          "to": 44940149.8
-        }
-      }
-    },
-    {
-      "ticker": "BKNG",
-      "changes": {
-        "market_value": {
-          "from": 165382282.0,
-          "to": 166392999.9
-        },
-        "shares": {
-          "from": 165382282.0,
-          "to": 166392999.9
-        }
-      }
-    },
-    {
-      "ticker": "MRK",
-      "changes": {
-        "market_value": {
-          "from": 18830284.96,
-          "to": 18971644.72
-        },
-        "shares": {
-          "from": 18830284.96,
-          "to": 18971644.72
-        },
-        "name": {
-          "from": "MERCK & CO INC",
-          "to": "MERCK & CO"
-        }
-      }
-    },
-    {
-      "ticker": "DVN",
-      "changes": {
-        "market_value": {
-          "from": 8151673.5,
-          "to": 8227850.4
-        },
-        "shares": {
-          "from": 8151673.5,
-          "to": 8227850.4
-        }
-      }
-    },
-    {
-      "ticker": "CIEN",
-      "changes": {
-        "market_value": {
-          "from": 29011705.47,
-          "to": 30664132.38
-        },
-        "shares": {
-          "from": 29011705.47,
-          "to": 30664132.38
-        }
-      }
-    },
-    {
-      "ticker": "PEP",
-      "changes": {
-        "market_value": {
-          "from": 149132781.64,
-          "to": 149850426.0
-        },
-        "shares": {
-          "from": 149132781.64,
-          "to": 149850426.0
-        }
-      }
-    },
-    {
-      "ticker": "DLTR",
-      "changes": {
-        "market_value": {
-          "from": 9583446.02,
-          "to": 9353231.16
-        },
-        "shares": {
-          "from": 9583446.02,
-          "to": 9353231.16
-        }
-      }
-    },
-    {
-      "ticker": "CVX",
-      "changes": {
-        "weight": {
-          "from": 1.45,
-          "to": 1.43
-        },
-        "market_value": {
-          "from": 583695274.8,
-          "to": 587937954.1
-        },
-        "shares": {
-          "from": 583695274.8,
-          "to": 587937954.1
-        }
-      }
-    },
-    {
-      "ticker": "RDDT",
-      "changes": {
-        "market_value": {
-          "from": 7078847.56,
-          "to": 7259439.44
-        },
-        "shares": {
-          "from": 7078847.56,
-          "to": 7259439.44
-        }
-      }
-    },
-    {
-      "ticker": "CRM",
-      "changes": {
-        "weight": {
-          "from": 1.35,
-          "to": 1.33
-        },
-        "market_value": {
-          "from": 541479497.0,
-          "to": 544310427.3
-        },
-        "shares": {
-          "from": 541479497.0,
-          "to": 544310427.3
-        }
-      }
-    },
-    {
-      "ticker": "CMG",
-      "changes": {
-        "weight": {
-          "from": 0.02,
-          "to": 0.01
-        },
-        "market_value": {
-          "from": 6089468.0,
-          "to": 6077412.72
-        },
-        "shares": {
-          "from": 6089468.0,
-          "to": 6077412.72
-        }
-      }
-    },
-    {
-      "ticker": "RBRK",
-      "changes": {
-        "market_value": {
-          "from": 5448382.14,
-          "to": 5697558.3
-        },
-        "shares": {
-          "from": 5448382.14,
-          "to": 5697558.3
-        }
-      }
-    },
-    {
-      "ticker": "OXY",
-      "changes": {
-        "market_value": {
-          "from": 10358.4,
-          "to": 10400.64
-        },
-        "shares": {
-          "from": 10358.4,
-          "to": 10400.64
-        }
-      }
-    },
-    {
-      "ticker": "ATI",
-      "changes": {
-        "market_value": {
-          "from": 35148229.77,
-          "to": 36370881.4
-        },
-        "shares": {
-          "from": 35148229.77,
-          "to": 36370881.4
-        }
-      }
-    },
-    {
-      "ticker": "ELV",
-      "changes": {
-        "market_value": {
-          "from": 5412543.3,
-          "to": 5462219.02
-        },
-        "shares": {
-          "from": 5412543.3,
-          "to": 5462219.02
-        },
-        "name": {
-          "from": "ELEVANCE HEALTH INC",
-          "to": "ELEVANCE HEALTH"
-        }
-      }
-    },
-    {
-      "ticker": "LHX",
-      "changes": {
-        "market_value": {
-          "from": 13127236.25,
-          "to": 13339889.97
-        },
-        "shares": {
-          "from": 13127236.25,
-          "to": 13339889.97
-        }
-      }
-    },
-    {
-      "ticker": "JNJ",
-      "changes": {
-        "weight": {
-          "from": 1.93,
-          "to": 1.9
-        },
-        "market_value": {
-          "from": 775729321.06,
-          "to": 780297493.43
-        },
-        "shares": {
-          "from": 775729321.06,
-          "to": 780297493.43
-        }
-      }
-    },
-    {
-      "ticker": "DINO",
-      "changes": {
-        "market_value": {
-          "from": 12349.44,
-          "to": 12509.28
-        },
-        "shares": {
-          "from": 12349.44,
-          "to": 12509.28
-        }
-      }
-    },
-    {
-      "ticker": "MELI",
-      "changes": {
-        "market_value": {
-          "from": 7075320.6,
-          "to": 7391740.24
-        },
-        "shares": {
-          "from": 7075320.6,
-          "to": 7391740.24
-        }
-      }
-    },
-    {
-      "ticker": "ON",
-      "changes": {
-        "market_value": {
-          "from": 6265057.04,
-          "to": 6643143.36
-        },
-        "shares": {
-          "from": 6265057.04,
-          "to": 6643143.36
-        }
-      }
-    },
-    {
-      "ticker": "COF",
-      "changes": {
-        "market_value": {
-          "from": 53912210.04,
-          "to": 54632575.39
-        },
-        "shares": {
-          "from": 53912210.04,
-          "to": 54632575.39
-        }
-      }
-    },
-    {
-      "ticker": "XOM",
-      "changes": {
-        "weight": {
-          "from": 2.27,
-          "to": 2.26
-        },
-        "market_value": {
-          "from": 913228634.24,
-          "to": 925505463.62
-        },
-        "shares": {
-          "from": 913228634.24,
-          "to": 925505463.62
-        }
-      }
-    },
-    {
-      "ticker": "NEE",
-      "changes": {
-        "market_value": {
-          "from": 150848323.47,
-          "to": 150059332.85
-        },
-        "shares": {
-          "from": 150848323.47,
-          "to": 150059332.85
-        }
-      }
-    },
-    {
-      "ticker": "NET",
-      "changes": {
-        "market_value": {
-          "from": 44513512.5,
-          "to": 46640251.71
-        },
-        "shares": {
-          "from": 44513512.5,
-          "to": 46640251.71
-        }
-      }
-    },
-    {
-      "ticker": "AA",
-      "changes": {
-        "market_value": {
-          "from": 20515.95,
-          "to": 21223.8
-        },
-        "shares": {
-          "from": 20515.95,
-          "to": 21223.8
-        }
-      }
-    },
-    {
-      "ticker": "UPS",
-      "changes": {
-        "market_value": {
-          "from": 5084815.52,
-          "to": 5138631.12
-        },
-        "shares": {
-          "from": 5084815.52,
-          "to": 5138631.12
-        }
-      }
-    },
-    {
-      "ticker": "ALNY",
-      "changes": {
-        "market_value": {
-          "from": 4729068.84,
-          "to": 4671442.4
-        },
-        "shares": {
-          "from": 4729068.84,
-          "to": 4671442.4
-        }
-      }
-    },
-    {
-      "ticker": "UBER",
-      "changes": {
-        "market_value": {
-          "from": 86021779.75,
-          "to": 86398388.07
-        },
-        "shares": {
-          "from": 86021779.75,
-          "to": 86398388.07
-        }
-      }
-    },
-    {
-      "ticker": "TJX",
-      "changes": {
-        "market_value": {
-          "from": 17916623.69,
-          "to": 17634971.97
-        },
-        "shares": {
-          "from": 17916623.69,
-          "to": 17634971.97
-        }
-      }
+      "name": "ABBVIE",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 225017005.24,
+      "quantity_prior": 226986067.44,
+      "quantity_pct_change": -0.8675,
+      "pct_of_fund_today": 0.55,
+      "pct_of_fund_prior": 0.56,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 225017005.24,
+      "price_today": null
+    },
+    {
+      "ticker": "ABNB",
+      "name": "AIRBNB CLASS A",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 32964723.36,
+      "quantity_prior": 31670091.2,
+      "quantity_pct_change": 4.0879,
+      "pct_of_fund_today": 0.08,
+      "pct_of_fund_prior": 0.08,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 32964723.36,
+      "price_today": null
+    },
+    {
+      "ticker": "ABT",
+      "name": "ABBOTT LABORATORIES",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 39236002.27,
+      "quantity_prior": 39204540.0,
+      "quantity_pct_change": 0.0803,
+      "pct_of_fund_today": 0.1,
+      "pct_of_fund_prior": 0.1,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 39236002.27,
+      "price_today": null
     },
     {
       "ticker": "ACN",
-      "changes": {
-        "market_value": {
-          "from": 100716009.55,
-          "to": 101297344.24
-        },
-        "shares": {
-          "from": 100716009.55,
-          "to": 101297344.24
-        }
-      }
-    },
-    {
-      "ticker": "FOXA",
-      "changes": {
-        "market_value": {
-          "from": 4977091.67,
-          "to": 5054118.02
-        },
-        "shares": {
-          "from": 4977091.67,
-          "to": 5054118.02
-        }
-      }
-    },
-    {
-      "ticker": "LEN",
-      "changes": {
-        "market_value": {
-          "from": 11537081.49,
-          "to": 11445751.59
-        },
-        "shares": {
-          "from": 11537081.49,
-          "to": 11445751.59
-        }
-      }
-    },
-    {
-      "ticker": "VEEV",
-      "changes": {
-        "market_value": {
-          "from": 13276061.3,
-          "to": 13263586.0
-        },
-        "shares": {
-          "from": 13276061.3,
-          "to": 13263586.0
-        }
-      }
-    },
-    {
-      "ticker": "LLY",
-      "changes": {
-        "weight": {
-          "from": 1.64,
-          "to": 1.61
-        },
-        "market_value": {
-          "from": 659088085.76,
-          "to": 659266867.16
-        },
-        "shares": {
-          "from": 659088085.76,
-          "to": 659266867.16
-        }
-      }
-    },
-    {
-      "ticker": "AMG",
-      "changes": {
-        "market_value": {
-          "from": 13233.6,
-          "to": 13520.88
-        },
-        "shares": {
-          "from": 13233.6,
-          "to": 13520.88
-        }
-      }
-    },
-    {
-      "ticker": "WDC",
-      "changes": {
-        "weight": {
-          "from": 0.31,
-          "to": 0.33
-        },
-        "market_value": {
-          "from": 126203744.1,
-          "to": 135331641.9
-        },
-        "shares": {
-          "from": 126203744.1,
-          "to": 135331641.9
-        }
-      }
-    },
-    {
-      "ticker": "DDOG",
-      "changes": {
-        "market_value": {
-          "from": 35097951.0,
-          "to": 36766996.5
-        },
-        "shares": {
-          "from": 35097951.0,
-          "to": 36766996.5
-        }
-      }
-    },
-    {
-      "ticker": "GOOGL",
-      "changes": {
-        "weight": {
-          "from": 2.15,
-          "to": 2.13
-        },
-        "market_value": {
-          "from": 866277842.7,
-          "to": 872314724.4
-        },
-        "shares": {
-          "from": 866277842.7,
-          "to": 872314724.4
-        }
-      }
-    },
-    {
-      "ticker": "KO",
-      "changes": {
-        "weight": {
-          "from": 0.34,
-          "to": 0.33
-        },
-        "market_value": {
-          "from": 135010397.55,
-          "to": 134768581.4
-        },
-        "shares": {
-          "from": 135010397.55,
-          "to": 134768581.4
-        }
-      }
-    },
-    {
-      "ticker": "FTNT",
-      "changes": {
-        "weight": {
-          "from": 0.13,
-          "to": 0.14
-        },
-        "market_value": {
-          "from": 53785878.72,
-          "to": 55595891.12
-        },
-        "shares": {
-          "from": 53785878.72,
-          "to": 55595891.12
-        }
-      }
-    },
-    {
-      "ticker": "SNDK",
-      "changes": {
-        "weight": {
-          "from": 0.15,
-          "to": 0.17
-        },
-        "market_value": {
-          "from": 61056182.55,
-          "to": 70813375.6
-        },
-        "shares": {
-          "from": 61056182.55,
-          "to": 70813375.6
-        }
-      }
-    },
-    {
-      "ticker": "RBC",
-      "changes": {
-        "market_value": {
-          "from": 6680.1,
-          "to": 6847.82
-        },
-        "shares": {
-          "from": 6680.1,
-          "to": 6847.82
-        }
-      }
-    },
-    {
-      "ticker": "MO",
-      "changes": {
-        "market_value": {
-          "from": 10068.96,
-          "to": 10149.48
-        },
-        "shares": {
-          "from": 10068.96,
-          "to": 10149.48
-        },
-        "name": {
-          "from": "ALTRIA GROUP INC",
-          "to": "ALTRIA GROUP"
-        }
-      }
-    },
-    {
-      "ticker": "AXP",
-      "changes": {
-        "market_value": {
-          "from": 2499.12,
-          "to": 2531.2
-        },
-        "shares": {
-          "from": 2499.12,
-          "to": 2531.2
-        }
-      }
-    },
-    {
-      "ticker": "C",
-      "changes": {
-        "market_value": {
-          "from": 496042916.74,
-          "to": 506014181.76
-        },
-        "shares": {
-          "from": 496042916.74,
-          "to": 506014181.76
-        }
-      }
-    },
-    {
-      "ticker": "TGT",
-      "changes": {
-        "market_value": {
-          "from": 12445650.52,
-          "to": 12429647.66
-        },
-        "shares": {
-          "from": 12445650.52,
-          "to": 12429647.66
-        }
-      }
-    },
-    {
-      "ticker": "MSFT",
-      "changes": {
-        "weight": {
-          "from": 4.7,
-          "to": 4.65
-        },
-        "market_value": {
-          "from": 1893836173.32,
-          "to": 1905422170.5
-        },
-        "shares": {
-          "from": 1893836173.32,
-          "to": 1905422170.5
-        }
-      }
-    },
-    {
-      "ticker": "AIG",
-      "changes": {
-        "weight": {
-          "from": 0.65,
-          "to": 0.64
-        },
-        "market_value": {
-          "from": 260864067.33,
-          "to": 261879226.05
-        },
-        "shares": {
-          "from": 260864067.33,
-          "to": 261879226.05
-        }
-      }
-    },
-    {
-      "ticker": "COHR",
-      "changes": {
-        "weight": {
-          "from": 0.05,
-          "to": 0.06
-        },
-        "market_value": {
-          "from": 22083538.78,
-          "to": 25194278.2
-        },
-        "shares": {
-          "from": 22083538.78,
-          "to": 25194278.2
-        }
-      }
-    },
-    {
-      "ticker": "ADM",
-      "changes": {
-        "market_value": {
-          "from": 17934339.72,
-          "to": 18249276.88
-        },
-        "shares": {
-          "from": 17934339.72,
-          "to": 18249276.88
-        }
-      }
-    },
-    {
-      "ticker": "DASH",
-      "changes": {
-        "market_value": {
-          "from": 10629964.8,
-          "to": 10727466.8
-        },
-        "shares": {
-          "from": 10629964.8,
-          "to": 10727466.8
-        }
-      }
-    },
-    {
-      "ticker": "MRVL",
-      "changes": {
-        "weight": {
-          "from": 0.23,
-          "to": 0.24
-        },
-        "market_value": {
-          "from": 91531591.84,
-          "to": 98265286.92
-        },
-        "shares": {
-          "from": 91531591.84,
-          "to": 98265286.92
-        }
-      }
-    },
-    {
-      "ticker": "GM",
-      "changes": {
-        "market_value": {
-          "from": 68289581.32,
-          "to": 69284299.2
-        },
-        "shares": {
-          "from": 68289581.32,
-          "to": 69284299.2
-        }
-      }
-    },
-    {
-      "ticker": "GEV",
-      "changes": {
-        "market_value": {
-          "from": 181025845.0,
-          "to": 186197404.13
-        },
-        "shares": {
-          "from": 181025845.0,
-          "to": 186197404.13
-        }
-      }
-    },
-    {
-      "ticker": "ANET",
-      "changes": {
-        "weight": {
-          "from": 0.11,
-          "to": 0.12
-        },
-        "market_value": {
-          "from": 44675959.69,
-          "to": 47609207.29
-        },
-        "shares": {
-          "from": 44675959.69,
-          "to": 47609207.29
-        }
-      }
-    },
-    {
-      "ticker": "INTU",
-      "changes": {
-        "market_value": {
-          "from": 98459915.76,
-          "to": 98554863.16
-        },
-        "shares": {
-          "from": 98459915.76,
-          "to": 98554863.16
-        }
-      }
-    },
-    {
-      "ticker": "CRS",
-      "changes": {
-        "market_value": {
-          "from": 9029610.54,
-          "to": 9218221.86
-        },
-        "shares": {
-          "from": 9029610.54,
-          "to": 9218221.86
-        }
-      }
-    },
-    {
-      "ticker": "VRT",
-      "changes": {
-        "market_value": {
-          "from": 31853270.1,
-          "to": 32839392.18
-        },
-        "shares": {
-          "from": 31853270.1,
-          "to": 32839392.18
-        }
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "changes": {
-        "weight": {
-          "from": 4.28,
-          "to": 4.38
-        },
-        "market_value": {
-          "from": 1724602019.01,
-          "to": 1793251907.56
-        },
-        "shares": {
-          "from": 1724602019.01,
-          "to": 1793251907.56
-        }
-      }
-    },
-    {
-      "ticker": "BMY",
-      "changes": {
-        "market_value": {
-          "from": 21679215.84,
-          "to": 21527686.4
-        },
-        "shares": {
-          "from": 21679215.84,
-          "to": 21527686.4
-        }
-      }
-    },
-    {
-      "ticker": "T",
-      "changes": {
-        "market_value": {
-          "from": 174014701.86,
-          "to": 175860452.46
-        },
-        "shares": {
-          "from": 174014701.86,
-          "to": 175860452.46
-        }
-      }
-    },
-    {
-      "ticker": "CME",
-      "changes": {
-        "weight": {
-          "from": 0.71,
-          "to": 0.7
-        },
-        "market_value": {
-          "from": 284279135.14,
-          "to": 285563794.3
-        },
-        "shares": {
-          "from": 284279135.14,
-          "to": 285563794.3
-        }
-      }
-    },
-    {
-      "ticker": "TEAM",
-      "changes": {
-        "market_value": {
-          "from": 31519037.49,
-          "to": 31864533.75
-        },
-        "shares": {
-          "from": 31519037.49,
-          "to": 31864533.75
-        }
-      }
-    },
-    {
-      "ticker": "PSX",
-      "changes": {
-        "market_value": {
-          "from": 71639892.48,
-          "to": 73484388.48
-        },
-        "shares": {
-          "from": 71639892.48,
-          "to": 73484388.48
-        }
-      }
-    },
-    {
-      "ticker": "TER",
-      "changes": {
-        "market_value": {
-          "from": 4804561.05,
-          "to": 5050266.96
-        },
-        "shares": {
-          "from": 4804561.05,
-          "to": 5050266.96
-        }
-      }
-    },
-    {
-      "ticker": "FDX",
-      "changes": {
-        "market_value": {
-          "from": 60524311.98,
-          "to": 61068614.4
-        },
-        "shares": {
-          "from": 60524311.98,
-          "to": 61068614.4
-        }
-      }
-    },
-    {
-      "ticker": "HON",
-      "changes": {
-        "market_value": {
-          "from": 9966527.6,
-          "to": 10117551.36
-        },
-        "shares": {
-          "from": 9966527.6,
-          "to": 10117551.36
-        }
-      }
-    },
-    {
-      "ticker": "CHRW",
-      "changes": {
-        "market_value": {
-          "from": 5951522.72,
-          "to": 6041171.96
-        },
-        "shares": {
-          "from": 5951522.72,
-          "to": 6041171.96
-        }
-      }
-    },
-    {
-      "ticker": "HCA",
-      "changes": {
-        "market_value": {
-          "from": 70978932.57,
-          "to": 72429741.63
-        },
-        "shares": {
-          "from": 70978932.57,
-          "to": 72429741.63
-        }
-      }
-    },
-    {
-      "ticker": "PGR",
-      "changes": {
-        "market_value": {
-          "from": 93165803.5,
-          "to": 93352364.38
-        },
-        "shares": {
-          "from": 93165803.5,
-          "to": 93352364.38
-        }
-      }
-    },
-    {
-      "ticker": "CPNG",
-      "changes": {
-        "market_value": {
-          "from": 724.05,
-          "to": 734.85
-        },
-        "shares": {
-          "from": 724.05,
-          "to": 734.85
-        }
-      }
-    },
-    {
-      "ticker": "HPE",
-      "changes": {
-        "market_value": {
-          "from": 29109435.94,
-          "to": 30497672.04
-        },
-        "shares": {
-          "from": 29109435.94,
-          "to": 30497672.04
-        }
-      }
-    },
-    {
-      "ticker": "ETN",
-      "changes": {
-        "market_value": {
-          "from": 157149417.56,
-          "to": 161185039.68
-        },
-        "shares": {
-          "from": 157149417.56,
-          "to": 161185039.68
-        }
-      }
-    },
-    {
-      "ticker": "ADSK",
-      "changes": {
-        "market_value": {
-          "from": 13625246.63,
-          "to": 13908561.72
-        },
-        "shares": {
-          "from": 13625246.63,
-          "to": 13908561.72
-        }
-      }
-    },
-    {
-      "ticker": "PLTR",
-      "changes": {
-        "weight": {
-          "from": 0.73,
-          "to": 0.75
-        },
-        "market_value": {
-          "from": 291913594.98,
-          "to": 307272143.34
-        },
-        "shares": {
-          "from": 291913594.98,
-          "to": 307272143.34
-        }
-      }
-    },
-    {
-      "ticker": "NUE",
-      "changes": {
-        "market_value": {
-          "from": 46489248.0,
-          "to": 48071302.5
-        },
-        "shares": {
-          "from": 46489248.0,
-          "to": 48071302.5
-        }
-      }
-    },
-    {
-      "ticker": "UNH",
-      "changes": {
-        "weight": {
-          "from": 0.5,
-          "to": 0.49
-        },
-        "market_value": {
-          "from": 199404401.43,
-          "to": 202442732.67
-        },
-        "shares": {
-          "from": 199404401.43,
-          "to": 202442732.67
-        }
-      }
-    },
-    {
-      "ticker": "NEM",
-      "changes": {
-        "weight": {
-          "from": 0.6,
-          "to": 0.62
-        },
-        "market_value": {
-          "from": 240252829.12,
-          "to": 253153121.65
-        },
-        "shares": {
-          "from": 240252829.12,
-          "to": 253153121.65
-        }
-      }
-    },
-    {
-      "ticker": "RKLB",
-      "changes": {
-        "market_value": {
-          "from": 8547624.74,
-          "to": 9250747.2
-        },
-        "shares": {
-          "from": 8547624.74,
-          "to": 9250747.2
-        }
-      }
-    },
-    {
-      "ticker": "PCAR",
-      "changes": {
-        "market_value": {
-          "from": 7556.5,
-          "to": 7697.9
-        },
-        "shares": {
-          "from": 7556.5,
-          "to": 7697.9
-        }
-      }
-    },
-    {
-      "ticker": "DAR",
-      "changes": {
-        "market_value": {
-          "from": 5253.12,
-          "to": 5280.12
-        },
-        "shares": {
-          "from": 5253.12,
-          "to": 5280.12
-        }
-      }
-    },
-    {
-      "ticker": "DXCM",
-      "changes": {
-        "market_value": {
-          "from": 15434007.96,
-          "to": 15492787.05
-        },
-        "shares": {
-          "from": 15434007.96,
-          "to": 15492787.05
-        }
-      }
-    },
-    {
-      "ticker": "MET",
-      "changes": {
-        "market_value": {
-          "from": 4390.32,
-          "to": 4447.08
-        },
-        "shares": {
-          "from": 4390.32,
-          "to": 4447.08
-        }
-      }
-    },
-    {
-      "ticker": "CMI",
-      "changes": {
-        "market_value": {
-          "from": 19576522.32,
-          "to": 20065755.24
-        },
-        "shares": {
-          "from": 19576522.32,
-          "to": 20065755.24
-        }
-      }
+      "name": "ACCENTURE PLC CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 101297344.24,
+      "quantity_prior": 100716009.55,
+      "quantity_pct_change": 0.5772,
+      "pct_of_fund_today": 0.25,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 101297344.24,
+      "price_today": null
     },
     {
       "ticker": "ADBE",
-      "changes": {
-        "weight": {
-          "from": 0.35,
-          "to": 0.34
-        },
-        "market_value": {
-          "from": 139796719.92,
-          "to": 140995621.22
-        },
-        "shares": {
-          "from": 139796719.92,
-          "to": 140995621.22
-        }
-      }
+      "name": "ADOBE INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 140995621.22,
+      "quantity_prior": 139796719.92,
+      "quantity_pct_change": 0.8576,
+      "pct_of_fund_today": 0.34,
+      "pct_of_fund_prior": 0.35,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 140995621.22,
+      "price_today": null
     },
     {
-      "ticker": "RKT",
-      "changes": {
-        "market_value": {
-          "from": 6640.2,
-          "to": 6536.04
-        },
-        "shares": {
-          "from": 6640.2,
-          "to": 6536.04
-        }
-      }
+      "ticker": "ADI",
+      "name": "ANALOG DEVICES",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 16947772.0,
+      "quantity_prior": 16313484.27,
+      "quantity_pct_change": 3.8881,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 16947772.0,
+      "price_today": null
     },
     {
-      "ticker": "ZM",
-      "changes": {
-        "market_value": {
-          "from": 8287621.92,
-          "to": 8371226.24
-        },
-        "shares": {
-          "from": 8287621.92,
-          "to": 8371226.24
-        }
-      }
+      "ticker": "ADM",
+      "name": "ARCHER DANIELS MIDLAND",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 18249276.88,
+      "quantity_prior": 17934339.72,
+      "quantity_pct_change": 1.7561,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 18249276.88,
+      "price_today": null
     },
     {
-      "ticker": "CRDO",
-      "changes": {
-        "weight": {
-          "from": 0.03,
-          "to": 0.04
-        },
-        "market_value": {
-          "from": 13934184.42,
-          "to": 15081422.72
-        },
-        "shares": {
-          "from": 13934184.42,
-          "to": 15081422.72
-        }
-      }
+      "ticker": "ADP",
+      "name": "AUTOMATIC DATA PROCESSING",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 121383.4,
+      "quantity_prior": 120353.6,
+      "quantity_pct_change": 0.8556,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 121383.4,
+      "price_today": null
     },
     {
-      "ticker": "ORLY",
-      "changes": {
-        "market_value": {
-          "from": 12763.08,
-          "to": 12708.96
-        },
-        "shares": {
-          "from": 12763.08,
-          "to": 12708.96
-        }
-      }
+      "ticker": "ADSK",
+      "name": "AUTODESK",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 13908561.72,
+      "quantity_prior": 13625246.63,
+      "quantity_pct_change": 2.0793,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13908561.72,
+      "price_today": null
     },
     {
-      "ticker": "LMT",
-      "changes": {
-        "market_value": {
-          "from": 92705424.2,
-          "to": 93747206.52
-        },
-        "shares": {
-          "from": 92705424.2,
-          "to": 93747206.52
-        }
-      }
+      "ticker": "AEP",
+      "name": "AMERICAN ELECTRIC POWER INC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 14314488.07,
+      "quantity_prior": 14303221.77,
+      "quantity_pct_change": 0.0788,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 14314488.07,
+      "price_today": null
     },
     {
-      "ticker": "USD",
-      "changes": {
-        "weight": {
-          "from": 0.12,
-          "to": 0.1
-        },
-        "market_value": {
-          "from": 46875628.43,
-          "to": 39135957.06
-        },
-        "shares": {
-          "from": 46875628.43,
-          "to": 39135957.06
-        }
-      }
+      "ticker": "AIG",
+      "name": "AMERICAN INTERNATIONAL GROUP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 261879226.05,
+      "quantity_prior": 260864067.33,
+      "quantity_pct_change": 0.3892,
+      "pct_of_fund_today": 0.64,
+      "pct_of_fund_prior": 0.65,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 261879226.05,
+      "price_today": null
     },
     {
-      "ticker": "LRCX",
-      "changes": {
-        "weight": {
-          "from": 0.98,
-          "to": 1.0
-        },
-        "market_value": {
-          "from": 395027801.7,
-          "to": 411490265.76
-        },
-        "shares": {
-          "from": 395027801.7,
-          "to": 411490265.76
-        }
-      }
-    },
-    {
-      "ticker": "IQV",
-      "changes": {
-        "weight": {
-          "from": 0.04,
-          "to": 0.03
-        },
-        "market_value": {
-          "from": 14244530.88,
-          "to": 14148393.48
-        },
-        "shares": {
-          "from": 14244530.88,
-          "to": 14148393.48
-        }
-      }
-    },
-    {
-      "ticker": "RCL",
-      "changes": {
-        "market_value": {
-          "from": 31297920.4,
-          "to": 31426519.6
-        },
-        "shares": {
-          "from": 31297920.4,
-          "to": 31426519.6
-        }
-      }
-    },
-    {
-      "ticker": "TMO",
-      "changes": {
-        "weight": {
-          "from": 0.69,
-          "to": 0.68
-        },
-        "market_value": {
-          "from": 279276734.88,
-          "to": 278310112.32
-        },
-        "shares": {
-          "from": 279276734.88,
-          "to": 278310112.32
-        }
-      }
-    },
-    {
-      "ticker": "DG",
-      "changes": {
-        "market_value": {
-          "from": 49667024.48,
-          "to": 49521451.2
-        },
-        "shares": {
-          "from": 49667024.48,
-          "to": 49521451.2
-        }
-      }
-    },
-    {
-      "ticker": "CELH",
-      "changes": {
-        "market_value": {
-          "from": 9147.6,
-          "to": 9516.15
-        },
-        "shares": {
-          "from": 9147.6,
-          "to": 9516.15
-        }
-      }
-    },
-    {
-      "ticker": "DHI",
-      "changes": {
-        "market_value": {
-          "from": 7511406.21,
-          "to": 7509308.8
-        },
-        "shares": {
-          "from": 7511406.21,
-          "to": 7509308.8
-        }
-      }
-    },
-    {
-      "ticker": "REGN",
-      "changes": {
-        "market_value": {
-          "from": 102031021.05,
-          "to": 103114102.34
-        },
-        "shares": {
-          "from": 102031021.05,
-          "to": 103114102.34
-        }
-      }
-    },
-    {
-      "ticker": "BURL",
-      "changes": {
-        "market_value": {
-          "from": 5001.2,
-          "to": 5062.0
-        },
-        "shares": {
-          "from": 5001.2,
-          "to": 5062.0
-        }
-      }
-    },
-    {
-      "ticker": "NKE",
-      "changes": {
-        "market_value": {
-          "from": 38773705.62,
-          "to": 39477954.36
-        },
-        "shares": {
-          "from": 38773705.62,
-          "to": 39477954.36
-        }
-      }
-    },
-    {
-      "ticker": "APP",
-      "changes": {
-        "weight": {
-          "from": 0.25,
-          "to": 0.26
-        },
-        "market_value": {
-          "from": 99995810.2,
-          "to": 105358704.78
-        },
-        "shares": {
-          "from": 99995810.2,
-          "to": 105358704.78
-        }
-      }
-    },
-    {
-      "ticker": "NRG",
-      "changes": {
-        "market_value": {
-          "from": 2942.08,
-          "to": 3002.56
-        },
-        "shares": {
-          "from": 2942.08,
-          "to": 3002.56
-        }
-      }
+      "ticker": "ALAB",
+      "name": "ASTERA LABS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 25252475.08,
+      "quantity_prior": 23234232.78,
+      "quantity_pct_change": 8.6865,
+      "pct_of_fund_today": 0.06,
+      "pct_of_fund_prior": 0.06,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 25252475.08,
+      "price_today": null
     },
     {
       "ticker": "ALB",
-      "changes": {
-        "market_value": {
-          "from": 11002.5,
-          "to": 11195.55
-        },
-        "shares": {
-          "from": 11002.5,
-          "to": 11195.55
-        }
-      }
+      "name": "ALBEMARLE CORP",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 11195.55,
+      "quantity_prior": 11002.5,
+      "quantity_pct_change": 1.7546,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 11195.55,
+      "price_today": null
     },
     {
-      "ticker": "CTSH",
-      "changes": {
-        "market_value": {
-          "from": 25932516.04,
-          "to": 25977529.62
-        },
-        "shares": {
-          "from": 25932516.04,
-          "to": 25977529.62
-        }
-      }
+      "ticker": "ALL",
+      "name": "ALLSTATE CORP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 502506259.92,
+      "quantity_prior": 500440988.88,
+      "quantity_pct_change": 0.4127,
+      "pct_of_fund_today": 1.23,
+      "pct_of_fund_prior": 1.24,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 502506259.92,
+      "price_today": null
     },
     {
-      "ticker": "WFC",
-      "changes": {
-        "market_value": {
-          "from": 9754160.34,
-          "to": 9917126.12
-        },
-        "shares": {
-          "from": 9754160.34,
-          "to": 9917126.12
-        }
-      }
+      "ticker": "ALNY",
+      "name": "ALNYLAM PHARMACEUTICALS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 4671442.4,
+      "quantity_prior": 4729068.84,
+      "quantity_pct_change": -1.2186,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 4671442.4,
+      "price_today": null
     },
     {
-      "ticker": "CAT",
-      "changes": {
-        "weight": {
-          "from": 1.05,
-          "to": 1.06
-        },
-        "market_value": {
-          "from": 421587556.11,
-          "to": 435652401.34
-        },
-        "shares": {
-          "from": 421587556.11,
-          "to": 435652401.34
-        }
-      }
+      "ticker": "AMAT",
+      "name": "APPLIED MATERIAL",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 362953571.8,
+      "quantity_prior": 350659095.42,
+      "quantity_pct_change": 3.5061,
+      "pct_of_fund_today": 0.89,
+      "pct_of_fund_prior": 0.87,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 362953571.8,
+      "price_today": null
     },
     {
-      "ticker": "CASY",
-      "changes": {
-        "market_value": {
-          "from": 35806772.8,
-          "to": 36671945.76
-        },
-        "shares": {
-          "from": 35806772.8,
-          "to": 36671945.76
-        },
-        "name": {
-          "from": "CASEYS GENERAL STORES INC",
-          "to": "CASEYS GENERAL STORES"
-        }
-      }
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 556232308.0,
+      "quantity_prior": 531896863.82,
+      "quantity_pct_change": 4.5752,
+      "pct_of_fund_today": 1.36,
+      "pct_of_fund_prior": 1.32,
+      "pct_of_fund_change": 0.04,
+      "market_value_today": 556232308.0,
+      "price_today": null
     },
     {
-      "ticker": "KR",
-      "changes": {
-        "market_value": {
-          "from": 5865.72,
-          "to": 5826.24
-        },
-        "shares": {
-          "from": 5865.72,
-          "to": 5826.24
-        }
-      }
+      "ticker": "AMG",
+      "name": "AFFILIATED MANAGERS GROUP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 13520.88,
+      "quantity_prior": 13233.6,
+      "quantity_pct_change": 2.1708,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 13520.88,
+      "price_today": null
     },
     {
-      "ticker": "MU",
-      "changes": {
-        "weight": {
-          "from": 1.23,
-          "to": 1.3
-        },
-        "market_value": {
-          "from": 496354121.25,
-          "to": 534165265.65
-        },
-        "shares": {
-          "from": 496354121.25,
-          "to": 534165265.65
-        }
-      }
+      "ticker": "AMGN",
+      "name": "AMGEN INC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 49602516.32,
+      "quantity_prior": 49088604.12,
+      "quantity_pct_change": 1.0469,
+      "pct_of_fund_today": 0.12,
+      "pct_of_fund_prior": 0.12,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 49602516.32,
+      "price_today": null
     },
     {
-      "ticker": "GOOG",
-      "changes": {
-        "weight": {
-          "from": 1.78,
-          "to": 1.76
-        },
-        "market_value": {
-          "from": 715569298.56,
-          "to": 719537469.84
-        },
-        "shares": {
-          "from": 715569298.56,
-          "to": 719537469.84
-        }
-      }
+      "ticker": "AMZN",
+      "name": "AMAZON.COM INC",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 1793251907.56,
+      "quantity_prior": 1724602019.01,
+      "quantity_pct_change": 3.9806,
+      "pct_of_fund_today": 4.38,
+      "pct_of_fund_prior": 4.28,
+      "pct_of_fund_change": 0.1,
+      "market_value_today": 1793251907.56,
+      "price_today": null
     },
     {
-      "ticker": "SPCX",
-      "changes": {
-        "weight": {
-          "from": 0.26,
-          "to": 0.27
-        },
-        "market_value": {
-          "from": 104655767.04,
-          "to": 109723344.96
-        },
-        "shares": {
-          "from": 104655767.04,
-          "to": 109723344.96
-        }
-      }
+      "ticker": "ANET",
+      "name": "ARISTA NETWORKS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 47609207.29,
+      "quantity_prior": 44675959.69,
+      "quantity_pct_change": 6.5656,
+      "pct_of_fund_today": 0.12,
+      "pct_of_fund_prior": 0.11,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 47609207.29,
+      "price_today": null
     },
     {
-      "ticker": "UHS",
-      "changes": {
-        "market_value": {
-          "from": 9147.36,
-          "to": 9262.08
-        },
-        "shares": {
-          "from": 9147.36,
-          "to": 9262.08
-        }
-      }
+      "ticker": "ANT",
+      "name": "ANTHROPIC CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 229745204.96,
+      "quantity_prior": 206983279.0,
+      "quantity_pct_change": 10.997,
+      "pct_of_fund_today": 0.56,
+      "pct_of_fund_prior": 0.51,
+      "pct_of_fund_change": 0.05,
+      "market_value_today": 229745204.96,
+      "price_today": null
     },
     {
-      "ticker": "PH",
-      "changes": {
-        "weight": {
-          "from": 1.18,
-          "to": 1.17
-        },
-        "market_value": {
-          "from": 473310924.9,
-          "to": 481008052.68
-        },
-        "shares": {
-          "from": 473310924.9,
-          "to": 481008052.68
-        }
-      }
+      "ticker": "APA",
+      "name": "APA",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 8851.2,
+      "quantity_prior": 8732.16,
+      "quantity_pct_change": 1.3632,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 8851.2,
+      "price_today": null
+    },
+    {
+      "ticker": "APH",
+      "name": "AMPHENOL CORP CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 247576381.52,
+      "quantity_prior": 240751244.16,
+      "quantity_pct_change": 2.8349,
+      "pct_of_fund_today": 0.6,
+      "pct_of_fund_prior": 0.6,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 247576381.52,
+      "price_today": null
+    },
+    {
+      "ticker": "APP",
+      "name": "APPLOVIN CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 105358704.78,
+      "quantity_prior": 99995810.2,
+      "quantity_pct_change": 5.3631,
+      "pct_of_fund_today": 0.26,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 105358704.78,
+      "price_today": null
+    },
+    {
+      "ticker": "ATI",
+      "name": "ATI",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 36370881.4,
+      "quantity_prior": 35148229.77,
+      "quantity_pct_change": 3.4786,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 36370881.4,
+      "price_today": null
+    },
+    {
+      "ticker": "AU",
+      "name": "ANGLOGOLD ASHANTI PLC",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 62745.3,
+      "quantity_prior": 59624.1,
+      "quantity_pct_change": 5.2348,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 62745.3,
+      "price_today": null
+    },
+    {
+      "ticker": "AVGO",
+      "name": "BROADCOM INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 975920072.96,
+      "quantity_prior": 939902886.44,
+      "quantity_pct_change": 3.832,
+      "pct_of_fund_today": 2.38,
+      "pct_of_fund_prior": 2.33,
+      "pct_of_fund_change": 0.05,
+      "market_value_today": 975920072.96,
+      "price_today": null
+    },
+    {
+      "ticker": "AXP",
+      "name": "AMERICAN EXPRESS",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 2531.2,
+      "quantity_prior": 2499.12,
+      "quantity_pct_change": 1.2837,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 2531.2,
+      "price_today": null
+    },
+    {
+      "ticker": "AZO",
+      "name": "AUTOZONE",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 9072491.49,
+      "quantity_prior": 9086503.74,
+      "quantity_pct_change": -0.1542,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9072491.49,
+      "price_today": null
+    },
+    {
+      "ticker": "BAC",
+      "name": "BANK OF AMERICA",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 695614995.11,
+      "quantity_prior": 687993873.54,
+      "quantity_pct_change": 1.1077,
+      "pct_of_fund_today": 1.7,
+      "pct_of_fund_prior": 1.71,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 695614995.11,
+      "price_today": null
+    },
+    {
+      "ticker": "BE",
+      "name": "BLOOM ENERGY CLASS A",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 24315900.18,
+      "quantity_prior": 22801250.15,
+      "quantity_pct_change": 6.6428,
+      "pct_of_fund_today": 0.06,
+      "pct_of_fund_prior": 0.06,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 24315900.18,
+      "price_today": null
+    },
+    {
+      "ticker": "BIIB",
+      "name": "BIOGEN",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 16458867.4,
+      "quantity_prior": 16284313.28,
+      "quantity_pct_change": 1.0719,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 16458867.4,
+      "price_today": null
+    },
+    {
+      "ticker": "BKNG",
+      "name": "BOOKING HOLDINGS",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 166392999.9,
+      "quantity_prior": 165382282.0,
+      "quantity_pct_change": 0.6111,
+      "pct_of_fund_today": 0.41,
+      "pct_of_fund_prior": 0.41,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 166392999.9,
+      "price_today": null
+    },
+    {
+      "ticker": "BMY",
+      "name": "BRISTOL MYERS SQUIBB",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 21527686.4,
+      "quantity_prior": 21679215.84,
+      "quantity_pct_change": -0.699,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 21527686.4,
+      "price_today": null
+    },
+    {
+      "ticker": "BNY",
+      "name": "BANK OF NEW YORK MELLON CORP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 15851238.9,
+      "quantity_prior": 15584096.84,
+      "quantity_pct_change": 1.7142,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 15851238.9,
+      "price_today": null
+    },
+    {
+      "ticker": "BRK B",
+      "name": "BERKSHIRE HATHAWAY INC CLASS B",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 618931060.09,
+      "quantity_prior": 617267197.96,
+      "quantity_pct_change": 0.2696,
+      "pct_of_fund_today": 1.51,
+      "pct_of_fund_prior": 1.53,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 618931060.09,
+      "price_today": null
+    },
+    {
+      "ticker": "BSX",
+      "name": "BOSTON SCIENTIFIC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 57859274.5,
+      "quantity_prior": 57684024.96,
+      "quantity_pct_change": 0.3038,
+      "pct_of_fund_today": 0.14,
+      "pct_of_fund_prior": 0.14,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 57859274.5,
+      "price_today": null
+    },
+    {
+      "ticker": "BURL",
+      "name": "BURLINGTON STORES",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 5062.0,
+      "quantity_prior": 5001.2,
+      "quantity_pct_change": 1.2157,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 5062.0,
+      "price_today": null
+    },
+    {
+      "ticker": "C",
+      "name": "CITIGROUP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 506014181.76,
+      "quantity_prior": 496042916.74,
+      "quantity_pct_change": 2.0102,
+      "pct_of_fund_today": 1.23,
+      "pct_of_fund_prior": 1.23,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 506014181.76,
+      "price_today": null
+    },
+    {
+      "ticker": "CACI",
+      "name": "CACI INTERNATIONAL INC CLASS A",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 11135222.16,
+      "quantity_prior": 10919153.04,
+      "quantity_pct_change": 1.9788,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 11135222.16,
+      "price_today": null
     },
     {
       "ticker": "CAH",
-      "changes": {
-        "weight": {
-          "from": 0.08,
-          "to": 0.07
-        },
-        "market_value": {
-          "from": 30248454.29,
-          "to": 30247634.1
-        },
-        "shares": {
-          "from": 30248454.29,
-          "to": 30247634.1
-        }
-      }
+      "name": "CARDINAL HEALTH",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 30247634.1,
+      "quantity_prior": 30248454.29,
+      "quantity_pct_change": -0.0027,
+      "pct_of_fund_today": 0.07,
+      "pct_of_fund_prior": 0.08,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 30247634.1,
+      "price_today": null
     },
     {
-      "ticker": "UNP",
-      "changes": {
-        "market_value": {
-          "from": 84535828.08,
-          "to": 84410110.4
-        },
-        "shares": {
-          "from": 84535828.08,
-          "to": 84410110.4
-        }
-      }
+      "ticker": "CASY",
+      "name": "CASEYS GENERAL STORES",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 36671945.76,
+      "quantity_prior": 35806772.8,
+      "quantity_pct_change": 2.4162,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 36671945.76,
+      "price_today": null
     },
     {
-      "ticker": "PANW",
-      "changes": {
-        "weight": {
-          "from": 0.46,
-          "to": 0.47
-        },
-        "market_value": {
-          "from": 186613798.6,
-          "to": 192208646.72
-        },
-        "shares": {
-          "from": 186613798.6,
-          "to": 192208646.72
-        }
-      }
+      "ticker": "CAT",
+      "name": "CATERPILLAR INC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 435652401.34,
+      "quantity_prior": 421587556.11,
+      "quantity_pct_change": 3.3362,
+      "pct_of_fund_today": 1.06,
+      "pct_of_fund_prior": 1.05,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 435652401.34,
+      "price_today": null
     },
     {
-      "ticker": "MS",
-      "changes": {
-        "market_value": {
-          "from": 35213145.75,
-          "to": 35918463.36
-        },
-        "shares": {
-          "from": 35213145.75,
-          "to": 35918463.36
-        }
-      }
+      "ticker": "CBOE",
+      "name": "CBOE GLOBAL MARKETS",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 53807033.28,
+      "quantity_prior": 53911239.2,
+      "quantity_pct_change": -0.1933,
+      "pct_of_fund_today": 0.13,
+      "pct_of_fund_prior": 0.13,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 53807033.28,
+      "price_today": null
     },
     {
-      "ticker": "WELL",
-      "changes": {
-        "market_value": {
-          "from": 380284831.74,
-          "to": 385767304.65
-        },
-        "shares": {
-          "from": 380284831.74,
-          "to": 385767304.65
-        }
-      }
+      "ticker": "CDNS",
+      "name": "CADENCE DESIGN SYSTEMS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 13621854.02,
+      "quantity_prior": 13215200.46,
+      "quantity_pct_change": 3.0772,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13621854.02,
+      "price_today": null
     },
     {
-      "ticker": "WDAY",
-      "changes": {
-        "market_value": {
-          "from": 36740831.92,
-          "to": 37050044.5
-        },
-        "shares": {
-          "from": 36740831.92,
-          "to": 37050044.5
-        }
-      }
+      "ticker": "CELH",
+      "name": "CELSIUS HOLDINGS",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 9516.15,
+      "quantity_prior": 9147.6,
+      "quantity_pct_change": 4.0289,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 9516.15,
+      "price_today": null
     },
     {
-      "ticker": "OKTA",
-      "changes": {
-        "weight": {
-          "from": 0.05,
-          "to": 0.06
-        },
-        "market_value": {
-          "from": 22126098.2,
-          "to": 22753797.88
-        },
-        "shares": {
-          "from": 22126098.2,
-          "to": 22753797.88
-        }
-      }
+      "ticker": "CF",
+      "name": "CF INDUSTRIES HOLDINGS INC",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 21510.0,
+      "quantity_prior": 21150.0,
+      "quantity_pct_change": 1.7021,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 21510.0,
+      "price_today": null
     },
     {
       "ticker": "CFG",
-      "changes": {
-        "market_value": {
-          "from": 34505744.32,
-          "to": 34947039.3
-        },
-        "shares": {
-          "from": 34505744.32,
-          "to": 34947039.3
-        }
-      }
+      "name": "CITIZENS FINANCIAL GROUP INC",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 34947039.3,
+      "quantity_prior": 34505744.32,
+      "quantity_pct_change": 1.2789,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 34947039.3,
+      "price_today": null
     },
     {
-      "ticker": "HUM",
-      "changes": {
-        "market_value": {
-          "from": 11833506.1,
-          "to": 11804562.44
-        },
-        "shares": {
-          "from": 11833506.1,
-          "to": 11804562.44
-        }
-      }
+      "ticker": "CHRW",
+      "name": "CH ROBINSON WORLDWIDE",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 6041171.96,
+      "quantity_prior": 5951522.72,
+      "quantity_pct_change": 1.5063,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 6041171.96,
+      "price_today": null
     },
     {
-      "ticker": "EXPE",
-      "changes": {
-        "market_value": {
-          "from": 9451993.52,
-          "to": 9663064.84
-        },
-        "shares": {
-          "from": 9451993.52,
-          "to": 9663064.84
-        }
-      }
+      "ticker": "CIEN",
+      "name": "CIENA",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 30664132.38,
+      "quantity_prior": 29011705.47,
+      "quantity_pct_change": 5.6957,
+      "pct_of_fund_today": 0.07,
+      "pct_of_fund_prior": 0.07,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 30664132.38,
+      "price_today": null
     },
     {
-      "ticker": "RTX",
-      "changes": {
-        "weight": {
-          "from": 1.13,
-          "to": 1.12
-        },
-        "market_value": {
-          "from": 453344080.6,
-          "to": 458707524.96
-        },
-        "shares": {
-          "from": 453344080.6,
-          "to": 458707524.96
-        }
-      }
+      "ticker": "CME",
+      "name": "CME GROUP CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 285563794.3,
+      "quantity_prior": 284279135.14,
+      "quantity_pct_change": 0.4519,
+      "pct_of_fund_today": 0.7,
+      "pct_of_fund_prior": 0.71,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 285563794.3,
+      "price_today": null
     },
     {
-      "ticker": "HST",
-      "changes": {
-        "market_value": {
-          "from": 45541073.52,
-          "to": 45896025.05
-        },
-        "shares": {
-          "from": 45541073.52,
-          "to": 45896025.05
-        }
-      }
+      "ticker": "CMG",
+      "name": "CHIPOTLE MEXICAN GRILL",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 6077412.72,
+      "quantity_prior": 6089468.0,
+      "quantity_pct_change": -0.198,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 6077412.72,
+      "price_today": null
     },
     {
-      "ticker": "IONS",
-      "changes": {
-        "market_value": {
-          "from": 7909.44,
-          "to": 7698.24
-        },
-        "shares": {
-          "from": 7909.44,
-          "to": 7698.24
-        }
-      }
+      "ticker": "CMI",
+      "name": "CUMMINS INC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 20065755.24,
+      "quantity_prior": 19576522.32,
+      "quantity_pct_change": 2.4991,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 20065755.24,
+      "price_today": null
     },
     {
-      "ticker": "LVS",
-      "changes": {
-        "market_value": {
-          "from": 10178.56,
-          "to": 10534.4
-        },
-        "shares": {
-          "from": 10178.56,
-          "to": 10534.4
-        }
-      }
+      "ticker": "COF",
+      "name": "CAPITAL ONE FINANCIAL CORP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 54632575.39,
+      "quantity_prior": 53912210.04,
+      "quantity_pct_change": 1.3362,
+      "pct_of_fund_today": 0.13,
+      "pct_of_fund_prior": 0.13,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 54632575.39,
+      "price_today": null
+    },
+    {
+      "ticker": "COHR",
+      "name": "COHERENT",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 25194278.2,
+      "quantity_prior": 22083538.78,
+      "quantity_pct_change": 14.0862,
+      "pct_of_fund_today": 0.06,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 25194278.2,
+      "price_today": null
+    },
+    {
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 399432679.45,
+      "quantity_prior": 395367349.47,
+      "quantity_pct_change": 1.0282,
+      "pct_of_fund_today": 0.97,
+      "pct_of_fund_prior": 0.98,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 399432679.45,
+      "price_today": null
+    },
+    {
+      "ticker": "CPNG",
+      "name": "COUPANG CLASS A",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 734.85,
+      "quantity_prior": 724.05,
+      "quantity_pct_change": 1.4916,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 734.85,
+      "price_today": null
+    },
+    {
+      "ticker": "CRDO",
+      "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 15081422.72,
+      "quantity_prior": 13934184.42,
+      "quantity_pct_change": 8.2333,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 15081422.72,
+      "price_today": null
+    },
+    {
+      "ticker": "CRH",
+      "name": "CRH PUBLIC LIMITED PLC",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 37658738.62,
+      "quantity_prior": 37341988.6,
+      "quantity_pct_change": 0.8482,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 37658738.62,
+      "price_today": null
+    },
+    {
+      "ticker": "CRM",
+      "name": "SALESFORCE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 544310427.3,
+      "quantity_prior": 541479497.0,
+      "quantity_pct_change": 0.5228,
+      "pct_of_fund_today": 1.33,
+      "pct_of_fund_prior": 1.35,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 544310427.3,
+      "price_today": null
+    },
+    {
+      "ticker": "CRS",
+      "name": "CARPENTER TECHNOLOGY",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 9218221.86,
+      "quantity_prior": 9029610.54,
+      "quantity_pct_change": 2.0888,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9218221.86,
+      "price_today": null
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 143076590.4,
+      "quantity_prior": 137850840.4,
+      "quantity_pct_change": 3.7909,
+      "pct_of_fund_today": 0.35,
+      "pct_of_fund_prior": 0.34,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 143076590.4,
+      "price_today": null
+    },
+    {
+      "ticker": "CSCO",
+      "name": "CISCO SYSTEMS INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 501264777.92,
+      "quantity_prior": 486518319.6,
+      "quantity_pct_change": 3.031,
+      "pct_of_fund_today": 1.22,
+      "pct_of_fund_prior": 1.21,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 501264777.92,
+      "price_today": null
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 38952924.92,
+      "quantity_prior": 38780098.56,
+      "quantity_pct_change": 0.4457,
+      "pct_of_fund_today": 0.1,
+      "pct_of_fund_prior": 0.1,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 38952924.92,
+      "price_today": null
+    },
+    {
+      "ticker": "CTSH",
+      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CLA",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 25977529.62,
+      "quantity_prior": 25932516.04,
+      "quantity_pct_change": 0.1736,
+      "pct_of_fund_today": 0.06,
+      "pct_of_fund_prior": 0.06,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 25977529.62,
+      "price_today": null
+    },
+    {
+      "ticker": "CVNA",
+      "name": "CARVANA CLASS A",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 4379649.6,
+      "quantity_prior": 4238982.4,
+      "quantity_pct_change": 3.3184,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 4379649.6,
+      "price_today": null
+    },
+    {
+      "ticker": "CVS",
+      "name": "CVS HEALTH",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 59286057.82,
+      "quantity_prior": 58164603.0,
+      "quantity_pct_change": 1.9281,
+      "pct_of_fund_today": 0.14,
+      "pct_of_fund_prior": 0.14,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 59286057.82,
+      "price_today": null
+    },
+    {
+      "ticker": "CVX",
+      "name": "CHEVRON",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 587937954.1,
+      "quantity_prior": 583695274.8,
+      "quantity_pct_change": 0.7269,
+      "pct_of_fund_today": 1.43,
+      "pct_of_fund_prior": 1.45,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 587937954.1,
+      "price_today": null
+    },
+    {
+      "ticker": "DAR",
+      "name": "DARLING INGREDIENTS",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 5280.12,
+      "quantity_prior": 5253.12,
+      "quantity_pct_change": 0.514,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 5280.12,
+      "price_today": null
+    },
+    {
+      "ticker": "DASH",
+      "name": "DOORDASH CLASS A",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 10727466.8,
+      "quantity_prior": 10629964.8,
+      "quantity_pct_change": 0.9172,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 10727466.8,
+      "price_today": null
+    },
+    {
+      "ticker": "DDOG",
+      "name": "DATADOG INC CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 36766996.5,
+      "quantity_prior": 35097951.0,
+      "quantity_pct_change": 4.7554,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 36766996.5,
+      "price_today": null
+    },
+    {
+      "ticker": "DE",
+      "name": "DEERE",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 188159424.0,
+      "quantity_prior": 184327865.08,
+      "quantity_pct_change": 2.0787,
+      "pct_of_fund_today": 0.46,
+      "pct_of_fund_prior": 0.46,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 188159424.0,
+      "price_today": null
+    },
+    {
+      "ticker": "DECK",
+      "name": "DECKERS OUTDOOR",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 7284615.66,
+      "quantity_prior": 7167789.0,
+      "quantity_pct_change": 1.6299,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 7284615.66,
+      "price_today": null
+    },
+    {
+      "ticker": "DELL",
+      "name": "DELL TECHNOLOGIES INC CLASS C",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 71615210.24,
+      "quantity_prior": 67108230.48,
+      "quantity_pct_change": 6.716,
+      "pct_of_fund_today": 0.17,
+      "pct_of_fund_prior": 0.17,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 71615210.24,
+      "price_today": null
+    },
+    {
+      "ticker": "DG",
+      "name": "DOLLAR GENERAL CORP",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 49521451.2,
+      "quantity_prior": 49667024.48,
+      "quantity_pct_change": -0.2931,
+      "pct_of_fund_today": 0.12,
+      "pct_of_fund_prior": 0.12,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 49521451.2,
+      "price_today": null
+    },
+    {
+      "ticker": "DGX",
+      "name": "QUEST DIAGNOSTICS INC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 9478.44,
+      "quantity_prior": 9563.04,
+      "quantity_pct_change": -0.8847,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 9478.44,
+      "price_today": null
+    },
+    {
+      "ticker": "DHI",
+      "name": "D R HORTON",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 7509308.8,
+      "quantity_prior": 7511406.21,
+      "quantity_pct_change": -0.0279,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 7509308.8,
+      "price_today": null
     },
     {
       "ticker": "DHR",
-      "changes": {
-        "market_value": {
-          "from": 39554580.35,
-          "to": 39828920.01
-        },
-        "shares": {
-          "from": 39554580.35,
-          "to": 39828920.01
-        }
-      }
+      "name": "DANAHER",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 39828920.01,
+      "quantity_prior": 39554580.35,
+      "quantity_pct_change": 0.6936,
+      "pct_of_fund_today": 0.1,
+      "pct_of_fund_prior": 0.1,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 39828920.01,
+      "price_today": null
+    },
+    {
+      "ticker": "DINO",
+      "name": "HF SINCLAIR",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 12509.28,
+      "quantity_prior": 12349.44,
+      "quantity_pct_change": 1.2943,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 12509.28,
+      "price_today": null
+    },
+    {
+      "ticker": "DIS",
+      "name": "WALT DISNEY",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 109949229.16,
+      "quantity_prior": 108515008.8,
+      "quantity_pct_change": 1.3217,
+      "pct_of_fund_today": 0.27,
+      "pct_of_fund_prior": 0.27,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 109949229.16,
+      "price_today": null
+    },
+    {
+      "ticker": "DLTR",
+      "name": "DOLLAR TREE INC",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 9353231.16,
+      "quantity_prior": 9583446.02,
+      "quantity_pct_change": -2.4022,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9353231.16,
+      "price_today": null
+    },
+    {
+      "ticker": "DT",
+      "name": "DYNATRACE INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 13795992.6,
+      "quantity_prior": 13770553.74,
+      "quantity_pct_change": 0.1847,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13795992.6,
+      "price_today": null
+    },
+    {
+      "ticker": "DUK",
+      "name": "DUKE ENERGY CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 428763957.48,
+      "quantity_prior": 428664184.2,
+      "quantity_pct_change": 0.0233,
+      "pct_of_fund_today": 1.05,
+      "pct_of_fund_prior": 1.06,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 428763957.48,
+      "price_today": null
+    },
+    {
+      "ticker": "DVA",
+      "name": "DAVITA INC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 3947.76,
+      "quantity_prior": 3906.48,
+      "quantity_pct_change": 1.0567,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 3947.76,
+      "price_today": null
+    },
+    {
+      "ticker": "DVN",
+      "name": "DEVON ENERGY",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 8227850.4,
+      "quantity_prior": 8151673.5,
+      "quantity_pct_change": 0.9345,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 8227850.4,
+      "price_today": null
+    },
+    {
+      "ticker": "DXCM",
+      "name": "DEXCOM INC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 15492787.05,
+      "quantity_prior": 15434007.96,
+      "quantity_pct_change": 0.3808,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 15492787.05,
+      "price_today": null
+    },
+    {
+      "ticker": "EIX",
+      "name": "EDISON INTERNATIONAL",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 16263.68,
+      "quantity_prior": 16227.84,
+      "quantity_pct_change": 0.2209,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 16263.68,
+      "price_today": null
+    },
+    {
+      "ticker": "ELV",
+      "name": "ELEVANCE HEALTH",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 5462219.02,
+      "quantity_prior": 5412543.3,
+      "quantity_pct_change": 0.9178,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 5462219.02,
+      "price_today": null
+    },
+    {
+      "ticker": "ETN",
+      "name": "EATON PLC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 161185039.68,
+      "quantity_prior": 157149417.56,
+      "quantity_pct_change": 2.568,
+      "pct_of_fund_today": 0.39,
+      "pct_of_fund_prior": 0.39,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 161185039.68,
+      "price_today": null
+    },
+    {
+      "ticker": "EXC",
+      "name": "EXELON CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 78972096.66,
+      "quantity_prior": 78705849.85,
+      "quantity_pct_change": 0.3383,
+      "pct_of_fund_today": 0.19,
+      "pct_of_fund_prior": 0.2,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 78972096.66,
+      "price_today": null
+    },
+    {
+      "ticker": "EXEL",
+      "name": "EXELIXIS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 12981.12,
+      "quantity_prior": 12912.0,
+      "quantity_pct_change": 0.5353,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 12981.12,
+      "price_today": null
+    },
+    {
+      "ticker": "EXPE",
+      "name": "EXPEDIA GROUP",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 9663064.84,
+      "quantity_prior": 9451993.52,
+      "quantity_pct_change": 2.2331,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9663064.84,
+      "price_today": null
+    },
+    {
+      "ticker": "FDX",
+      "name": "FEDEX CORP",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 61068614.4,
+      "quantity_prior": 60524311.98,
+      "quantity_pct_change": 0.8993,
+      "pct_of_fund_today": 0.15,
+      "pct_of_fund_prior": 0.15,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 61068614.4,
+      "price_today": null
+    },
+    {
+      "ticker": "FDXF",
+      "name": "FEDEX FREIGHT HOLDING COMPANY INC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 7445441.79,
+      "quantity_prior": 7299121.77,
+      "quantity_pct_change": 2.0046,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 7445441.79,
+      "price_today": null
     },
     {
       "ticker": "FIG",
-      "changes": {
-        "weight": {
-          "from": 0.01,
-          "to": 0.02
-        },
-        "market_value": {
-          "from": 5987028.54,
-          "to": 6204932.64
-        },
-        "shares": {
-          "from": 5987028.54,
-          "to": 6204932.64
-        }
-      }
+      "name": "FIGMA CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 6204932.64,
+      "quantity_prior": 5987028.54,
+      "quantity_pct_change": 3.6396,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 6204932.64,
+      "price_today": null
+    },
+    {
+      "ticker": "FIVE",
+      "name": "FIVE BELOW",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 33561194.58,
+      "quantity_prior": 34016151.57,
+      "quantity_pct_change": -1.3375,
+      "pct_of_fund_today": 0.08,
+      "pct_of_fund_prior": 0.08,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 33561194.58,
+      "price_today": null
+    },
+    {
+      "ticker": "FIX",
+      "name": "COMFORT SYSTEMS USA",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 48600367.04,
+      "quantity_prior": 47342416.9,
+      "quantity_pct_change": 2.6571,
+      "pct_of_fund_today": 0.12,
+      "pct_of_fund_prior": 0.12,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 48600367.04,
+      "price_today": null
+    },
+    {
+      "ticker": "FOXA",
+      "name": "FOX CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 5054118.02,
+      "quantity_prior": 4977091.67,
+      "quantity_pct_change": 1.5476,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 5054118.02,
+      "price_today": null
+    },
+    {
+      "ticker": "FTAI",
+      "name": "FTAI AVIATION",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 9789515.21,
+      "quantity_prior": 9528961.89,
+      "quantity_pct_change": 2.7343,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9789515.21,
+      "price_today": null
+    },
+    {
+      "ticker": "FTNT",
+      "name": "FORTINET",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 55595891.12,
+      "quantity_prior": 53785878.72,
+      "quantity_pct_change": 3.3652,
+      "pct_of_fund_today": 0.14,
+      "pct_of_fund_prior": 0.13,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 55595891.12,
+      "price_today": null
+    },
+    {
+      "ticker": "GE",
+      "name": "GE AEROSPACE",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 220919305.44,
+      "quantity_prior": 216139152.6,
+      "quantity_pct_change": 2.2116,
+      "pct_of_fund_today": 0.54,
+      "pct_of_fund_prior": 0.54,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 220919305.44,
+      "price_today": null
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE VERNOVA",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 186197404.13,
+      "quantity_prior": 181025845.0,
+      "quantity_pct_change": 2.8568,
+      "pct_of_fund_today": 0.45,
+      "pct_of_fund_prior": 0.45,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 186197404.13,
+      "price_today": null
+    },
+    {
+      "ticker": "GILD",
+      "name": "GILEAD SCIENCES",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 240044568.0,
+      "quantity_prior": 239654491.28,
+      "quantity_pct_change": 0.1628,
+      "pct_of_fund_today": 0.59,
+      "pct_of_fund_prior": 0.6,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 240044568.0,
+      "price_today": null
+    },
+    {
+      "ticker": "GLW",
+      "name": "CORNING",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 121805688.68,
+      "quantity_prior": 116177057.36,
+      "quantity_pct_change": 4.8449,
+      "pct_of_fund_today": 0.3,
+      "pct_of_fund_prior": 0.29,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 121805688.68,
+      "price_today": null
+    },
+    {
+      "ticker": "GM",
+      "name": "GENERAL MOTORS",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 69284299.2,
+      "quantity_prior": 68289581.32,
+      "quantity_pct_change": 1.4566,
+      "pct_of_fund_today": 0.17,
+      "pct_of_fund_prior": 0.17,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 69284299.2,
+      "price_today": null
+    },
+    {
+      "ticker": "GOOG",
+      "name": "ALPHABET CLASS C",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 719537469.84,
+      "quantity_prior": 715569298.56,
+      "quantity_pct_change": 0.5545,
+      "pct_of_fund_today": 1.76,
+      "pct_of_fund_prior": 1.78,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 719537469.84,
+      "price_today": null
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "ALPHABET CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 872314724.4,
+      "quantity_prior": 866277842.7,
+      "quantity_pct_change": 0.6969,
+      "pct_of_fund_today": 2.13,
+      "pct_of_fund_prior": 2.15,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 872314724.4,
+      "price_today": null
+    },
+    {
+      "ticker": "GS",
+      "name": "GOLDMAN SACHS GROUP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 384140414.51,
+      "quantity_prior": 378485873.97,
+      "quantity_pct_change": 1.494,
+      "pct_of_fund_today": 0.94,
+      "pct_of_fund_prior": 0.94,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 384140414.51,
+      "price_today": null
+    },
+    {
+      "ticker": "HALO",
+      "name": "HALOZYME THERAPEUTICS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 16519279.2,
+      "quantity_prior": 16570634.86,
+      "quantity_pct_change": -0.3099,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 16519279.2,
+      "price_today": null
+    },
+    {
+      "ticker": "HCA",
+      "name": "HCA HEALTHCARE",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 72429741.63,
+      "quantity_prior": 70978932.57,
+      "quantity_pct_change": 2.044,
+      "pct_of_fund_today": 0.18,
+      "pct_of_fund_prior": 0.18,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 72429741.63,
+      "price_today": null
+    },
+    {
+      "ticker": "HD",
+      "name": "HOME DEPOT",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 116373643.15,
+      "quantity_prior": 116069586.66,
+      "quantity_pct_change": 0.262,
+      "pct_of_fund_today": 0.28,
+      "pct_of_fund_prior": 0.29,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 116373643.15,
+      "price_today": null
+    },
+    {
+      "ticker": "HIG",
+      "name": "HARTFORD INSURANCE GROUP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 250718341.72,
+      "quantity_prior": 251038170.56,
+      "quantity_pct_change": -0.1274,
+      "pct_of_fund_today": 0.61,
+      "pct_of_fund_prior": 0.62,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 250718341.72,
+      "price_today": null
+    },
+    {
+      "ticker": "HII",
+      "name": "HUNTINGTON INGALLS INDUSTRIES",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 10961.28,
+      "quantity_prior": 10776.24,
+      "quantity_pct_change": 1.7171,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 10961.28,
+      "price_today": null
+    },
+    {
+      "ticker": "HON",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 10117551.36,
+      "quantity_prior": 9966527.6,
+      "quantity_pct_change": 1.5153,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 10117551.36,
+      "price_today": null
+    },
+    {
+      "ticker": "HOOD",
+      "name": "ROBINHOOD MARKETS CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 21948755.52,
+      "quantity_prior": 21253912.68,
+      "quantity_pct_change": 3.2692,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 21948755.52,
+      "price_today": null
+    },
+    {
+      "ticker": "HPE",
+      "name": "HEWLETT PACKARD ENTERPRISE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 30497672.04,
+      "quantity_prior": 29109435.94,
+      "quantity_pct_change": 4.769,
+      "pct_of_fund_today": 0.07,
+      "pct_of_fund_prior": 0.07,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 30497672.04,
+      "price_today": null
+    },
+    {
+      "ticker": "HST",
+      "name": "HOST HOTELS & RESORTS REIT",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 45896025.05,
+      "quantity_prior": 45541073.52,
+      "quantity_pct_change": 0.7794,
+      "pct_of_fund_today": 0.11,
+      "pct_of_fund_prior": 0.11,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 45896025.05,
+      "price_today": null
+    },
+    {
+      "ticker": "HUBS",
+      "name": "HUBSPOT",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 13769493.75,
+      "quantity_prior": 13950586.65,
+      "quantity_pct_change": -1.2981,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13769493.75,
+      "price_today": null
+    },
+    {
+      "ticker": "HUM",
+      "name": "HUMANA",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 11804562.44,
+      "quantity_prior": 11833506.1,
+      "quantity_pct_change": -0.2446,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 11804562.44,
+      "price_today": null
+    },
+    {
+      "ticker": "HWM",
+      "name": "HOWMET AEROSPACE",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 57461680.41,
+      "quantity_prior": 55777147.13,
+      "quantity_pct_change": 3.0201,
+      "pct_of_fund_today": 0.14,
+      "pct_of_fund_prior": 0.14,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 57461680.41,
+      "price_today": null
+    },
+    {
+      "ticker": "IBM",
+      "name": "INTERNATIONAL BUSINESS MACHINES CO",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 103991910.96,
+      "quantity_prior": 102043389.87,
+      "quantity_pct_change": 1.9095,
+      "pct_of_fund_today": 0.25,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 103991910.96,
+      "price_today": null
+    },
+    {
+      "ticker": "ICE",
+      "name": "INTERCONTINENTAL EXCHANGE INC",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 10478790.92,
+      "quantity_prior": 10437091.38,
+      "quantity_pct_change": 0.3995,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 10478790.92,
+      "price_today": null
+    },
+    {
+      "ticker": "ILMN",
+      "name": "ILLUMINA",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 16129193.04,
+      "quantity_prior": 15707369.76,
+      "quantity_pct_change": 2.6855,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 16129193.04,
+      "price_today": null
+    },
+    {
+      "ticker": "INCY",
+      "name": "INCYTE CORP",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 11772.48,
+      "quantity_prior": 11745.6,
+      "quantity_pct_change": 0.2289,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 11772.48,
+      "price_today": null
+    },
+    {
+      "ticker": "INSM",
+      "name": "INSMED",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 26643862.56,
+      "quantity_prior": 26619453.0,
+      "quantity_pct_change": 0.0917,
+      "pct_of_fund_today": 0.07,
+      "pct_of_fund_prior": 0.07,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 26643862.56,
+      "price_today": null
+    },
+    {
+      "ticker": "INTC",
+      "name": "INTEL CORPORATION",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 180152081.2,
+      "quantity_prior": 170929365.62,
+      "quantity_pct_change": 5.3956,
+      "pct_of_fund_today": 0.44,
+      "pct_of_fund_prior": 0.42,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 180152081.2,
+      "price_today": null
+    },
+    {
+      "ticker": "INTU",
+      "name": "INTUIT",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 98554863.16,
+      "quantity_prior": 98459915.76,
+      "quantity_pct_change": 0.0964,
+      "pct_of_fund_today": 0.24,
+      "pct_of_fund_prior": 0.24,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 98554863.16,
+      "price_today": null
+    },
+    {
+      "ticker": "IONS",
+      "name": "IONIS PHARMACEUTICALS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 7698.24,
+      "quantity_prior": 7909.44,
+      "quantity_pct_change": -2.6702,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 7698.24,
+      "price_today": null
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA HOLDINGS INC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 14148393.48,
+      "quantity_prior": 14244530.88,
+      "quantity_pct_change": -0.6749,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 14148393.48,
+      "price_today": null
+    },
+    {
+      "ticker": "ISRG",
+      "name": "INTUITIVE SURGICAL",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 102676222.76,
+      "quantity_prior": 101943943.92,
+      "quantity_pct_change": 0.7183,
+      "pct_of_fund_today": 0.25,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 102676222.76,
+      "price_today": null
+    },
+    {
+      "ticker": "JAZZ",
+      "name": "JAZZ PHARMACEUTICALS PLC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 8865.0,
+      "quantity_prior": 8830.44,
+      "quantity_pct_change": 0.3914,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 8865.0,
+      "price_today": null
+    },
+    {
+      "ticker": "JCI",
+      "name": "JOHNSON CONTROLS INTERNATIONAL PLC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 12198050.28,
+      "quantity_prior": 12137443.5,
+      "quantity_pct_change": 0.4993,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 12198050.28,
+      "price_today": null
+    },
+    {
+      "ticker": "JNJ",
+      "name": "JOHNSON & JOHNSON",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 780297493.43,
+      "quantity_prior": 775729321.06,
+      "quantity_pct_change": 0.5889,
+      "pct_of_fund_today": 1.9,
+      "pct_of_fund_prior": 1.93,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 780297493.43,
+      "price_today": null
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 1161886386.32,
+      "quantity_prior": 1139330567.22,
+      "quantity_pct_change": 1.9797,
+      "pct_of_fund_today": 2.84,
+      "pct_of_fund_prior": 2.83,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 1161886386.32,
+      "price_today": null
+    },
+    {
+      "ticker": "KEYS",
+      "name": "KEYSIGHT TECHNOLOGIES",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 9799662.18,
+      "quantity_prior": 9409571.19,
+      "quantity_pct_change": 4.1457,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9799662.18,
+      "price_today": null
+    },
+    {
+      "ticker": "KHC",
+      "name": "KRAFT HEINZ",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 4874981.19,
+      "quantity_prior": 4877919.53,
+      "quantity_pct_change": -0.0602,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 4874981.19,
+      "price_today": null
+    },
+    {
+      "ticker": "KO",
+      "name": "COCA-COLA",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 134768581.4,
+      "quantity_prior": 135010397.55,
+      "quantity_pct_change": -0.1791,
+      "pct_of_fund_today": 0.33,
+      "pct_of_fund_prior": 0.34,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 134768581.4,
+      "price_today": null
+    },
+    {
+      "ticker": "KR",
+      "name": "KROGER",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 5826.24,
+      "quantity_prior": 5865.72,
+      "quantity_pct_change": -0.6731,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 5826.24,
+      "price_today": null
+    },
+    {
+      "ticker": "LDOS",
+      "name": "LEIDOS HOLDINGS",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 8867080.86,
+      "quantity_prior": 8787721.74,
+      "quantity_pct_change": 0.9031,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 8867080.86,
+      "price_today": null
+    },
+    {
+      "ticker": "LEN",
+      "name": "LENNAR A CLASS A",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 11445751.59,
+      "quantity_prior": 11537081.49,
+      "quantity_pct_change": -0.7916,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 11445751.59,
+      "price_today": null
+    },
+    {
+      "ticker": "LHX",
+      "name": "L3HARRIS TECHNOLOGIES",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 13339889.97,
+      "quantity_prior": 13127236.25,
+      "quantity_pct_change": 1.6199,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13339889.97,
+      "price_today": null
+    },
+    {
+      "ticker": "LITE",
+      "name": "LUMENTUM HOLDINGS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 58456821.7,
+      "quantity_prior": 54126143.76,
+      "quantity_pct_change": 8.0011,
+      "pct_of_fund_today": 0.14,
+      "pct_of_fund_prior": 0.13,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 58456821.7,
+      "price_today": null
+    },
+    {
+      "ticker": "LLY",
+      "name": "ELI LILLY",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 659266867.16,
+      "quantity_prior": 659088085.76,
+      "quantity_pct_change": 0.0271,
+      "pct_of_fund_today": 1.61,
+      "pct_of_fund_prior": 1.64,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 659266867.16,
+      "price_today": null
+    },
+    {
+      "ticker": "LMT",
+      "name": "LOCKHEED MARTIN",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 93747206.52,
+      "quantity_prior": 92705424.2,
+      "quantity_pct_change": 1.1238,
+      "pct_of_fund_today": 0.23,
+      "pct_of_fund_prior": 0.23,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 93747206.52,
+      "price_today": null
+    },
+    {
+      "ticker": "LNG",
+      "name": "CHENIERE ENERGY",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 8541.12,
+      "quantity_prior": 8455.72,
+      "quantity_pct_change": 1.01,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 8541.12,
+      "price_today": null
+    },
+    {
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 411490265.76,
+      "quantity_prior": 395027801.7,
+      "quantity_pct_change": 4.1674,
+      "pct_of_fund_today": 1.0,
+      "pct_of_fund_prior": 0.98,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 411490265.76,
+      "price_today": null
+    },
+    {
+      "ticker": "LVS",
+      "name": "LAS VEGAS SANDS",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 10534.4,
+      "quantity_prior": 10178.56,
+      "quantity_pct_change": 3.496,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 10534.4,
+      "price_today": null
+    },
+    {
+      "ticker": "M",
+      "name": "MACYS",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 2197.8,
+      "quantity_prior": 2170.8,
+      "quantity_pct_change": 1.2438,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 2197.8,
+      "price_today": null
+    },
+    {
+      "ticker": "MA",
+      "name": "MASTERCARD CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 63173784.24,
+      "quantity_prior": 62502458.85,
+      "quantity_pct_change": 1.0741,
+      "pct_of_fund_today": 0.15,
+      "pct_of_fund_prior": 0.16,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 63173784.24,
+      "price_today": null
+    },
+    {
+      "ticker": "MCD",
+      "name": "MCDONALDS CORP",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 107012649.9,
+      "quantity_prior": 107328847.5,
+      "quantity_pct_change": -0.2946,
+      "pct_of_fund_today": 0.26,
+      "pct_of_fund_prior": 0.27,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 107012649.9,
+      "price_today": null
+    },
+    {
+      "ticker": "MCK",
+      "name": "MCKESSON CORP",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 93927706.86,
+      "quantity_prior": 94057577.24,
+      "quantity_pct_change": -0.1381,
+      "pct_of_fund_today": 0.23,
+      "pct_of_fund_prior": 0.23,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 93927706.86,
+      "price_today": null
+    },
+    {
+      "ticker": "MDB",
+      "name": "MONGODB CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 21388497.68,
+      "quantity_prior": 20945058.12,
+      "quantity_pct_change": 2.1172,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 21388497.68,
+      "price_today": null
+    },
+    {
+      "ticker": "MDT",
+      "name": "MEDTRONIC PLC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 281592978.59,
+      "quantity_prior": 283467008.22,
+      "quantity_pct_change": -0.6611,
+      "pct_of_fund_today": 0.69,
+      "pct_of_fund_prior": 0.7,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 281592978.59,
+      "price_today": null
+    },
+    {
+      "ticker": "MELI",
+      "name": "MERCADOLIBRE",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 7391740.24,
+      "quantity_prior": 7075320.6,
+      "quantity_pct_change": 4.4722,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 7391740.24,
+      "price_today": null
+    },
+    {
+      "ticker": "MET",
+      "name": "METLIFE",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 4447.08,
+      "quantity_prior": 4390.32,
+      "quantity_pct_change": 1.2928,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 4447.08,
+      "price_today": null
+    },
+    {
+      "ticker": "META",
+      "name": "META PLATFORMS CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 1019651083.2,
+      "quantity_prior": 988580459.24,
+      "quantity_pct_change": 3.143,
+      "pct_of_fund_today": 2.49,
+      "pct_of_fund_prior": 2.46,
+      "pct_of_fund_change": 0.03,
+      "market_value_today": 1019651083.2,
+      "price_today": null
+    },
+    {
+      "ticker": "MNST",
+      "name": "MONSTER BEVERAGE",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 4088.64,
+      "quantity_prior": 4089.6,
+      "quantity_pct_change": -0.0235,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 4088.64,
+      "price_today": null
+    },
+    {
+      "ticker": "MO",
+      "name": "ALTRIA GROUP",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 10149.48,
+      "quantity_prior": 10068.96,
+      "quantity_pct_change": 0.7997,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 10149.48,
+      "price_today": null
+    },
+    {
+      "ticker": "MOH",
+      "name": "MOLINA HEALTHCARE",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 9738.24,
+      "quantity_prior": 9870.24,
+      "quantity_pct_change": -1.3374,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 9738.24,
+      "price_today": null
+    },
+    {
+      "ticker": "MPC",
+      "name": "MARATHON PETROLEUM",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 15111.6,
+      "quantity_prior": 14543.34,
+      "quantity_pct_change": 3.9074,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 15111.6,
+      "price_today": null
+    },
+    {
+      "ticker": "MPWR",
+      "name": "MONOLITHIC POWER SYSTEMS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 9598971.76,
+      "quantity_prior": 9062463.18,
+      "quantity_pct_change": 5.9201,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9598971.76,
+      "price_today": null
+    },
+    {
+      "ticker": "MRK",
+      "name": "MERCK & CO",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 18971644.72,
+      "quantity_prior": 18830284.96,
+      "quantity_pct_change": 0.7507,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 18971644.72,
+      "price_today": null
+    },
+    {
+      "ticker": "MRNA",
+      "name": "MODERNA",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 6001571.36,
+      "quantity_prior": 5795945.8,
+      "quantity_pct_change": 3.5477,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 6001571.36,
+      "price_today": null
+    },
+    {
+      "ticker": "MRP",
+      "name": "MILLROSE PROPERTIES INC CLASS A",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 104.52,
+      "quantity_prior": 104.32,
+      "quantity_pct_change": 0.1917,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 104.52,
+      "price_today": null
+    },
+    {
+      "ticker": "MRVL",
+      "name": "MARVELL TECHNOLOGY",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 98265286.92,
+      "quantity_prior": 91531591.84,
+      "quantity_pct_change": 7.3567,
+      "pct_of_fund_today": 0.24,
+      "pct_of_fund_prior": 0.23,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 98265286.92,
+      "price_today": null
+    },
+    {
+      "ticker": "MS",
+      "name": "MORGAN STANLEY",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 35918463.36,
+      "quantity_prior": 35213145.75,
+      "quantity_pct_change": 2.003,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 35918463.36,
+      "price_today": null
+    },
+    {
+      "ticker": "MSFT",
+      "name": "MICROSOFT",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 1905422170.5,
+      "quantity_prior": 1893836173.32,
+      "quantity_pct_change": 0.6118,
+      "pct_of_fund_today": 4.65,
+      "pct_of_fund_prior": 4.7,
+      "pct_of_fund_change": -0.05,
+      "market_value_today": 1905422170.5,
+      "price_today": null
+    },
+    {
+      "ticker": "MSTR",
+      "name": "STRATEGY INC CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 6852407.1,
+      "quantity_prior": 6711922.36,
+      "quantity_pct_change": 2.0931,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 6852407.1,
+      "price_today": null
+    },
+    {
+      "ticker": "MTZ",
+      "name": "MASTEC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 13669989.15,
+      "quantity_prior": 13366076.49,
+      "quantity_pct_change": 2.2738,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13669989.15,
+      "price_today": null
+    },
+    {
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 534165265.65,
+      "quantity_prior": 496354121.25,
+      "quantity_pct_change": 7.6178,
+      "pct_of_fund_today": 1.3,
+      "pct_of_fund_prior": 1.23,
+      "pct_of_fund_change": 0.07,
+      "market_value_today": 534165265.65,
+      "price_today": null
+    },
+    {
+      "ticker": "NBIX",
+      "name": "NEUROCRINE BIOSCIENCES",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 31166492.76,
+      "quantity_prior": 31316232.0,
+      "quantity_pct_change": -0.4782,
+      "pct_of_fund_today": 0.08,
+      "pct_of_fund_prior": 0.08,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 31166492.76,
+      "price_today": null
+    },
+    {
+      "ticker": "NEE",
+      "name": "NEXTERA ENERGY",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 150059332.85,
+      "quantity_prior": 150848323.47,
+      "quantity_pct_change": -0.523,
+      "pct_of_fund_today": 0.37,
+      "pct_of_fund_prior": 0.37,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 150059332.85,
+      "price_today": null
+    },
+    {
+      "ticker": "NEM",
+      "name": "NEWMONT",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 253153121.65,
+      "quantity_prior": 240252829.12,
+      "quantity_pct_change": 5.3695,
+      "pct_of_fund_today": 0.62,
+      "pct_of_fund_prior": 0.6,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 253153121.65,
+      "price_today": null
+    },
+    {
+      "ticker": "NET",
+      "name": "CLOUDFLARE CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 46640251.71,
+      "quantity_prior": 44513512.5,
+      "quantity_pct_change": 4.7777,
+      "pct_of_fund_today": 0.11,
+      "pct_of_fund_prior": 0.11,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 46640251.71,
+      "price_today": null
+    },
+    {
+      "ticker": "NFLX",
+      "name": "NETFLIX",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 300021757.2,
+      "quantity_prior": 292491351.88,
+      "quantity_pct_change": 2.5746,
+      "pct_of_fund_today": 0.73,
+      "pct_of_fund_prior": 0.73,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 300021757.2,
+      "price_today": null
+    },
+    {
+      "ticker": "NKE",
+      "name": "NIKE CLASS B",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 39477954.36,
+      "quantity_prior": 38773705.62,
+      "quantity_pct_change": 1.8163,
+      "pct_of_fund_today": 0.1,
+      "pct_of_fund_prior": 0.1,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 39477954.36,
+      "price_today": null
+    },
+    {
+      "ticker": "NOC",
+      "name": "NORTHROP GRUMMAN CORP",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 45817074.94,
+      "quantity_prior": 45346906.1,
+      "quantity_pct_change": 1.0368,
+      "pct_of_fund_today": 0.11,
+      "pct_of_fund_prior": 0.11,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 45817074.94,
+      "price_today": null
+    },
+    {
+      "ticker": "NOW",
+      "name": "SERVICENOW",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 153939516.8,
+      "quantity_prior": 152853903.36,
+      "quantity_pct_change": 0.7102,
+      "pct_of_fund_today": 0.38,
+      "pct_of_fund_prior": 0.38,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 153939516.8,
+      "price_today": null
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG ENERGY INC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 3002.56,
+      "quantity_prior": 2942.08,
+      "quantity_pct_change": 2.0557,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 3002.56,
+      "price_today": null
+    },
+    {
+      "ticker": "NTNX",
+      "name": "NUTANIX CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 4185.0,
+      "quantity_prior": 4167.0,
+      "quantity_pct_change": 0.432,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 4185.0,
+      "price_today": null
+    },
+    {
+      "ticker": "NTRA",
+      "name": "NATERA",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 11616074.21,
+      "quantity_prior": 11511107.33,
+      "quantity_pct_change": 0.9119,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 11616074.21,
+      "price_today": null
+    },
+    {
+      "ticker": "NU",
+      "name": "NU HOLDINGS CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 4066.65,
+      "quantity_prior": 3893.4,
+      "quantity_pct_change": 4.4498,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 4066.65,
+      "price_today": null
+    },
+    {
+      "ticker": "NUE",
+      "name": "NUCOR",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 48071302.5,
+      "quantity_prior": 46489248.0,
+      "quantity_pct_change": 3.4031,
+      "pct_of_fund_today": 0.12,
+      "pct_of_fund_prior": 0.12,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 48071302.5,
+      "price_today": null
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 2363054326.49,
+      "quantity_prior": 2344000892.7,
+      "quantity_pct_change": 0.8129,
+      "pct_of_fund_today": 5.77,
+      "pct_of_fund_prior": 5.82,
+      "pct_of_fund_change": -0.05,
+      "market_value_today": 2363054326.49,
+      "price_today": null
+    },
+    {
+      "ticker": "O",
+      "name": "REALTY INCOME REIT",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 334799712.15,
+      "quantity_prior": 333308844.25,
+      "quantity_pct_change": 0.4473,
+      "pct_of_fund_today": 0.82,
+      "pct_of_fund_prior": 0.83,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 334799712.15,
+      "price_today": null
+    },
+    {
+      "ticker": "ODFL",
+      "name": "OLD DOMINION FREIGHT LINE",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 4001411.34,
+      "quantity_prior": 3970021.8,
+      "quantity_pct_change": 0.7907,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 4001411.34,
+      "price_today": null
+    },
+    {
+      "ticker": "OHI",
+      "name": "OMEGA HEALTHCARE INVESTORS REIT",
+      "sector": "Real Estate",
+      "status": "unchanged",
+      "quantity_today": 9280.6,
+      "quantity_prior": 9280.6,
+      "quantity_pct_change": 0.0,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 9280.6,
+      "price_today": null
+    },
+    {
+      "ticker": "OKTA",
+      "name": "OKTA CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 22753797.88,
+      "quantity_prior": 22126098.2,
+      "quantity_pct_change": 2.8369,
+      "pct_of_fund_today": 0.06,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 22753797.88,
+      "price_today": null
+    },
+    {
+      "ticker": "OMC",
+      "name": "OMNICOM GROUP INC",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 20108906.9,
+      "quantity_prior": 19772237.2,
+      "quantity_pct_change": 1.7027,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 20108906.9,
+      "price_today": null
+    },
+    {
+      "ticker": "ON",
+      "name": "ON SEMICONDUCTOR CORP",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 6643143.36,
+      "quantity_prior": 6265057.04,
+      "quantity_pct_change": 6.0348,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 6643143.36,
+      "price_today": null
+    },
+    {
+      "ticker": "ORCL",
+      "name": "ORACLE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 95937486.12,
+      "quantity_prior": 93012489.92,
+      "quantity_pct_change": 3.1447,
+      "pct_of_fund_today": 0.23,
+      "pct_of_fund_prior": 0.23,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 95937486.12,
+      "price_today": null
+    },
+    {
+      "ticker": "ORLY",
+      "name": "OREILLY AUTOMOTIVE INC",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 12708.96,
+      "quantity_prior": 12763.08,
+      "quantity_pct_change": -0.424,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 12708.96,
+      "price_today": null
+    },
+    {
+      "ticker": "OXY",
+      "name": "OCCIDENTAL PETROLEUM CORP",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 10400.64,
+      "quantity_prior": 10358.4,
+      "quantity_pct_change": 0.4078,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 10400.64,
+      "price_today": null
+    },
+    {
+      "ticker": "PANW",
+      "name": "PALO ALTO NETWORKS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 192208646.72,
+      "quantity_prior": 186613798.6,
+      "quantity_pct_change": 2.9981,
+      "pct_of_fund_today": 0.47,
+      "pct_of_fund_prior": 0.46,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 192208646.72,
+      "price_today": null
+    },
+    {
+      "ticker": "PCAR",
+      "name": "PACCAR INC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 7697.9,
+      "quantity_prior": 7556.5,
+      "quantity_pct_change": 1.8712,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 7697.9,
+      "price_today": null
+    },
+    {
+      "ticker": "PEN",
+      "name": "PENUMBRA",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 13547.94,
+      "quantity_prior": 13589.1,
+      "quantity_pct_change": -0.3029,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 13547.94,
+      "price_today": null
+    },
+    {
+      "ticker": "PEP",
+      "name": "PEPSICO",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 149850426.0,
+      "quantity_prior": 149132781.64,
+      "quantity_pct_change": 0.4812,
+      "pct_of_fund_today": 0.37,
+      "pct_of_fund_prior": 0.37,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 149850426.0,
+      "price_today": null
+    },
+    {
+      "ticker": "PFE",
+      "name": "PFIZER",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 122404132.4,
+      "quantity_prior": 122127495.08,
+      "quantity_pct_change": 0.2265,
+      "pct_of_fund_today": 0.3,
+      "pct_of_fund_prior": 0.3,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 122404132.4,
+      "price_today": null
+    },
+    {
+      "ticker": "PG",
+      "name": "PROCTER & GAMBLE",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 359043875.94,
+      "quantity_prior": 359755922.19,
+      "quantity_pct_change": -0.1979,
+      "pct_of_fund_today": 0.88,
+      "pct_of_fund_prior": 0.89,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 359043875.94,
+      "price_today": null
+    },
+    {
+      "ticker": "PGR",
+      "name": "PROGRESSIVE",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 93352364.38,
+      "quantity_prior": 93165803.5,
+      "quantity_pct_change": 0.2002,
+      "pct_of_fund_today": 0.23,
+      "pct_of_fund_prior": 0.23,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 93352364.38,
+      "price_today": null
+    },
+    {
+      "ticker": "PH",
+      "name": "PARKER-HANNIFIN",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 481008052.68,
+      "quantity_prior": 473310924.9,
+      "quantity_pct_change": 1.6262,
+      "pct_of_fund_today": 1.17,
+      "pct_of_fund_prior": 1.18,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 481008052.68,
+      "price_today": null
+    },
+    {
+      "ticker": "PLD",
+      "name": "PROLOGIS REIT",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 111896903.75,
+      "quantity_prior": 111949887.61,
+      "quantity_pct_change": -0.0473,
+      "pct_of_fund_today": 0.27,
+      "pct_of_fund_prior": 0.28,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 111896903.75,
+      "price_today": null
+    },
+    {
+      "ticker": "PLTR",
+      "name": "PALANTIR TECHNOLOGIES CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 307272143.34,
+      "quantity_prior": 291913594.98,
+      "quantity_pct_change": 5.2613,
+      "pct_of_fund_today": 0.75,
+      "pct_of_fund_prior": 0.73,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 307272143.34,
+      "price_today": null
+    },
+    {
+      "ticker": "PM",
+      "name": "PHILIP MORRIS INTERNATIONAL",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 99781144.8,
+      "quantity_prior": 97916682.24,
+      "quantity_pct_change": 1.9041,
+      "pct_of_fund_today": 0.24,
+      "pct_of_fund_prior": 0.24,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 99781144.8,
+      "price_today": null
+    },
+    {
+      "ticker": "PNC",
+      "name": "PNC FINANCIAL SERVICES GROUP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 9353.4,
+      "quantity_prior": 9253.86,
+      "quantity_pct_change": 1.0757,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 9353.4,
+      "price_today": null
+    },
+    {
+      "ticker": "PSX",
+      "name": "PHILLIPS 66",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 73484388.48,
+      "quantity_prior": 71639892.48,
+      "quantity_pct_change": 2.5747,
+      "pct_of_fund_today": 0.18,
+      "pct_of_fund_prior": 0.18,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 73484388.48,
+      "price_today": null
+    },
+    {
+      "ticker": "PWR",
+      "name": "QUANTA SERVICES INC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 23288446.6,
+      "quantity_prior": 22678174.35,
+      "quantity_pct_change": 2.691,
+      "pct_of_fund_today": 0.06,
+      "pct_of_fund_prior": 0.06,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 23288446.6,
+      "price_today": null
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 54777382.66,
+      "quantity_prior": 51527316.6,
+      "quantity_pct_change": 6.3075,
+      "pct_of_fund_today": 0.13,
+      "pct_of_fund_prior": 0.13,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 54777382.66,
+      "price_today": null
+    },
+    {
+      "ticker": "RBC",
+      "name": "RBC BEARINGS",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 6847.82,
+      "quantity_prior": 6680.1,
+      "quantity_pct_change": 2.5107,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 6847.82,
+      "price_today": null
+    },
+    {
+      "ticker": "RBLX",
+      "name": "ROBLOX CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 38654438.66,
+      "quantity_prior": 37469642.13,
+      "quantity_pct_change": 3.162,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 38654438.66,
+      "price_today": null
+    },
+    {
+      "ticker": "RBRK",
+      "name": "RUBRIK CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 5697558.3,
+      "quantity_prior": 5448382.14,
+      "quantity_pct_change": 4.5734,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 5697558.3,
+      "price_today": null
+    },
+    {
+      "ticker": "RCL",
+      "name": "ROYAL CARIBBEAN GROUP",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 31426519.6,
+      "quantity_prior": 31297920.4,
+      "quantity_pct_change": 0.4109,
+      "pct_of_fund_today": 0.08,
+      "pct_of_fund_prior": 0.08,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 31426519.6,
+      "price_today": null
+    },
+    {
+      "ticker": "RDDT",
+      "name": "REDDIT CLASS A",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 7259439.44,
+      "quantity_prior": 7078847.56,
+      "quantity_pct_change": 2.5511,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 7259439.44,
+      "price_today": null
+    },
+    {
+      "ticker": "REGN",
+      "name": "REGENERON PHARMACEUTICALS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 103114102.34,
+      "quantity_prior": 102031021.05,
+      "quantity_pct_change": 1.0615,
+      "pct_of_fund_today": 0.25,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 103114102.34,
+      "price_today": null
+    },
+    {
+      "ticker": "RKLB",
+      "name": "ROCKET LAB CORP",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 9250747.2,
+      "quantity_prior": 8547624.74,
+      "quantity_pct_change": 8.2259,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9250747.2,
+      "price_today": null
+    },
+    {
+      "ticker": "RKT",
+      "name": "ROCKET COMPANIES INC CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 6536.04,
+      "quantity_prior": 6640.2,
+      "quantity_pct_change": -1.5686,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 6536.04,
+      "price_today": null
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 458707524.96,
+      "quantity_prior": 453344080.6,
+      "quantity_pct_change": 1.1831,
+      "pct_of_fund_today": 1.12,
+      "pct_of_fund_prior": 1.13,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 458707524.96,
+      "price_today": null
+    },
+    {
+      "ticker": "RVMD",
+      "name": "REVOLUTION MEDICINES",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 21199289.02,
+      "quantity_prior": 21401700.43,
+      "quantity_pct_change": -0.9458,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 21199289.02,
+      "price_today": null
+    },
+    {
+      "ticker": "SCHW",
+      "name": "CHARLES SCHWAB",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 80950575.62,
+      "quantity_prior": 80413070.85,
+      "quantity_pct_change": 0.6684,
+      "pct_of_fund_today": 0.2,
+      "pct_of_fund_prior": 0.2,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 80950575.62,
+      "price_today": null
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SANDISK",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 70813375.6,
+      "quantity_prior": 61056182.55,
+      "quantity_pct_change": 15.9807,
+      "pct_of_fund_today": 0.17,
+      "pct_of_fund_prior": 0.15,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 70813375.6,
+      "price_today": null
+    },
+    {
+      "ticker": "SNOW",
+      "name": "SNOWFLAKE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 63170669.31,
+      "quantity_prior": 61201595.16,
+      "quantity_pct_change": 3.2174,
+      "pct_of_fund_today": 0.15,
+      "pct_of_fund_prior": 0.15,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 63170669.31,
+      "price_today": null
+    },
+    {
+      "ticker": "SNPS",
+      "name": "SYNOPSYS",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 10285413.95,
+      "quantity_prior": 9917008.29,
+      "quantity_pct_change": 3.7149,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 10285413.95,
+      "price_today": null
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SOFI TECHNOLOGIES",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 18430531.63,
+      "quantity_prior": 18014158.81,
+      "quantity_pct_change": 2.3114,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 18430531.63,
+      "price_today": null
+    },
+    {
+      "ticker": "SOLS",
+      "name": "SOLSTICE ADVANCED MATERIALS INC",
+      "sector": "Materials",
+      "status": "changed",
+      "quantity_today": 3967.38,
+      "quantity_prior": 3945.06,
+      "quantity_pct_change": 0.5658,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 3967.38,
+      "price_today": null
+    },
+    {
+      "ticker": "SPCX",
+      "name": "SPACE EXPLORATION TECHNOLOGIES COR",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 109723344.96,
+      "quantity_prior": 104655767.04,
+      "quantity_pct_change": 4.8421,
+      "pct_of_fund_today": 0.27,
+      "pct_of_fund_prior": 0.26,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 109723344.96,
+      "price_today": null
+    },
+    {
+      "ticker": "SPGI",
+      "name": "S&P GLOBAL",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 9830408.12,
+      "quantity_prior": 9817908.66,
+      "quantity_pct_change": 0.1273,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9830408.12,
+      "price_today": null
+    },
+    {
+      "ticker": "STT",
+      "name": "STATE STREET",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 27305931.38,
+      "quantity_prior": 26860685.28,
+      "quantity_pct_change": 1.6576,
+      "pct_of_fund_today": 0.07,
+      "pct_of_fund_prior": 0.07,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 27305931.38,
+      "price_today": null
+    },
+    {
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 99444859.2,
+      "quantity_prior": 92146859.7,
+      "quantity_pct_change": 7.92,
+      "pct_of_fund_today": 0.24,
+      "pct_of_fund_prior": 0.23,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 99444859.2,
+      "price_today": null
+    },
+    {
+      "ticker": "SYK",
+      "name": "STRYKER",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 13603451.92,
+      "quantity_prior": 13545701.0,
+      "quantity_pct_change": 0.4263,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13603451.92,
+      "price_today": null
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 175860452.46,
+      "quantity_prior": 174014701.86,
+      "quantity_pct_change": 1.0607,
+      "pct_of_fund_today": 0.43,
+      "pct_of_fund_prior": 0.43,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 175860452.46,
+      "price_today": null
+    },
+    {
+      "ticker": "TEAM",
+      "name": "ATLASSIAN CORP CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 31864533.75,
+      "quantity_prior": 31519037.49,
+      "quantity_pct_change": 1.0962,
+      "pct_of_fund_today": 0.08,
+      "pct_of_fund_prior": 0.08,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 31864533.75,
+      "price_today": null
+    },
+    {
+      "ticker": "TER",
+      "name": "TERADYNE",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 5050266.96,
+      "quantity_prior": 4804561.05,
+      "quantity_pct_change": 5.114,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 5050266.96,
+      "price_today": null
+    },
+    {
+      "ticker": "TGT",
+      "name": "TARGET CORP",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 12429647.66,
+      "quantity_prior": 12445650.52,
+      "quantity_pct_change": -0.1286,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 12429647.66,
+      "price_today": null
+    },
+    {
+      "ticker": "THC",
+      "name": "TENET HEALTHCARE CORP",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 6465573.36,
+      "quantity_prior": 6337077.0,
+      "quantity_pct_change": 2.0277,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 6465573.36,
+      "price_today": null
+    },
+    {
+      "ticker": "TIGO",
+      "name": "MILLICOM INTERNATIONAL CELLULAR",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 20021.4,
+      "quantity_prior": 19948.32,
+      "quantity_pct_change": 0.3663,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 20021.4,
+      "price_today": null
+    },
+    {
+      "ticker": "TJX",
+      "name": "TJX",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 17634971.97,
+      "quantity_prior": 17916623.69,
+      "quantity_pct_change": -1.572,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 17634971.97,
+      "price_today": null
+    },
+    {
+      "ticker": "TMO",
+      "name": "THERMO FISHER SCIENTIFIC",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 278310112.32,
+      "quantity_prior": 279276734.88,
+      "quantity_pct_change": -0.3461,
+      "pct_of_fund_today": 0.68,
+      "pct_of_fund_prior": 0.69,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 278310112.32,
+      "price_today": null
+    },
+    {
+      "ticker": "TPR",
+      "name": "TAPESTRY",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 19734154.98,
+      "quantity_prior": 19974600.0,
+      "quantity_pct_change": -1.2038,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 19734154.98,
+      "price_today": null
+    },
+    {
+      "ticker": "TRV",
+      "name": "TRAVELERS COMPANIES",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 650746782.92,
+      "quantity_prior": 649958036.28,
+      "quantity_pct_change": 0.1214,
+      "pct_of_fund_today": 1.59,
+      "pct_of_fund_prior": 1.61,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 650746782.92,
+      "price_today": null
+    },
+    {
+      "ticker": "TSLA",
+      "name": "TESLA INC",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 738557200.0,
+      "quantity_prior": 701777594.42,
+      "quantity_pct_change": 5.2409,
+      "pct_of_fund_today": 1.8,
+      "pct_of_fund_prior": 1.74,
+      "pct_of_fund_change": 0.06,
+      "market_value_today": 738557200.0,
+      "price_today": null
+    },
+    {
+      "ticker": "TT",
+      "name": "TRANE TECHNOLOGIES PLC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 216572071.54,
+      "quantity_prior": 215125045.52,
+      "quantity_pct_change": 0.6726,
+      "pct_of_fund_today": 0.53,
+      "pct_of_fund_prior": 0.53,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 216572071.54,
+      "price_today": null
+    },
+    {
+      "ticker": "TWLO",
+      "name": "TWILIO CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 17611604.85,
+      "quantity_prior": 17151728.09,
+      "quantity_pct_change": 2.6812,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 17611604.85,
+      "price_today": null
+    },
+    {
+      "ticker": "TXN",
+      "name": "TEXAS INSTRUMENT",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 47365174.35,
+      "quantity_prior": 45398674.75,
+      "quantity_pct_change": 4.3316,
+      "pct_of_fund_today": 0.12,
+      "pct_of_fund_prior": 0.11,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 47365174.35,
+      "price_today": null
+    },
+    {
+      "ticker": "UBER",
+      "name": "UBER TECHNOLOGIES",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 86398388.07,
+      "quantity_prior": 86021779.75,
+      "quantity_pct_change": 0.4378,
+      "pct_of_fund_today": 0.21,
+      "pct_of_fund_prior": 0.21,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 86398388.07,
+      "price_today": null
+    },
+    {
+      "ticker": "UHS",
+      "name": "UNIVERSAL HEALTH SERVICES CLASS B",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 9262.08,
+      "quantity_prior": 9147.36,
+      "quantity_pct_change": 1.2541,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 9262.08,
+      "price_today": null
+    },
+    {
+      "ticker": "UNH",
+      "name": "UNITEDHEALTH GROUP",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 202442732.67,
+      "quantity_prior": 199404401.43,
+      "quantity_pct_change": 1.5237,
+      "pct_of_fund_today": 0.49,
+      "pct_of_fund_prior": 0.5,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 202442732.67,
+      "price_today": null
+    },
+    {
+      "ticker": "UNP",
+      "name": "UNION PACIFIC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 84410110.4,
+      "quantity_prior": 84535828.08,
+      "quantity_pct_change": -0.1487,
+      "pct_of_fund_today": 0.21,
+      "pct_of_fund_prior": 0.21,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 84410110.4,
+      "price_today": null
+    },
+    {
+      "ticker": "UPS",
+      "name": "UNITED PARCEL SERVICE INC CLASS B",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 5138631.12,
+      "quantity_prior": 5084815.52,
+      "quantity_pct_change": 1.0584,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 5138631.12,
+      "price_today": null
+    },
+    {
+      "ticker": "USB",
+      "name": "US BANCORP",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 71548029.63,
+      "quantity_prior": 70643912.35,
+      "quantity_pct_change": 1.2798,
+      "pct_of_fund_today": 0.17,
+      "pct_of_fund_prior": 0.18,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 71548029.63,
+      "price_today": null
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 39135957.06,
+      "quantity_prior": 46875628.43,
+      "quantity_pct_change": -16.5111,
+      "pct_of_fund_today": 0.1,
+      "pct_of_fund_prior": 0.12,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 39135957.06,
+      "price_today": null
+    },
+    {
+      "ticker": "UTHR",
+      "name": "UNITED THERAPEUTICS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 48304144.08,
+      "quantity_prior": 47727317.34,
+      "quantity_pct_change": 1.2086,
+      "pct_of_fund_today": 0.12,
+      "pct_of_fund_prior": 0.12,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 48304144.08,
+      "price_today": null
+    },
+    {
+      "ticker": "V",
+      "name": "VISA CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 277418009.64,
+      "quantity_prior": 274035837.63,
+      "quantity_pct_change": 1.2342,
+      "pct_of_fund_today": 0.68,
+      "pct_of_fund_prior": 0.68,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 277418009.64,
+      "price_today": null
+    },
+    {
+      "ticker": "VEEV",
+      "name": "VEEVA SYSTEMS CLASS A",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 13263586.0,
+      "quantity_prior": 13276061.3,
+      "quantity_pct_change": -0.094,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 13263586.0,
+      "price_today": null
+    },
+    {
+      "ticker": "VICI",
+      "name": "VICI PPTYS INC",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 27818415.52,
+      "quantity_prior": 27814044.64,
+      "quantity_pct_change": 0.0157,
+      "pct_of_fund_today": 0.07,
+      "pct_of_fund_prior": 0.07,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 27818415.52,
+      "price_today": null
+    },
+    {
+      "ticker": "VIRT",
+      "name": "VIRTU FINANCIAL INC CLASS A",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 9623.04,
+      "quantity_prior": 9476.88,
+      "quantity_pct_change": 1.5423,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 9623.04,
+      "price_today": null
+    },
+    {
+      "ticker": "VLO",
+      "name": "VALERO ENERGY CORP",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 166578122.63,
+      "quantity_prior": 163320751.0,
+      "quantity_pct_change": 1.9945,
+      "pct_of_fund_today": 0.41,
+      "pct_of_fund_prior": 0.41,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 166578122.63,
+      "price_today": null
+    },
+    {
+      "ticker": "VRT",
+      "name": "VERTIV HOLDINGS CLASS A",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 32839392.18,
+      "quantity_prior": 31853270.1,
+      "quantity_pct_change": 3.0958,
+      "pct_of_fund_today": 0.08,
+      "pct_of_fund_prior": 0.08,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 32839392.18,
+      "price_today": null
+    },
+    {
+      "ticker": "VRTX",
+      "name": "VERTEX PHARMACEUTICALS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 42502591.56,
+      "quantity_prior": 44845283.52,
+      "quantity_pct_change": -5.2239,
+      "pct_of_fund_today": 0.1,
+      "pct_of_fund_prior": 0.11,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 42502591.56,
+      "price_today": null
+    },
+    {
+      "ticker": "VZ",
+      "name": "VERIZON COMMUNICATIONS INC",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 321220506.38,
+      "quantity_prior": 319413609.36,
+      "quantity_pct_change": 0.5657,
+      "pct_of_fund_today": 0.78,
+      "pct_of_fund_prior": 0.79,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 321220506.38,
+      "price_today": null
+    },
+    {
+      "ticker": "WDAY",
+      "name": "WORKDAY CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 37050044.5,
+      "quantity_prior": 36740831.92,
+      "quantity_pct_change": 0.8416,
+      "pct_of_fund_today": 0.09,
+      "pct_of_fund_prior": 0.09,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 37050044.5,
+      "price_today": null
+    },
+    {
+      "ticker": "WDC",
+      "name": "WESTERN DIGITAL CORP",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 135331641.9,
+      "quantity_prior": 126203744.1,
+      "quantity_pct_change": 7.2327,
+      "pct_of_fund_today": 0.33,
+      "pct_of_fund_prior": 0.31,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 135331641.9,
+      "price_today": null
+    },
+    {
+      "ticker": "WELL",
+      "name": "WELLTOWER",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 385767304.65,
+      "quantity_prior": 380284831.74,
+      "quantity_pct_change": 1.4417,
+      "pct_of_fund_today": 0.94,
+      "pct_of_fund_prior": 0.94,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 385767304.65,
+      "price_today": null
+    },
+    {
+      "ticker": "WFC",
+      "name": "WELLS FARGO",
+      "sector": "Financials",
+      "status": "changed",
+      "quantity_today": 9917126.12,
+      "quantity_prior": 9754160.34,
+      "quantity_pct_change": 1.6707,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9917126.12,
+      "price_today": null
+    },
+    {
+      "ticker": "WM",
+      "name": "WASTE MANAGEMENT INC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 19787970.71,
+      "quantity_prior": 19849226.43,
+      "quantity_pct_change": -0.3086,
+      "pct_of_fund_today": 0.05,
+      "pct_of_fund_prior": 0.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 19787970.71,
+      "price_today": null
+    },
+    {
+      "ticker": "WMT",
+      "name": "WALMART",
+      "sector": "Consumer Staples",
+      "status": "changed",
+      "quantity_today": 486028208.27,
+      "quantity_prior": 481608311.58,
+      "quantity_pct_change": 0.9177,
+      "pct_of_fund_today": 1.19,
+      "pct_of_fund_prior": 1.2,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 486028208.27,
+      "price_today": null
+    },
+    {
+      "ticker": "WWD",
+      "name": "WOODWARD",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 44940149.8,
+      "quantity_prior": 43932411.6,
+      "quantity_pct_change": 2.2938,
+      "pct_of_fund_today": 0.11,
+      "pct_of_fund_prior": 0.11,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 44940149.8,
+      "price_today": null
+    },
+    {
+      "ticker": "XOM",
+      "name": "EXXONMOBIL HOLDINGS CORP",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 925505463.62,
+      "quantity_prior": 913228634.24,
+      "quantity_pct_change": 1.3443,
+      "pct_of_fund_today": 2.26,
+      "pct_of_fund_prior": 2.27,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 925505463.62,
+      "price_today": null
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 136560000.0,
+      "quantity_prior": 127840000.0,
+      "quantity_pct_change": 6.821,
+      "pct_of_fund_today": 0.33,
+      "pct_of_fund_prior": 0.32,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 136560000.0,
+      "price_today": null
+    },
+    {
+      "ticker": "YUM",
+      "name": "YUM BRANDS",
+      "sector": "Consumer Discretionary",
+      "status": "changed",
+      "quantity_today": 10018.2,
+      "quantity_prior": 10027.2,
+      "quantity_pct_change": -0.0898,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 10018.2,
+      "price_today": null
+    },
+    {
+      "ticker": "ZBH",
+      "name": "ZIMMER BIOMET HOLDINGS",
+      "sector": "Health Care",
+      "status": "changed",
+      "quantity_today": 8834.4,
+      "quantity_prior": 8804.8,
+      "quantity_pct_change": 0.3362,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 8834.4,
+      "price_today": null
+    },
+    {
+      "ticker": "ZM",
+      "name": "ZOOM COMMUNICATIONS CLASS A",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 8371226.24,
+      "quantity_prior": 8287621.92,
+      "quantity_pct_change": 1.0088,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.02,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 8371226.24,
+      "price_today": null
+    },
+    {
+      "ticker": "ZS",
+      "name": "ZSCALER",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 14478367.95,
+      "quantity_prior": 13954332.7,
+      "quantity_pct_change": 3.7554,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 14478367.95,
+      "price_today": null
     }
   ]
 }
