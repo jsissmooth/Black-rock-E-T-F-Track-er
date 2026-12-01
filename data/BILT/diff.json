@@ -1,985 +1,878 @@
 {
   "date": "2026-11-27",
+  "prior_date": "2026-11-25",
   "ticker": "BILT",
-  "added": [],
-  "removed": [],
-  "changed": [
+  "added_count": 0,
+  "removed_count": 0,
+  "changed_count": 61,
+  "diff": [
     {
-      "ticker": "JPY",
-      "changes": {
-        "market_value": {
-          "from": 44208.35,
-          "to": 44091.99
-        },
-        "shares": {
-          "from": 44208.35,
-          "to": 44091.99
-        }
-      }
-    },
-    {
-      "ticker": "CHF",
-      "changes": {
-        "market_value": {
-          "from": 1174.92,
-          "to": 1168.04
-        },
-        "shares": {
-          "from": 1174.92,
-          "to": 1168.04
-        }
-      }
-    },
-    {
-      "ticker": "PPC",
-      "changes": {
-        "weight": {
-          "from": 0.67,
-          "to": 0.58
-        },
-        "market_value": {
-          "from": 800332.83,
-          "to": 705096.47
-        },
-        "shares": {
-          "from": 800332.83,
-          "to": 705096.47
-        }
-      }
-    },
-    {
-      "ticker": "NG.",
-      "changes": {
-        "market_value": {
-          "from": 2251333.15,
-          "to": 2268842.21
-        },
-        "shares": {
-          "from": 2251333.15,
-          "to": 2268842.21
-        }
-      }
-    },
-    {
-      "ticker": "ENGI",
-      "changes": {
-        "weight": {
-          "from": 0.25,
-          "to": 0.75
-        },
-        "market_value": {
-          "from": 294218.74,
-          "to": 904899.93
-        },
-        "shares": {
-          "from": 294218.74,
-          "to": 904899.93
-        }
-      }
-    },
-    {
-      "ticker": "XEL",
-      "changes": {
-        "weight": {
-          "from": 4.25,
-          "to": 4.24
-        },
-        "market_value": {
-          "from": 5097682.39,
-          "to": 5120308.03
-        },
-        "shares": {
-          "from": 5097682.39,
-          "to": 5120308.03
-        }
-      }
-    },
-    {
-      "ticker": "CCI",
-      "changes": {
-        "market_value": {
-          "from": 2769240.19,
-          "to": 2788114.6
-        },
-        "shares": {
-          "from": 2769240.19,
-          "to": 2788114.6
-        }
-      }
-    },
-    {
-      "ticker": "AIA",
-      "changes": {
-        "weight": {
-          "from": 1.8,
-          "to": 1.79
-        },
-        "market_value": {
-          "from": 2158868.93,
-          "to": 2161045.69
-        },
-        "shares": {
-          "from": 2158868.93,
-          "to": 2161045.69
-        }
-      }
-    },
-    {
-      "ticker": "KEY",
-      "changes": {
-        "weight": {
-          "from": 0.78,
-          "to": 0.79
-        },
-        "market_value": {
-          "from": 939501.18,
-          "to": 953265.93
-        },
-        "shares": {
-          "from": 939501.18,
-          "to": 953265.93
-        }
-      }
-    },
-    {
-      "ticker": "PCG",
-      "changes": {
-        "weight": {
-          "from": 1.73,
-          "to": 1.74
-        },
-        "market_value": {
-          "from": 2074059.96,
-          "to": 2098785.78
-        },
-        "shares": {
-          "from": 2074059.96,
-          "to": 2098785.78
-        }
-      }
+      "ticker": "ADP",
+      "name": "AEROPORTS DE PARIS SA",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 2334469.36,
+      "quantity_prior": 2298835.19,
+      "quantity_pct_change": 1.5501,
+      "pct_of_fund_today": 1.94,
+      "pct_of_fund_prior": 1.92,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 2334469.36,
+      "price_today": null
     },
     {
       "ticker": "AENA",
-      "changes": {
-        "weight": {
-          "from": 5.52,
-          "to": 5.6
-        },
-        "market_value": {
-          "from": 6618623.73,
-          "to": 6755397.82
-        },
-        "shares": {
-          "from": 6618623.73,
-          "to": 6755397.82
-        }
-      }
-    },
-    {
-      "ticker": "DUK",
-      "changes": {
-        "weight": {
-          "from": 1.19,
-          "to": 1.18
-        },
-        "market_value": {
-          "from": 1428345.1,
-          "to": 1428453.39
-        },
-        "shares": {
-          "from": 1428345.1,
-          "to": 1428453.39
-        }
-      }
-    },
-    {
-      "ticker": "ALX",
-      "changes": {
-        "weight": {
-          "from": 0.84,
-          "to": 0.86
-        },
-        "market_value": {
-          "from": 1007342.39,
-          "to": 1040463.05
-        },
-        "shares": {
-          "from": 1007342.39,
-          "to": 1040463.05
-        }
-      }
-    },
-    {
-      "ticker": "KEP",
-      "changes": {
-        "weight": {
-          "from": 0.25,
-          "to": 0.26
-        },
-        "market_value": {
-          "from": 303105.04,
-          "to": 315463.4
-        },
-        "shares": {
-          "from": 303105.04,
-          "to": 315463.4
-        }
-      }
-    },
-    {
-      "ticker": "FGP",
-      "changes": {
-        "weight": {
-          "from": 0.41,
-          "to": 0.4
-        },
-        "market_value": {
-          "from": 489364.24,
-          "to": 486798.42
-        },
-        "shares": {
-          "from": 489364.24,
-          "to": 486798.42
-        }
-      }
-    },
-    {
-      "ticker": "NI",
-      "changes": {
-        "market_value": {
-          "from": 2463096.22,
-          "to": 2468010.4
-        },
-        "shares": {
-          "from": 2463096.22,
-          "to": 2468010.4
-        }
-      }
-    },
-    {
-      "ticker": "HTWS",
-      "changes": {
-        "weight": {
-          "from": 0.56,
-          "to": 0.57
-        },
-        "market_value": {
-          "from": 669372.93,
-          "to": 685905.64
-        },
-        "shares": {
-          "from": 669372.93,
-          "to": 685905.64
-        }
-      }
-    },
-    {
-      "ticker": "ADP",
-      "changes": {
-        "weight": {
-          "from": 1.92,
-          "to": 1.94
-        },
-        "market_value": {
-          "from": 2298835.19,
-          "to": 2334469.36
-        },
-        "shares": {
-          "from": 2298835.19,
-          "to": 2334469.36
-        }
-      }
+      "name": "AENA SME SA",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 6755397.82,
+      "quantity_prior": 6618623.73,
+      "quantity_pct_change": 2.0665,
+      "pct_of_fund_today": 5.6,
+      "pct_of_fund_prior": 5.52,
+      "pct_of_fund_change": 0.08,
+      "market_value_today": 6755397.82,
+      "price_today": null
     },
     {
       "ticker": "AEP",
-      "changes": {
-        "weight": {
-          "from": 3.88,
-          "to": 3.85
-        },
-        "market_value": {
-          "from": 4647720.93,
-          "to": 4650635.09
-        },
-        "shares": {
-          "from": 4647720.93,
-          "to": 4650635.09
-        }
-      }
+      "name": "AMERICAN ELECTRIC POWER INC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 4650635.09,
+      "quantity_prior": 4647720.93,
+      "quantity_pct_change": 0.0627,
+      "pct_of_fund_today": 3.85,
+      "pct_of_fund_prior": 3.88,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 4650635.09,
+      "price_today": null
     },
     {
-      "ticker": "HZN",
-      "changes": {
-        "weight": {
-          "from": 1.6,
-          "to": 1.59
-        }
-      }
+      "ticker": "AIA",
+      "name": "AUCKLAND INTERNATIONAL AIRPORT",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 2161045.69,
+      "quantity_prior": 2158868.93,
+      "quantity_pct_change": 0.1008,
+      "pct_of_fund_today": 1.79,
+      "pct_of_fund_prior": 1.8,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 2161045.69,
+      "price_today": null
     },
     {
-      "ticker": "SSE",
-      "changes": {
-        "weight": {
-          "from": 1.47,
-          "to": 1.49
-        },
-        "market_value": {
-          "from": 1758654.4,
-          "to": 1799273.04
-        },
-        "shares": {
-          "from": 1758654.4,
-          "to": 1799273.04
-        }
-      }
-    },
-    {
-      "ticker": "LNG",
-      "changes": {
-        "weight": {
-          "from": 1.12,
-          "to": 1.13
-        },
-        "market_value": {
-          "from": 1344157.49,
-          "to": 1357733.04
-        },
-        "shares": {
-          "from": 1344157.49,
-          "to": 1357733.04
-        }
-      }
-    },
-    {
-      "ticker": "GBP",
-      "changes": {
-        "market_value": {
-          "from": 33486.44,
-          "to": 38400.88
-        },
-        "shares": {
-          "from": 33486.44,
-          "to": 38400.88
-        }
-      }
-    },
-    {
-      "ticker": "VSAT",
-      "changes": {
-        "weight": {
-          "from": 0.41,
-          "to": 0.43
-        },
-        "market_value": {
-          "from": 490520.4,
-          "to": 519384.0
-        },
-        "shares": {
-          "from": 490520.4,
-          "to": 519384.0
-        }
-      }
-    },
-    {
-      "ticker": "AUD",
-      "changes": {
-        "market_value": {
-          "from": 10803.28,
-          "to": 9300.26
-        },
-        "shares": {
-          "from": 10803.28,
-          "to": 9300.26
-        }
-      }
-    },
-    {
-      "ticker": "TRGP",
-      "changes": {
-        "weight": {
-          "from": 2.58,
-          "to": 2.51
-        },
-        "market_value": {
-          "from": 3087435.89,
-          "to": 3033587.15
-        },
-        "shares": {
-          "from": 3087435.89,
-          "to": 3033587.15
-        }
-      }
-    },
-    {
-      "ticker": "CSX",
-      "changes": {
-        "market_value": {
-          "from": 1359065.4,
-          "to": 1364909.7
-        },
-        "shares": {
-          "from": 1359065.4,
-          "to": 1364909.7
-        }
-      }
-    },
-    {
-      "ticker": "CP",
-      "changes": {
-        "weight": {
-          "from": 3.05,
-          "to": 3.06
-        },
-        "market_value": {
-          "from": 3652872.33,
-          "to": 3688680.54
-        },
-        "shares": {
-          "from": 3652872.33,
-          "to": 3688680.54
-        }
-      }
-    },
-    {
-      "ticker": "EVRG",
-      "changes": {
-        "weight": {
-          "from": 2.61,
-          "to": 2.59
-        },
-        "market_value": {
-          "from": 3134091.16,
-          "to": 3129449.12
-        },
-        "shares": {
-          "from": 3134091.16,
-          "to": 3129449.12
-        }
-      }
-    },
-    {
-      "ticker": "SEI",
-      "changes": {
-        "weight": {
-          "from": 1.36,
-          "to": 1.43
-        },
-        "market_value": {
-          "from": 1629857.7,
-          "to": 1723624.2
-        },
-        "shares": {
-          "from": 1629857.7,
-          "to": 1723624.2
-        }
-      }
-    },
-    {
-      "ticker": "SBAC",
-      "changes": {
-        "weight": {
-          "from": 0.89,
-          "to": 0.9
-        },
-        "market_value": {
-          "from": 1070221.25,
-          "to": 1087983.75
-        },
-        "shares": {
-          "from": 1070221.25,
-          "to": 1087983.75
-        }
-      }
-    },
-    {
-      "ticker": "SCYR",
-      "changes": {
-        "weight": {
-          "from": 0.23,
-          "to": 0.24
-        },
-        "market_value": {
-          "from": 278675.84,
-          "to": 291772.05
-        },
-        "shares": {
-          "from": 278675.84,
-          "to": 291772.05
-        }
-      }
-    },
-    {
-      "ticker": "ENAV",
-      "changes": {
-        "weight": {
-          "from": 0.74,
-          "to": 0.5
-        },
-        "market_value": {
-          "from": 888453.13,
-          "to": 604163.71
-        },
-        "shares": {
-          "from": 888453.13,
-          "to": 604163.71
-        }
-      }
-    },
-    {
-      "ticker": "NZD",
-      "changes": {
-        "market_value": {
-          "from": 16501.16,
-          "to": 16071.84
-        },
-        "shares": {
-          "from": 16501.16,
-          "to": 16071.84
-        }
-      }
-    },
-    {
-      "ticker": "XTSLA",
-      "changes": {
-        "weight": {
-          "from": 0.64,
-          "to": 0.58
-        },
-        "market_value": {
-          "from": 770000.0,
-          "to": 700000.0
-        },
-        "shares": {
-          "from": 770000.0,
-          "to": 700000.0
-        }
-      }
-    },
-    {
-      "ticker": "NEE",
-      "changes": {
-        "weight": {
-          "from": 3.22,
-          "to": 3.18
-        },
-        "market_value": {
-          "from": 3857542.65,
-          "to": 3836766.75
-        },
-        "shares": {
-          "from": 3857542.65,
-          "to": 3836766.75
-        }
-      }
-    },
-    {
-      "ticker": "PPL",
-      "changes": {
-        "weight": {
-          "from": 2.83,
-          "to": 2.81
-        },
-        "market_value": {
-          "from": 3396055.44,
-          "to": 3395095.56
-        },
-        "shares": {
-          "from": 3396055.44,
-          "to": 3395095.56
-        }
-      }
-    },
-    {
-      "ticker": "SRE",
-      "changes": {
-        "weight": {
-          "from": 2.11,
-          "to": 2.09
-        },
-        "market_value": {
-          "from": 2528428.21,
-          "to": 2527149.45
-        },
-        "shares": {
-          "from": 2528428.21,
-          "to": 2527149.45
-        }
-      }
-    },
-    {
-      "ticker": "NSC",
-      "changes": {
-        "weight": {
-          "from": 0.91,
-          "to": 0.9
-        },
-        "market_value": {
-          "from": 1084992.73,
-          "to": 1087950.2
-        },
-        "shares": {
-          "from": 1084992.73,
-          "to": 1087950.2
-        }
-      }
-    },
-    {
-      "ticker": "USD",
-      "changes": {
-        "weight": {
-          "from": -0.79,
-          "to": 0.01
-        },
-        "market_value": {
-          "from": -944230.13,
-          "to": 13654.71
-        },
-        "shares": {
-          "from": -944230.13,
-          "to": 13654.71
-        }
-      }
-    },
-    {
-      "ticker": "DBI",
-      "changes": {
-        "market_value": {
-          "from": 1078522.11,
-          "to": 1082619.89
-        },
-        "shares": {
-          "from": 1078522.11,
-          "to": 1082619.89
-        }
-      }
-    },
-    {
-      "ticker": "DTM",
-      "changes": {
-        "market_value": {
-          "from": 1834539.2,
-          "to": 1846748.32
-        },
-        "shares": {
-          "from": 1834539.2,
-          "to": 1846748.32
-        }
-      }
-    },
-    {
-      "ticker": "FRA",
-      "changes": {
-        "weight": {
-          "from": 1.16,
-          "to": 1.17
-        },
-        "market_value": {
-          "from": 1388550.93,
-          "to": 1410780.0
-        },
-        "shares": {
-          "from": 1388550.93,
-          "to": 1410780.0
-        }
-      }
-    },
-    {
-      "ticker": "EOAN",
-      "changes": {
-        "market_value": {
-          "from": 907285.56,
-          "to": 919691.55
-        },
-        "shares": {
-          "from": 907285.56,
-          "to": 919691.55
-        }
-      }
-    },
-    {
-      "ticker": "HKD",
-      "changes": {
-        "market_value": {
-          "from": 76.97,
-          "to": 77.06
-        },
-        "shares": {
-          "from": 76.97,
-          "to": 77.06
-        }
-      }
-    },
-    {
-      "ticker": "TRP",
-      "changes": {
-        "weight": {
-          "from": 4.31,
-          "to": 4.3
-        },
-        "market_value": {
-          "from": 5160968.2,
-          "to": 5185334.2
-        },
-        "shares": {
-          "from": 5160968.2,
-          "to": 5185334.2
-        }
-      }
-    },
-    {
-      "ticker": "RWE",
-      "changes": {
-        "weight": {
-          "from": 0.45,
-          "to": 0.47
-        },
-        "market_value": {
-          "from": 544829.67,
-          "to": 562252.57
-        },
-        "shares": {
-          "from": 544829.67,
-          "to": 562252.57
-        }
-      }
-    },
-    {
-      "ticker": "WMB",
-      "changes": {
-        "weight": {
-          "from": 3.46,
-          "to": 3.48
-        },
-        "market_value": {
-          "from": 4153257.9,
-          "to": 4195759.26
-        },
-        "shares": {
-          "from": 4153257.9,
-          "to": 4195759.26
-        }
-      }
-    },
-    {
-      "ticker": "D",
-      "changes": {
-        "weight": {
-          "from": 2.88,
-          "to": 2.86
-        },
-        "market_value": {
-          "from": 3449336.67,
-          "to": 3446800.02
-        },
-        "shares": {
-          "from": 3449336.67,
-          "to": 3446800.02
-        }
-      }
-    },
-    {
-      "ticker": "NRG",
-      "changes": {
-        "weight": {
-          "from": 0.52,
-          "to": 0.53
-        },
-        "market_value": {
-          "from": 622157.98,
-          "to": 634947.61
-        },
-        "shares": {
-          "from": 622157.98,
-          "to": 634947.61
-        }
-      }
-    },
-    {
-      "ticker": "TCL",
-      "changes": {
-        "weight": {
-          "from": 2.91,
-          "to": 2.94
-        },
-        "market_value": {
-          "from": 3484868.27,
-          "to": 3543110.09
-        },
-        "shares": {
-          "from": 3484868.27,
-          "to": 3543110.09
-        }
-      }
-    },
-    {
-      "ticker": "SGD",
-      "changes": {
-        "market_value": {
-          "from": 12117.81,
-          "to": 11165.67
-        },
-        "shares": {
-          "from": 12117.81,
-          "to": 11165.67
-        }
-      }
-    },
-    {
-      "ticker": "SR",
-      "changes": {
-        "weight": {
-          "from": 1.15,
-          "to": 1.14
-        },
-        "market_value": {
-          "from": 1382831.88,
-          "to": 1379367.32
-        },
-        "shares": {
-          "from": 1382831.88,
-          "to": 1379367.32
-        }
-      }
-    },
-    {
-      "ticker": "LNT",
-      "changes": {
-        "weight": {
-          "from": 2.59,
-          "to": 2.58
-        },
-        "market_value": {
-          "from": 3107206.62,
-          "to": 3110605.26
-        },
-        "shares": {
-          "from": 3107206.62,
-          "to": 3110605.26
-        }
-      }
+      "ticker": "ALX",
+      "name": "ATLAS ARTERIA STAPLED UNITS",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 1040463.05,
+      "quantity_prior": 1007342.39,
+      "quantity_pct_change": 3.2879,
+      "pct_of_fund_today": 0.86,
+      "pct_of_fund_prior": 0.84,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 1040463.05,
+      "price_today": null
     },
     {
       "ticker": "AQN",
-      "changes": {
-        "weight": {
-          "from": 0.73,
-          "to": 0.63
-        },
-        "market_value": {
-          "from": 877973.75,
-          "to": 759268.14
-        },
-        "shares": {
-          "from": 877973.75,
-          "to": 759268.14
-        }
-      }
+      "name": "ALGONQUIN POWER UTILITIES",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 759268.14,
+      "quantity_prior": 877973.75,
+      "quantity_pct_change": -13.5204,
+      "pct_of_fund_today": 0.63,
+      "pct_of_fund_prior": 0.73,
+      "pct_of_fund_change": -0.1,
+      "market_value_today": 759268.14,
+      "price_today": null
     },
     {
-      "ticker": "UNP",
-      "changes": {
-        "weight": {
-          "from": 6.0,
-          "to": 5.95
-        },
-        "market_value": {
-          "from": 7189764.48,
-          "to": 7177957.44
-        },
-        "shares": {
-          "from": 7189764.48,
-          "to": 7177957.44
-        }
-      }
-    },
-    {
-      "ticker": "RENE",
-      "changes": {
-        "weight": {
-          "from": 1.04,
-          "to": 1.03
-        },
-        "market_value": {
-          "from": 1247700.87,
-          "to": 1241952.2
-        },
-        "shares": {
-          "from": 1247700.87,
-          "to": 1241952.2
-        }
-      }
+      "ticker": "AUD",
+      "name": "AUD/USD",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 9300.26,
+      "quantity_prior": 10803.28,
+      "quantity_pct_change": -13.9126,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 9300.26,
+      "price_today": null
     },
     {
       "ticker": "CAD",
-      "changes": {
-        "weight": {
-          "from": 0.69,
-          "to": 0.1
-        },
-        "market_value": {
-          "from": 827228.12,
-          "to": 118139.8
-        },
-        "shares": {
-          "from": 827228.12,
-          "to": 118139.8
-        }
-      }
+      "name": "CAD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 118139.8,
+      "quantity_prior": 827228.12,
+      "quantity_pct_change": -85.7186,
+      "pct_of_fund_today": 0.1,
+      "pct_of_fund_prior": 0.69,
+      "pct_of_fund_change": -0.59,
+      "market_value_today": 118139.8,
+      "price_today": null
+    },
+    {
+      "ticker": "CCI",
+      "name": "CROWN CASTLE",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 2788114.6,
+      "quantity_prior": 2769240.19,
+      "quantity_pct_change": 0.6816,
+      "pct_of_fund_today": 2.31,
+      "pct_of_fund_prior": 2.31,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 2788114.6,
+      "price_today": null
+    },
+    {
+      "ticker": "CHF",
+      "name": "CHF CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 1168.04,
+      "quantity_prior": 1174.92,
+      "quantity_pct_change": -0.5856,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 1168.04,
+      "price_today": null
+    },
+    {
+      "ticker": "CP",
+      "name": "CANADIAN PACIFIC KANSAS CITY",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 3688680.54,
+      "quantity_prior": 3652872.33,
+      "quantity_pct_change": 0.9803,
+      "pct_of_fund_today": 3.06,
+      "pct_of_fund_prior": 3.05,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 3688680.54,
+      "price_today": null
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 1364909.7,
+      "quantity_prior": 1359065.4,
+      "quantity_pct_change": 0.43,
+      "pct_of_fund_today": 1.13,
+      "pct_of_fund_prior": 1.13,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 1364909.7,
+      "price_today": null
+    },
+    {
+      "ticker": "D",
+      "name": "DOMINION ENERGY",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 3446800.02,
+      "quantity_prior": 3449336.67,
+      "quantity_pct_change": -0.0735,
+      "pct_of_fund_today": 2.86,
+      "pct_of_fund_prior": 2.88,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 3446800.02,
+      "price_today": null
+    },
+    {
+      "ticker": "DBI",
+      "name": "DALRYMPLE BAY INFRASTRUCTURE STAPL",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 1082619.89,
+      "quantity_prior": 1078522.11,
+      "quantity_pct_change": 0.3799,
+      "pct_of_fund_today": 0.9,
+      "pct_of_fund_prior": 0.9,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 1082619.89,
+      "price_today": null
+    },
+    {
+      "ticker": "DTM",
+      "name": "DT MIDSTREAM",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 1846748.32,
+      "quantity_prior": 1834539.2,
+      "quantity_pct_change": 0.6655,
+      "pct_of_fund_today": 1.53,
+      "pct_of_fund_prior": 1.53,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 1846748.32,
+      "price_today": null
+    },
+    {
+      "ticker": "DUK",
+      "name": "DUKE ENERGY CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 1428453.39,
+      "quantity_prior": 1428345.1,
+      "quantity_pct_change": 0.0076,
+      "pct_of_fund_today": 1.18,
+      "pct_of_fund_prior": 1.19,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 1428453.39,
+      "price_today": null
+    },
+    {
+      "ticker": "ENAV",
+      "name": "ENAV SPA",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 604163.71,
+      "quantity_prior": 888453.13,
+      "quantity_pct_change": -31.9982,
+      "pct_of_fund_today": 0.5,
+      "pct_of_fund_prior": 0.74,
+      "pct_of_fund_change": -0.24,
+      "market_value_today": 604163.71,
+      "price_today": null
+    },
+    {
+      "ticker": "ENGI",
+      "name": "ENGIE SA",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 904899.93,
+      "quantity_prior": 294218.74,
+      "quantity_pct_change": 207.5603,
+      "pct_of_fund_today": 0.75,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.5,
+      "market_value_today": 904899.93,
+      "price_today": null
+    },
+    {
+      "ticker": "EOAN",
+      "name": "E.ON N",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 919691.55,
+      "quantity_prior": 907285.56,
+      "quantity_pct_change": 1.3674,
+      "pct_of_fund_today": 0.76,
+      "pct_of_fund_prior": 0.76,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 919691.55,
+      "price_today": null
     },
     {
       "ticker": "ETR",
-      "changes": {
-        "weight": {
-          "from": 4.2,
-          "to": 4.19
-        },
-        "market_value": {
-          "from": 5030732.32,
-          "to": 5060264.2
-        },
-        "shares": {
-          "from": 5030732.32,
-          "to": 5060264.2
-        }
-      }
+      "name": "ENTERGY CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 5060264.2,
+      "quantity_prior": 5030732.32,
+      "quantity_pct_change": 0.587,
+      "pct_of_fund_today": 4.19,
+      "pct_of_fund_prior": 4.2,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 5060264.2,
+      "price_today": null
     },
     {
       "ticker": "EUR",
-      "changes": {
-        "weight": {
-          "from": 0.03,
-          "to": 0.02
-        },
-        "market_value": {
-          "from": 33316.09,
-          "to": 23184.99
-        },
-        "shares": {
-          "from": 33316.09,
-          "to": 23184.99
-        },
-        "name": {
-          "from": "EUR CASH",
-          "to": "EUR/USD"
-        }
-      }
+      "name": "EUR/USD",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 23184.99,
+      "quantity_prior": 33316.09,
+      "quantity_pct_change": -30.409,
+      "pct_of_fund_today": 0.02,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 23184.99,
+      "price_today": null
+    },
+    {
+      "ticker": "EVRG",
+      "name": "EVERGY",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 3129449.12,
+      "quantity_prior": 3134091.16,
+      "quantity_pct_change": -0.1481,
+      "pct_of_fund_today": 2.59,
+      "pct_of_fund_prior": 2.61,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 3129449.12,
+      "price_today": null
+    },
+    {
+      "ticker": "FGP",
+      "name": "FIRSTGROUP PLC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 486798.42,
+      "quantity_prior": 489364.24,
+      "quantity_pct_change": -0.5243,
+      "pct_of_fund_today": 0.4,
+      "pct_of_fund_prior": 0.41,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 486798.42,
+      "price_today": null
+    },
+    {
+      "ticker": "FRA",
+      "name": "FRAPORT AG",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 1410780.0,
+      "quantity_prior": 1388550.93,
+      "quantity_pct_change": 1.6009,
+      "pct_of_fund_today": 1.17,
+      "pct_of_fund_prior": 1.16,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 1410780.0,
+      "price_today": null
+    },
+    {
+      "ticker": "GBP",
+      "name": "GBP CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 38400.88,
+      "quantity_prior": 33486.44,
+      "quantity_pct_change": 14.6759,
+      "pct_of_fund_today": 0.03,
+      "pct_of_fund_prior": 0.03,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 38400.88,
+      "price_today": null
+    },
+    {
+      "ticker": "HKD",
+      "name": "HKD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 77.06,
+      "quantity_prior": 76.97,
+      "quantity_pct_change": 0.1169,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 77.06,
+      "price_today": null
+    },
+    {
+      "ticker": "HTWS",
+      "name": "HELIOS TOWERS PLC",
+      "sector": "Communication",
+      "status": "changed",
+      "quantity_today": 685905.64,
+      "quantity_prior": 669372.93,
+      "quantity_pct_change": 2.4699,
+      "pct_of_fund_today": 0.57,
+      "pct_of_fund_prior": 0.56,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 685905.64,
+      "price_today": null
+    },
+    {
+      "ticker": "HZN",
+      "name": "BRIGHT HORIZON ENERGY CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 1913985.14,
+      "quantity_prior": 1913985.14,
+      "quantity_pct_change": 0.0,
+      "pct_of_fund_today": 1.59,
+      "pct_of_fund_prior": 1.6,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 1913985.14,
+      "price_today": null
+    },
+    {
+      "ticker": "JPY",
+      "name": "JPY CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 44091.99,
+      "quantity_prior": 44208.35,
+      "quantity_pct_change": -0.2632,
+      "pct_of_fund_today": 0.04,
+      "pct_of_fund_prior": 0.04,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 44091.99,
+      "price_today": null
+    },
+    {
+      "ticker": "KEP",
+      "name": "KOREA ELECTRIC POWER ADR REP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 315463.4,
+      "quantity_prior": 303105.04,
+      "quantity_pct_change": 4.0773,
+      "pct_of_fund_today": 0.26,
+      "pct_of_fund_prior": 0.25,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 315463.4,
+      "price_today": null
+    },
+    {
+      "ticker": "KEY",
+      "name": "KEYERA",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 953265.93,
+      "quantity_prior": 939501.18,
+      "quantity_pct_change": 1.4651,
+      "pct_of_fund_today": 0.79,
+      "pct_of_fund_prior": 0.78,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 953265.93,
+      "price_today": null
+    },
+    {
+      "ticker": "KRW",
+      "name": "KRW CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "unchanged",
+      "quantity_today": 0.02,
+      "quantity_prior": 0.02,
+      "quantity_pct_change": 0.0,
+      "pct_of_fund_today": 0,
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 0.02,
+      "price_today": null
+    },
+    {
+      "ticker": "LNG",
+      "name": "CHENIERE ENERGY",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 1357733.04,
+      "quantity_prior": 1344157.49,
+      "quantity_pct_change": 1.01,
+      "pct_of_fund_today": 1.13,
+      "pct_of_fund_prior": 1.12,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 1357733.04,
+      "price_today": null
+    },
+    {
+      "ticker": "LNT",
+      "name": "ALLIANT ENERGY CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 3110605.26,
+      "quantity_prior": 3107206.62,
+      "quantity_pct_change": 0.1094,
+      "pct_of_fund_today": 2.58,
+      "pct_of_fund_prior": 2.59,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 3110605.26,
+      "price_today": null
+    },
+    {
+      "ticker": "NEE",
+      "name": "NEXTERA ENERGY",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 3836766.75,
+      "quantity_prior": 3857542.65,
+      "quantity_pct_change": -0.5386,
+      "pct_of_fund_today": 3.18,
+      "pct_of_fund_prior": 3.22,
+      "pct_of_fund_change": -0.04,
+      "market_value_today": 3836766.75,
+      "price_today": null
+    },
+    {
+      "ticker": "NG.",
+      "name": "NATIONAL GRID PLC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 2268842.21,
+      "quantity_prior": 2251333.15,
+      "quantity_pct_change": 0.7777,
+      "pct_of_fund_today": 1.88,
+      "pct_of_fund_prior": 1.88,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 2268842.21,
+      "price_today": null
+    },
+    {
+      "ticker": "NI",
+      "name": "NISOURCE",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 2468010.4,
+      "quantity_prior": 2463096.22,
+      "quantity_pct_change": 0.1995,
+      "pct_of_fund_today": 2.05,
+      "pct_of_fund_prior": 2.05,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 2468010.4,
+      "price_today": null
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG ENERGY INC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 634947.61,
+      "quantity_prior": 622157.98,
+      "quantity_pct_change": 2.0557,
+      "pct_of_fund_today": 0.53,
+      "pct_of_fund_prior": 0.52,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 634947.61,
+      "price_today": null
+    },
+    {
+      "ticker": "NSC",
+      "name": "NORFOLK SOUTHERN CORP",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 1087950.2,
+      "quantity_prior": 1084992.73,
+      "quantity_pct_change": 0.2726,
+      "pct_of_fund_today": 0.9,
+      "pct_of_fund_prior": 0.91,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 1087950.2,
+      "price_today": null
+    },
+    {
+      "ticker": "NZD",
+      "name": "NZD/USD",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 16071.84,
+      "quantity_prior": 16501.16,
+      "quantity_pct_change": -2.6018,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 16071.84,
+      "price_today": null
     },
     {
       "ticker": "OGE",
-      "changes": {
-        "weight": {
-          "from": 2.17,
-          "to": 2.14
-        },
-        "market_value": {
-          "from": 2595451.95,
-          "to": 2583835.8
-        },
-        "shares": {
-          "from": 2595451.95,
-          "to": 2583835.8
-        }
-      }
+      "name": "OGE ENERGY",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 2583835.8,
+      "quantity_prior": 2595451.95,
+      "quantity_pct_change": -0.4476,
+      "pct_of_fund_today": 2.14,
+      "pct_of_fund_prior": 2.17,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 2583835.8,
+      "price_today": null
+    },
+    {
+      "ticker": "PCG",
+      "name": "PG&E CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 2098785.78,
+      "quantity_prior": 2074059.96,
+      "quantity_pct_change": 1.1921,
+      "pct_of_fund_today": 1.74,
+      "pct_of_fund_prior": 1.73,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 2098785.78,
+      "price_today": null
+    },
+    {
+      "ticker": "PPC",
+      "name": "PUBLIC POWER CORPORATION SA",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 705096.47,
+      "quantity_prior": 800332.83,
+      "quantity_pct_change": -11.8996,
+      "pct_of_fund_today": 0.58,
+      "pct_of_fund_prior": 0.67,
+      "pct_of_fund_change": -0.09,
+      "market_value_today": 705096.47,
+      "price_today": null
+    },
+    {
+      "ticker": "PPL",
+      "name": "PPL CORP",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 3395095.56,
+      "quantity_prior": 3396055.44,
+      "quantity_pct_change": -0.0283,
+      "pct_of_fund_today": 2.81,
+      "pct_of_fund_prior": 2.83,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 3395095.56,
+      "price_today": null
+    },
+    {
+      "ticker": "RENE",
+      "name": "REN REDES ENERGETICAS NACIONAIS SA",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 1241952.2,
+      "quantity_prior": 1247700.87,
+      "quantity_pct_change": -0.4607,
+      "pct_of_fund_today": 1.03,
+      "pct_of_fund_prior": 1.04,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 1241952.2,
+      "price_today": null
+    },
+    {
+      "ticker": "RWE",
+      "name": "RWE AG",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 562252.57,
+      "quantity_prior": 544829.67,
+      "quantity_pct_change": 3.1979,
+      "pct_of_fund_today": 0.47,
+      "pct_of_fund_prior": 0.45,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 562252.57,
+      "price_today": null
+    },
+    {
+      "ticker": "SBAC",
+      "name": "SBA COMMUNICATIONS REIT CORP CLASS",
+      "sector": "Real Estate",
+      "status": "changed",
+      "quantity_today": 1087983.75,
+      "quantity_prior": 1070221.25,
+      "quantity_pct_change": 1.6597,
+      "pct_of_fund_today": 0.9,
+      "pct_of_fund_prior": 0.89,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 1087983.75,
+      "price_today": null
+    },
+    {
+      "ticker": "SCYR",
+      "name": "SACYR",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 291772.05,
+      "quantity_prior": 278675.84,
+      "quantity_pct_change": 4.6994,
+      "pct_of_fund_today": 0.24,
+      "pct_of_fund_prior": 0.23,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 291772.05,
+      "price_today": null
+    },
+    {
+      "ticker": "SEI",
+      "name": "SOLARIS ENERGY INFRASTRUCTURE INC",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 1723624.2,
+      "quantity_prior": 1629857.7,
+      "quantity_pct_change": 5.753,
+      "pct_of_fund_today": 1.43,
+      "pct_of_fund_prior": 1.36,
+      "pct_of_fund_change": 0.07,
+      "market_value_today": 1723624.2,
+      "price_today": null
+    },
+    {
+      "ticker": "SGD",
+      "name": "SGD/USD",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 11165.67,
+      "quantity_prior": 12117.81,
+      "quantity_pct_change": -7.8574,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": 0.01,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 11165.67,
+      "price_today": null
+    },
+    {
+      "ticker": "SR",
+      "name": "SPIRE INC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 1379367.32,
+      "quantity_prior": 1382831.88,
+      "quantity_pct_change": -0.2505,
+      "pct_of_fund_today": 1.14,
+      "pct_of_fund_prior": 1.15,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 1379367.32,
+      "price_today": null
+    },
+    {
+      "ticker": "SRE",
+      "name": "SEMPRA",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 2527149.45,
+      "quantity_prior": 2528428.21,
+      "quantity_pct_change": -0.0506,
+      "pct_of_fund_today": 2.09,
+      "pct_of_fund_prior": 2.11,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 2527149.45,
+      "price_today": null
+    },
+    {
+      "ticker": "SSE",
+      "name": "SSE PLC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 1799273.04,
+      "quantity_prior": 1758654.4,
+      "quantity_pct_change": 2.3096,
+      "pct_of_fund_today": 1.49,
+      "pct_of_fund_prior": 1.47,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 1799273.04,
+      "price_today": null
+    },
+    {
+      "ticker": "TCL",
+      "name": "TRANSURBAN GROUP STAPLED UNITS",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 3543110.09,
+      "quantity_prior": 3484868.27,
+      "quantity_pct_change": 1.6713,
+      "pct_of_fund_today": 2.94,
+      "pct_of_fund_prior": 2.91,
+      "pct_of_fund_change": 0.03,
+      "market_value_today": 3543110.09,
+      "price_today": null
+    },
+    {
+      "ticker": "TRGP",
+      "name": "TARGA RESOURCES",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 3033587.15,
+      "quantity_prior": 3087435.89,
+      "quantity_pct_change": -1.7441,
+      "pct_of_fund_today": 2.51,
+      "pct_of_fund_prior": 2.58,
+      "pct_of_fund_change": -0.07,
+      "market_value_today": 3033587.15,
+      "price_today": null
+    },
+    {
+      "ticker": "TRP",
+      "name": "TC ENERGY",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 5185334.2,
+      "quantity_prior": 5160968.2,
+      "quantity_pct_change": 0.4721,
+      "pct_of_fund_today": 4.3,
+      "pct_of_fund_prior": 4.31,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 5185334.2,
+      "price_today": null
+    },
+    {
+      "ticker": "UNP",
+      "name": "UNION PACIFIC",
+      "sector": "Industrials",
+      "status": "changed",
+      "quantity_today": 7177957.44,
+      "quantity_prior": 7189764.48,
+      "quantity_pct_change": -0.1642,
+      "pct_of_fund_today": 5.95,
+      "pct_of_fund_prior": 6.0,
+      "pct_of_fund_change": -0.05,
+      "market_value_today": 7177957.44,
+      "price_today": null
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 13654.71,
+      "quantity_prior": -944230.13,
+      "quantity_pct_change": -101.4461,
+      "pct_of_fund_today": 0.01,
+      "pct_of_fund_prior": -0.79,
+      "pct_of_fund_change": 0.8,
+      "market_value_today": 13654.71,
+      "price_today": null
+    },
+    {
+      "ticker": "VSAT",
+      "name": "VIASAT INC",
+      "sector": "Information Technology",
+      "status": "changed",
+      "quantity_today": 519384.0,
+      "quantity_prior": 490520.4,
+      "quantity_pct_change": 5.8843,
+      "pct_of_fund_today": 0.43,
+      "pct_of_fund_prior": 0.41,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 519384.0,
+      "price_today": null
+    },
+    {
+      "ticker": "WMB",
+      "name": "WILLIAMS",
+      "sector": "Energy",
+      "status": "changed",
+      "quantity_today": 4195759.26,
+      "quantity_prior": 4153257.9,
+      "quantity_pct_change": 1.0233,
+      "pct_of_fund_today": 3.48,
+      "pct_of_fund_prior": 3.46,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 4195759.26,
+      "price_today": null
+    },
+    {
+      "ticker": "XEL",
+      "name": "XCEL ENERGY INC",
+      "sector": "Utilities",
+      "status": "changed",
+      "quantity_today": 5120308.03,
+      "quantity_prior": 5097682.39,
+      "quantity_pct_change": 0.4438,
+      "pct_of_fund_today": 4.24,
+      "pct_of_fund_prior": 4.25,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 5120308.03,
+      "price_today": null
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "status": "changed",
+      "quantity_today": 700000.0,
+      "quantity_prior": 770000.0,
+      "quantity_pct_change": -9.0909,
+      "pct_of_fund_today": 0.58,
+      "pct_of_fund_prior": 0.64,
+      "pct_of_fund_change": -0.06,
+      "market_value_today": 700000.0,
+      "price_today": null
     }
   ]
 }
