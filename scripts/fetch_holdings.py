@@ -268,8 +268,8 @@ def _parse_rows(header_line: str, data_lines: list, stop_at_header: bool = True)
             "location":     g(row, loc_i),
         }
         if ticker in seen:
-            prev_w = holdings[seen[ticker]].get("weight") or 0
-            curr_w = h["weight"] or 0
+            prev_w = holdings[seen[ticker]].get("pct_of_fund") or 0
+            curr_w = h["pct_of_fund"] or 0
             if curr_w > prev_w:
                 holdings[seen[ticker]] = h
         else:
