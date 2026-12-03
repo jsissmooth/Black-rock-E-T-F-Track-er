@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
-  "run_date": "2026-12-02",
+  "date": "2026-12-02",
+  "run_date": "2026-12-03",
   "ticker": "BILT",
-  "count": 60,
+  "count": 62,
   "holdings": [
     {
       "ticker": "UNP",
       "name": "UNION PACIFIC",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 5.96,
-      "market_value": 7293136.32,
-      "quantity": 7293136.32,
+      "pct_of_fund": 5.93,
+      "market_value": 7314099.84,
+      "quantity": 7314099.84,
       "location": "United States"
     },
     {
@@ -19,9 +19,9 @@
       "name": "AENA SME SA",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 5.5,
-      "market_value": 6729710.51,
-      "quantity": 6729710.51,
+      "pct_of_fund": 5.44,
+      "market_value": 6712937.69,
+      "quantity": 6712937.69,
       "location": "Spain"
     },
     {
@@ -29,9 +29,9 @@
       "name": "TC ENERGY",
       "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 4.39,
-      "market_value": 5375024.54,
-      "quantity": 5375024.54,
+      "pct_of_fund": 4.22,
+      "market_value": 5207974.91,
+      "quantity": 5207974.91,
       "location": "Canada"
     },
     {
@@ -39,19 +39,9 @@
       "name": "XCEL ENERGY INC",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 4.17,
-      "market_value": 5098310.88,
-      "quantity": 5098310.88,
-      "location": "United States"
-    },
-    {
-      "ticker": "ETR",
-      "name": "ENTERGY CORP",
-      "sector": "Utilities",
-      "asset_class": "Equity",
-      "pct_of_fund": 3.96,
-      "market_value": 4840822.97,
-      "quantity": 4840822.97,
+      "pct_of_fund": 4.18,
+      "market_value": 5154874.98,
+      "quantity": 5154874.98,
       "location": "United States"
     },
     {
@@ -59,19 +49,19 @@
       "name": "AMERICAN ELECTRIC POWER INC",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 3.94,
-      "market_value": 4818710.35,
-      "quantity": 4818710.35,
+      "pct_of_fund": 4.06,
+      "market_value": 5006784.12,
+      "quantity": 5006784.12,
       "location": "United States"
     },
     {
-      "ticker": "WMB",
-      "name": "WILLIAMS",
-      "sector": "Energy",
+      "ticker": "ETR",
+      "name": "ENTERGY CORP",
+      "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 3.6,
-      "market_value": 4402640.88,
-      "quantity": 4402640.88,
+      "pct_of_fund": 3.94,
+      "market_value": 4869238.33,
+      "quantity": 4869238.33,
       "location": "United States"
     },
     {
@@ -79,9 +69,19 @@
       "name": "NEXTERA ENERGY",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 3.17,
-      "market_value": 3871995.45,
-      "quantity": 3871995.45,
+      "pct_of_fund": 3.2,
+      "market_value": 3950582.55,
+      "quantity": 3950582.55,
+      "location": "United States"
+    },
+    {
+      "ticker": "WMB",
+      "name": "WILLIAMS",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.06,
+      "market_value": 3780622.42,
+      "quantity": 3780622.42,
       "location": "United States"
     },
     {
@@ -90,28 +90,18 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 3.05,
-      "market_value": 3734124.69,
-      "quantity": 3734124.69,
+      "market_value": 3770782.48,
+      "quantity": 3770782.48,
       "location": "Canada"
-    },
-    {
-      "ticker": "TCL",
-      "name": "TRANSURBAN GROUP STAPLED UNITS",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 2.9,
-      "market_value": 3547708.77,
-      "quantity": 3547708.77,
-      "location": "Australia"
     },
     {
       "ticker": "PPL",
       "name": "PPL CORP",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 2.86,
-      "market_value": 3501484.8,
-      "quantity": 3501484.8,
+      "pct_of_fund": 2.96,
+      "market_value": 3653535.83,
+      "quantity": 3653535.83,
       "location": "United States"
     },
     {
@@ -119,19 +109,29 @@
       "name": "DOMINION ENERGY",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 2.85,
-      "market_value": 3483835.11,
-      "quantity": 3483835.11,
+      "pct_of_fund": 2.87,
+      "market_value": 3548266.02,
+      "quantity": 3548266.02,
       "location": "United States"
+    },
+    {
+      "ticker": "TCL",
+      "name": "TRANSURBAN GROUP STAPLED UNITS",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 2.84,
+      "market_value": 3502905.17,
+      "quantity": 3502905.17,
+      "location": "Australia"
     },
     {
       "ticker": "EVRG",
       "name": "EVERGY",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 2.72,
-      "market_value": 3330544.4,
-      "quantity": 3330544.4,
+      "pct_of_fund": 2.81,
+      "market_value": 3466267.62,
+      "quantity": 3466267.62,
       "location": "United States"
     },
     {
@@ -139,9 +139,9 @@
       "name": "TARGA RESOURCES",
       "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 2.66,
-      "market_value": 3249955.28,
-      "quantity": 3249955.28,
+      "pct_of_fund": 2.69,
+      "market_value": 3324456.85,
+      "quantity": 3324456.85,
       "location": "United States"
     },
     {
@@ -149,9 +149,9 @@
       "name": "ALLIANT ENERGY CORP",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 2.63,
-      "market_value": 3217774.7,
-      "quantity": 3217774.7,
+      "pct_of_fund": 2.67,
+      "market_value": 3299072.56,
+      "quantity": 3299072.56,
       "location": "United States"
     },
     {
@@ -159,9 +159,9 @@
       "name": "CROWN CASTLE",
       "sector": "Real Estate",
       "asset_class": "Equity",
-      "pct_of_fund": 2.27,
-      "market_value": 2782154.26,
-      "quantity": 2782154.26,
+      "pct_of_fund": 2.24,
+      "market_value": 2770895.84,
+      "quantity": 2770895.84,
       "location": "United States"
     },
     {
@@ -169,9 +169,9 @@
       "name": "OGE ENERGY",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 2.23,
-      "market_value": 2729851.3,
-      "quantity": 2729851.3,
+      "pct_of_fund": 2.24,
+      "market_value": 2763934.5,
+      "quantity": 2763934.5,
       "location": "United States"
     },
     {
@@ -179,19 +179,9 @@
       "name": "SEMPRA",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 2.08,
-      "market_value": 2547289.92,
-      "quantity": 2547289.92,
-      "location": "United States"
-    },
-    {
-      "ticker": "NI",
-      "name": "NISOURCE",
-      "sector": "Utilities",
-      "asset_class": "Equity",
-      "pct_of_fund": 2.01,
-      "market_value": 2455451.94,
-      "quantity": 2455451.94,
+      "pct_of_fund": 2.09,
+      "market_value": 2575422.64,
+      "quantity": 2575422.64,
       "location": "United States"
     },
     {
@@ -200,8 +190,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 1.92,
-      "market_value": 2354084.22,
-      "quantity": 2354084.22,
+      "market_value": 2375340.65,
+      "quantity": 2375340.65,
       "location": "France"
     },
     {
@@ -210,8 +200,8 @@
       "sector": "Utilities",
       "asset_class": "Equity",
       "pct_of_fund": 1.83,
-      "market_value": 2237658.9,
-      "quantity": 2237658.9,
+      "market_value": 2263956.98,
+      "quantity": 2263956.98,
       "location": "United Kingdom"
     },
     {
@@ -219,9 +209,9 @@
       "name": "AUCKLAND INTERNATIONAL AIRPORT",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 1.77,
-      "market_value": 2159977.33,
-      "quantity": 2159977.33,
+      "pct_of_fund": 1.73,
+      "market_value": 2140717.71,
+      "quantity": 2140717.71,
       "location": "New Zealand"
     },
     {
@@ -230,8 +220,8 @@
       "sector": "Utilities",
       "asset_class": "Equity",
       "pct_of_fund": 1.72,
-      "market_value": 2098785.78,
-      "quantity": 2098785.78,
+      "market_value": 2129329.44,
+      "quantity": 2129329.44,
       "location": "United States"
     },
     {
@@ -239,9 +229,29 @@
       "name": "BRIGHT HORIZON ENERGY CORP",
       "sector": "Utilities",
       "asset_class": "Equity",
+      "pct_of_fund": 1.68,
+      "market_value": 2068544.79,
+      "quantity": 2068544.79,
+      "location": "United States"
+    },
+    {
+      "ticker": "ELI",
+      "name": "ELIA GROUP SA",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.67,
+      "market_value": 2060041.12,
+      "quantity": 2060041.12,
+      "location": "Belgium"
+    },
+    {
+      "ticker": "NI",
+      "name": "NISOURCE",
+      "sector": "Utilities",
+      "asset_class": "Equity",
       "pct_of_fund": 1.66,
-      "market_value": 2027328.48,
-      "quantity": 2027328.48,
+      "market_value": 2043656.72,
+      "quantity": 2043656.72,
       "location": "United States"
     },
     {
@@ -249,9 +259,9 @@
       "name": "DT MIDSTREAM",
       "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 1.55,
-      "market_value": 1900817.28,
-      "quantity": 1900817.28,
+      "pct_of_fund": 1.64,
+      "market_value": 2029463.28,
+      "quantity": 2029463.28,
       "location": "United States"
     },
     {
@@ -259,29 +269,29 @@
       "name": "SSE PLC",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 1.48,
-      "market_value": 1814467.11,
-      "quantity": 1814467.11,
+      "pct_of_fund": 1.49,
+      "market_value": 1838319.89,
+      "quantity": 1838319.89,
       "location": "United Kingdom"
     },
     {
-      "ticker": "EUR",
-      "name": "EUR CASH",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Cash",
-      "pct_of_fund": 1.41,
-      "market_value": 1718912.29,
-      "quantity": 1718912.29,
-      "location": "European Union"
+      "ticker": "DUK",
+      "name": "DUKE ENERGY CORP",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.26,
+      "market_value": 1559043.63,
+      "quantity": 1559043.63,
+      "location": "United States"
     },
     {
       "ticker": "SR",
       "name": "SPIRE INC",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 1.21,
-      "market_value": 1477635.0,
-      "quantity": 1477635.0,
+      "pct_of_fund": 1.25,
+      "market_value": 1540859.04,
+      "quantity": 1540859.04,
       "location": "United States"
     },
     {
@@ -289,9 +299,9 @@
       "name": "CHENIERE ENERGY",
       "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 1.17,
-      "market_value": 1425299.22,
-      "quantity": 1425299.22,
+      "pct_of_fund": 1.18,
+      "market_value": 1451426.59,
+      "quantity": 1451426.59,
       "location": "United States"
     },
     {
@@ -299,20 +309,10 @@
       "name": "FRAPORT AG",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 1.16,
-      "market_value": 1421472.26,
-      "quantity": 1421472.26,
+      "pct_of_fund": 1.14,
+      "market_value": 1406272.96,
+      "quantity": 1406272.96,
       "location": "Germany"
-    },
-    {
-      "ticker": "DUK",
-      "name": "DUKE ENERGY CORP",
-      "sector": "Utilities",
-      "asset_class": "Equity",
-      "pct_of_fund": 1.15,
-      "market_value": 1412534.76,
-      "quantity": 1412534.76,
-      "location": "United States"
     },
     {
       "ticker": "CSX",
@@ -320,38 +320,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 1.13,
-      "market_value": 1382442.6,
-      "quantity": 1382442.6,
-      "location": "United States"
-    },
-    {
-      "ticker": "SEI",
-      "name": "SOLARIS ENERGY INFRASTRUCTURE INC",
-      "sector": "Energy",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.99,
-      "market_value": 1205438.0,
-      "quantity": 1205438.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "RENE",
-      "name": "REN REDES ENERGETICAS NACIONAIS SA",
-      "sector": "Utilities",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.94,
-      "market_value": 1147394.5,
-      "quantity": 1147394.5,
-      "location": "Portugal"
-    },
-    {
-      "ticker": "NSC",
-      "name": "NORFOLK SOUTHERN CORP",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.9,
-      "market_value": 1099946.23,
-      "quantity": 1099946.23,
+      "market_value": 1396787.7,
+      "quantity": 1396787.7,
       "location": "United States"
     },
     {
@@ -359,10 +329,30 @@
       "name": "DALRYMPLE BAY INFRASTRUCTURE STAPL",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.9,
-      "market_value": 1099818.76,
-      "quantity": 1099818.76,
+      "pct_of_fund": 1.0,
+      "market_value": 1231163.24,
+      "quantity": 1231163.24,
       "location": "Australia"
+    },
+    {
+      "ticker": "NSC",
+      "name": "NORFOLK SOUTHERN CORP",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.91,
+      "market_value": 1124037.98,
+      "quantity": 1124037.98,
+      "location": "United States"
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Money Market",
+      "pct_of_fund": 0.91,
+      "market_value": 1120000.0,
+      "quantity": 1120000.0,
+      "location": "United States"
     },
     {
       "ticker": "SBAC",
@@ -370,8 +360,8 @@
       "sector": "Real Estate",
       "asset_class": "Equity",
       "pct_of_fund": 0.88,
-      "market_value": 1079837.5,
-      "quantity": 1079837.5,
+      "market_value": 1085901.25,
+      "quantity": 1085901.25,
       "location": "United States"
     },
     {
@@ -379,79 +369,59 @@
       "name": "ATLAS ARTERIA STAPLED UNITS",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.85,
-      "market_value": 1039758.63,
-      "quantity": 1039758.63,
+      "pct_of_fund": 0.87,
+      "market_value": 1074915.42,
+      "quantity": 1074915.42,
       "location": "Australia"
+    },
+    {
+      "ticker": "RENE",
+      "name": "REN REDES ENERGETICAS NACIONAIS SA",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.85,
+      "market_value": 1051766.91,
+      "quantity": 1051766.91,
+      "location": "Portugal"
     },
     {
       "ticker": "KEY",
       "name": "KEYERA",
       "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 0.8,
-      "market_value": 982172.84,
-      "quantity": 982172.84,
+      "pct_of_fund": 0.82,
+      "market_value": 1010744.67,
+      "quantity": 1010744.67,
       "location": "Canada"
-    },
-    {
-      "ticker": "XTSLA",
-      "name": "BLK CSH FND TREASURY SL AGENCY",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Money Market",
-      "pct_of_fund": 0.78,
-      "market_value": 960000.0,
-      "quantity": 960000.0,
-      "location": "United States"
     },
     {
       "ticker": "ENGI",
       "name": "ENGIE SA",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 0.75,
-      "market_value": 916823.09,
-      "quantity": 916823.09,
+      "pct_of_fund": 0.76,
+      "market_value": 944249.31,
+      "quantity": 944249.31,
       "location": "France"
     },
     {
-      "ticker": "AQN",
-      "name": "ALGONQUIN POWER UTILITIES",
-      "sector": "Utilities",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.63,
-      "market_value": 769519.88,
-      "quantity": 769519.88,
-      "location": "Canada"
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "pct_of_fund": 0.75,
+      "market_value": 928737.69,
+      "quantity": 928737.69,
+      "location": "United States"
     },
     {
-      "ticker": "HTWS",
-      "name": "HELIOS TOWERS PLC",
-      "sector": "Communication",
+      "ticker": "SEI",
+      "name": "SOLARIS ENERGY INFRASTRUCTURE INC",
+      "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 0.56,
-      "market_value": 690772.34,
-      "quantity": 690772.34,
-      "location": "United Kingdom"
-    },
-    {
-      "ticker": "ENAV",
-      "name": "ENAV SPA",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.51,
-      "market_value": 627951.78,
-      "quantity": 627951.78,
-      "location": "Italy"
-    },
-    {
-      "ticker": "VSAT",
-      "name": "VIASAT INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.5,
-      "market_value": 616426.8,
-      "quantity": 616426.8,
+      "pct_of_fund": 0.74,
+      "market_value": 919611.14,
+      "quantity": 919611.14,
       "location": "United States"
     },
     {
@@ -459,39 +429,99 @@
       "name": "NRG ENERGY INC",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 0.5,
-      "market_value": 611210.6,
-      "quantity": 611210.6,
+      "pct_of_fund": 0.65,
+      "market_value": 797242.74,
+      "quantity": 797242.74,
       "location": "United States"
+    },
+    {
+      "ticker": "AQN",
+      "name": "ALGONQUIN POWER UTILITIES",
+      "sector": "Utilities",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.62,
+      "market_value": 767103.27,
+      "quantity": 767103.27,
+      "location": "Canada"
+    },
+    {
+      "ticker": "HTWS",
+      "name": "HELIOS TOWERS PLC",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.57,
+      "market_value": 700638.34,
+      "quantity": 700638.34,
+      "location": "United Kingdom"
     },
     {
       "ticker": "RWE",
       "name": "RWE AG",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 0.47,
-      "market_value": 576117.97,
-      "quantity": 576117.97,
+      "pct_of_fund": 0.48,
+      "market_value": 588726.26,
+      "quantity": 588726.26,
       "location": "Germany"
+    },
+    {
+      "ticker": "VSAT",
+      "name": "VIASAT INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.48,
+      "market_value": 587965.2,
+      "quantity": 587965.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "ENAV",
+      "name": "ENAV SPA",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.47,
+      "market_value": 575687.67,
+      "quantity": 575687.67,
+      "location": "Italy"
     },
     {
       "ticker": "FGP",
       "name": "FIRSTGROUP PLC",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.4,
-      "market_value": 487727.43,
-      "quantity": 487727.43,
+      "pct_of_fund": 0.39,
+      "market_value": 479218.62,
+      "quantity": 479218.62,
       "location": "United Kingdom"
+    },
+    {
+      "ticker": "FGR",
+      "name": "EIFFAGE SA",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.38,
+      "market_value": 466918.95,
+      "quantity": 466918.95,
+      "location": "France"
+    },
+    {
+      "ticker": "CAD",
+      "name": "CAD CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "pct_of_fund": 0.26,
+      "market_value": 320640.17,
+      "quantity": 320640.17,
+      "location": "Canada"
     },
     {
       "ticker": "KEP",
       "name": "KOREA ELECTRIC POWER ADR REP",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 0.27,
-      "market_value": 325870.44,
-      "quantity": 325870.44,
+      "pct_of_fund": 0.26,
+      "market_value": 320341.7,
+      "quantity": 320341.7,
       "location": "Korea (South)"
     },
     {
@@ -500,19 +530,9 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.24,
-      "market_value": 296399.43,
-      "quantity": 296399.43,
+      "market_value": 301515.27,
+      "quantity": 301515.27,
       "location": "Spain"
-    },
-    {
-      "ticker": "JPY",
-      "name": "JPY CASH",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Cash",
-      "pct_of_fund": 0.04,
-      "market_value": 43896.67,
-      "quantity": 43896.67,
-      "location": "Japan"
     },
     {
       "ticker": "GBP",
@@ -520,9 +540,29 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
       "pct_of_fund": 0.03,
-      "market_value": 38086.58,
-      "quantity": 38086.58,
+      "market_value": 38116.03,
+      "quantity": 38116.03,
       "location": "United Kingdom"
+    },
+    {
+      "ticker": "JPY",
+      "name": "JPY CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "pct_of_fund": 0.02,
+      "market_value": 30508.55,
+      "quantity": 30508.55,
+      "location": "Japan"
+    },
+    {
+      "ticker": "EUR",
+      "name": "EUR/USD",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Forwards",
+      "pct_of_fund": 0.02,
+      "market_value": 30408.5,
+      "quantity": 30408.5,
+      "location": "United States"
     },
     {
       "ticker": "NZD",
@@ -530,19 +570,9 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Forwards",
       "pct_of_fund": 0.02,
-      "market_value": 19195.37,
-      "quantity": 19195.37,
+      "market_value": 19337.6,
+      "quantity": 19337.6,
       "location": "United States"
-    },
-    {
-      "ticker": "AUD",
-      "name": "AUD CASH",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Cash",
-      "pct_of_fund": 0.01,
-      "market_value": 14838.29,
-      "quantity": 14838.29,
-      "location": "Australia"
     },
     {
       "ticker": "SGD",
@@ -550,18 +580,18 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Forwards",
       "pct_of_fund": 0.01,
-      "market_value": 12721.77,
-      "quantity": 12721.77,
+      "market_value": 14009.2,
+      "quantity": 14009.2,
       "location": "United States"
     },
     {
-      "ticker": "CAD",
-      "name": "CAD/USD",
+      "ticker": "AUD",
+      "name": "AUD/USD",
       "sector": "Cash and/or Derivatives",
       "asset_class": "Forwards",
-      "pct_of_fund": 0.0,
-      "market_value": 3084.21,
-      "quantity": 3084.21,
+      "pct_of_fund": 0.01,
+      "market_value": 9307.62,
+      "quantity": 9307.62,
       "location": "United States"
     },
     {
@@ -570,8 +600,8 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
       "pct_of_fund": 0.0,
-      "market_value": 1154.51,
-      "quantity": 1154.51,
+      "market_value": 1150.7,
+      "quantity": 1150.7,
       "location": "Switzerland"
     },
     {
@@ -580,8 +610,8 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Forwards",
       "pct_of_fund": 0.0,
-      "market_value": 180.78,
-      "quantity": 180.78,
+      "market_value": 169.31,
+      "quantity": 169.31,
       "location": "United States"
     },
     {
@@ -593,16 +623,6 @@
       "market_value": 0.02,
       "quantity": 0.02,
       "location": "Korea (South)"
-    },
-    {
-      "ticker": "USD",
-      "name": "USD CASH",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Cash",
-      "pct_of_fund": -0.2,
-      "market_value": -243368.13,
-      "quantity": -243368.13,
-      "location": "United States"
     }
   ]
 }
