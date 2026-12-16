@@ -338,6 +338,26 @@ def load_latest(ticker: str):
             pass
     return None
 
+def load_prior_snapshot(ticker: str, data_date: str):
+    """Most recent saved snapshot dated strictly before data_date, or None.
+    Diffing against this (not latest.json) keeps the diff correct when
+    BlackRock hasn't published a new date and the same date is re-fetched."""
+    p = DATA_DIR / ticker / "history.json"
+    try:
+        hist = json.loads(p.read_text())
+    except Exception:
+        return None
+    dates = sorted({e.get("date") for e in hist
+                    if e.get("date") and e["date"] < data_date})
+    for d in reversed(dates):
+        f = DATA_DIR / ticker / f"{d}.json"
+        if f.exists():
+            try:
+                return json.loads(f.read_text())
+            except Exception:
+                continue
+    return None
+
 def compute_diff(old: list, new: list) -> dict:
     """
     Compute a diff between old and new holdings lists.
@@ -475,8 +495,11 @@ def main() -> None:
             print(f"  No holdings parsed – keeping prior data.\n")
             continue
 
-        prior_holdings = prior.get("holdings", []) if prior else []
-        prior_date     = prior.get("date") if prior else None
+        prior_snap     = load_prior_snapshot(ticker, csv_date)
+        prior_holdings = prior_snap.get("holdings", []) if prior_snap else []
+        prior_date     = prior_snap.get("date") if prior_snap else None
+        if prior and prior.get("date") == csv_date:
+            print(f"  Note: {csv_date} already saved; refreshing diff vs {prior_date}.")
         diff = compute_diff(prior_holdings, holdings)
         print(f"  Diff: +{diff['added_count']} added, "
               f"-{diff['removed_count']} removed, "
