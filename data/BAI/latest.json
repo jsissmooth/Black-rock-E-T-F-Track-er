@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "run_date": "2026-12-21",
+  "date": "2026-12-21",
+  "run_date": "2026-12-22",
   "ticker": "BAI",
   "count": 46,
   "holdings": [
@@ -9,9 +9,9 @@
       "name": "ANTHROPIC CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 7.27,
-      "market_value": 894429183.42,
-      "quantity": 894429183.42,
+      "pct_of_fund": 6.96,
+      "market_value": 856534041.0,
+      "quantity": 856534041.0,
       "location": "United States"
     },
     {
@@ -19,9 +19,9 @@
       "name": "BROADCOM INC",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 6.71,
-      "market_value": 826095862.35,
-      "quantity": 826095862.35,
+      "pct_of_fund": 6.86,
+      "market_value": 844559173.53,
+      "quantity": 844559173.53,
       "location": "United States"
     },
     {
@@ -29,19 +29,9 @@
       "name": "ADVANCED MICRO DEVICES",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 5.86,
-      "market_value": 721243816.48,
-      "quantity": 721243816.48,
-      "location": "United States"
-    },
-    {
-      "ticker": "MU",
-      "name": "MICRON TECHNOLOGY INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 5.09,
-      "market_value": 626975253.36,
-      "quantity": 626975253.36,
+      "pct_of_fund": 5.77,
+      "market_value": 710133477.68,
+      "quantity": 710133477.68,
       "location": "United States"
     },
     {
@@ -49,19 +39,29 @@
       "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 4.69,
-      "market_value": 577469584.0,
-      "quantity": 577469584.0,
+      "pct_of_fund": 4.73,
+      "market_value": 582316256.0,
+      "quantity": 582316256.0,
       "location": "Taiwan"
+    },
+    {
+      "ticker": "MU",
+      "name": "MICRON TECHNOLOGY INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 4.66,
+      "market_value": 573179200.0,
+      "quantity": 573179200.0,
+      "location": "United States"
     },
     {
       "ticker": "SPCX",
       "name": "SPACE EXPLORATION TECHNOLOGIES COR",
       "sector": "Communication",
       "asset_class": "Equity",
-      "pct_of_fund": 4.23,
-      "market_value": 520760240.0,
-      "quantity": 520760240.0,
+      "pct_of_fund": 4.1,
+      "market_value": 504728436.78,
+      "quantity": 504728436.78,
       "location": "United States"
     },
     {
@@ -69,9 +69,9 @@
       "name": "ARISTA NETWORKS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 3.08,
-      "market_value": 379628971.8,
-      "quantity": 379628971.8,
+      "pct_of_fund": 3.15,
+      "market_value": 387130923.63,
+      "quantity": 387130923.63,
       "location": "United States"
     },
     {
@@ -79,9 +79,9 @@
       "name": "SNOWFLAKE",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 3.04,
-      "market_value": 374391148.32,
-      "quantity": 374391148.32,
+      "pct_of_fund": 3.06,
+      "market_value": 376981211.88,
+      "quantity": 376981211.88,
       "location": "United States"
     },
     {
@@ -89,9 +89,9 @@
       "name": "AMAZON.COM INC",
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
-      "pct_of_fund": 2.84,
-      "market_value": 349561385.34,
-      "quantity": 349561385.34,
+      "pct_of_fund": 2.9,
+      "market_value": 356489676.66,
+      "quantity": 356489676.66,
       "location": "United States"
     },
     {
@@ -99,19 +99,9 @@
       "name": "PALO ALTO NETWORKS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 2.61,
-      "market_value": 321076490.7,
-      "quantity": 321076490.7,
-      "location": "United States"
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CROWDSTRIKE HOLDINGS CLASS A",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 2.55,
-      "market_value": 314066368.98,
-      "quantity": 314066368.98,
+      "pct_of_fund": 2.64,
+      "market_value": 324903456.36,
+      "quantity": 324903456.36,
       "location": "United States"
     },
     {
@@ -119,9 +109,19 @@
       "name": "MICROSOFT",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 2.55,
-      "market_value": 313343115.05,
-      "quantity": 313343115.05,
+      "pct_of_fund": 2.58,
+      "market_value": 317923891.32,
+      "quantity": 317923891.32,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CROWDSTRIKE HOLDINGS CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 2.56,
+      "market_value": 315272706.84,
+      "quantity": 315272706.84,
       "location": "United States"
     },
     {
@@ -129,9 +129,9 @@
       "name": "WESTERN DIGITAL",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 2.44,
-      "market_value": 300215888.4,
-      "quantity": 300215888.4,
+      "pct_of_fund": 2.45,
+      "market_value": 301325971.8,
+      "quantity": 301325971.8,
       "location": "United States"
     },
     {
@@ -139,19 +139,19 @@
       "name": "MARVELL TECHNOLOGY",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 2.36,
-      "market_value": 289883116.8,
-      "quantity": 289883116.8,
+      "pct_of_fund": 2.35,
+      "market_value": 289386741.6,
+      "quantity": 289386741.6,
       "location": "United States"
     },
     {
       "ticker": "NVDA",
-      "name": "NVIDIA",
+      "name": "NVIDIA CORP",
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 2.32,
-      "market_value": 285720964.26,
-      "quantity": 285720964.26,
+      "market_value": 286166075.52,
+      "quantity": 286166075.52,
       "location": "United States"
     },
     {
@@ -159,9 +159,9 @@
       "name": "LAM RESEARCH",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 1.93,
-      "market_value": 237748601.92,
-      "quantity": 237748601.92,
+      "pct_of_fund": 1.87,
+      "market_value": 230453850.72,
+      "quantity": 230453850.72,
       "location": "United States"
     },
     {
@@ -170,8 +170,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 1.77,
-      "market_value": 218406363.34,
-      "quantity": 218406363.34,
+      "market_value": 217644837.08,
+      "quantity": 217644837.08,
       "location": "United States"
     },
     {
@@ -179,9 +179,9 @@
       "name": "MACOM TECHNOLOGY SOLUTIONS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 1.64,
-      "market_value": 201425615.93,
-      "quantity": 201425615.93,
+      "pct_of_fund": 1.6,
+      "market_value": 196905192.63,
+      "quantity": 196905192.63,
       "location": "United States"
     },
     {
@@ -189,9 +189,9 @@
       "name": "OKTA CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 1.55,
-      "market_value": 191152549.96,
-      "quantity": 191152549.96,
+      "pct_of_fund": 1.56,
+      "market_value": 191451385.91,
+      "quantity": 191451385.91,
       "location": "United States"
     },
     {
@@ -199,9 +199,9 @@
       "name": "TESLA INC",
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
-      "pct_of_fund": 1.34,
-      "market_value": 165013341.57,
-      "quantity": 165013341.57,
+      "pct_of_fund": 1.33,
+      "market_value": 164262384.66,
+      "quantity": 164262384.66,
       "location": "United States"
     },
     {
@@ -209,9 +209,9 @@
       "name": "FLEX LTD",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 1.32,
-      "market_value": 161911908.87,
-      "quantity": 161911908.87,
+      "pct_of_fund": 1.3,
+      "market_value": 159541843.77,
+      "quantity": 159541843.77,
       "location": "United States"
     },
     {
@@ -219,9 +219,9 @@
       "name": "BLOOM ENERGY CLASS A",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 1.3,
-      "market_value": 159861751.21,
-      "quantity": 159861751.21,
+      "pct_of_fund": 1.29,
+      "market_value": 158247137.76,
+      "quantity": 158247137.76,
       "location": "United States"
     },
     {
@@ -230,8 +230,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 1.25,
-      "market_value": 153882552.62,
-      "quantity": 153882552.62,
+      "market_value": 154102071.24,
+      "quantity": 154102071.24,
       "location": "United States"
     },
     {
@@ -239,19 +239,9 @@
       "name": "COREWEAVE CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 1.19,
-      "market_value": 146125356.65,
-      "quantity": 146125356.65,
-      "location": "United States"
-    },
-    {
-      "ticker": "ENTG",
-      "name": "ENTEGRIS INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 1.11,
-      "market_value": 136479576.8,
-      "quantity": 136479576.8,
+      "pct_of_fund": 1.17,
+      "market_value": 144414286.9,
+      "quantity": 144414286.9,
       "location": "United States"
     },
     {
@@ -260,18 +250,28 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 1.1,
-      "market_value": 135032530.8,
-      "quantity": 135032530.8,
+      "market_value": 134799907.08,
+      "quantity": 134799907.08,
       "location": "Canada"
+    },
+    {
+      "ticker": "ENTG",
+      "name": "ENTEGRIS INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.09,
+      "market_value": 133817393.12,
+      "quantity": 133817393.12,
+      "location": "United States"
     },
     {
       "ticker": "TSEM",
       "name": "TOWER SEMICONDUCTOR",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 1.05,
-      "market_value": 129068709.05,
-      "quantity": 129068709.05,
+      "pct_of_fund": 1.06,
+      "market_value": 130461851.52,
+      "quantity": 130461851.52,
       "location": "Israel"
     },
     {
@@ -279,9 +279,9 @@
       "name": "CREDO TECHNOLOGY GROUP HOLDING LTD",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.98,
-      "market_value": 121014415.06,
-      "quantity": 121014415.06,
+      "pct_of_fund": 1.02,
+      "market_value": 125206459.14,
+      "quantity": 125206459.14,
       "location": "United States"
     },
     {
@@ -289,9 +289,9 @@
       "name": "CLOUDFLARE CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.9,
-      "market_value": 110307596.21,
-      "quantity": 110307596.21,
+      "pct_of_fund": 0.95,
+      "market_value": 117126226.0,
+      "quantity": 117126226.0,
       "location": "United States"
     },
     {
@@ -299,9 +299,9 @@
       "name": "ELASTIC",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.87,
-      "market_value": 106741542.0,
-      "quantity": 106741542.0,
+      "pct_of_fund": 0.88,
+      "market_value": 108434572.5,
+      "quantity": 108434572.5,
       "location": "United States"
     },
     {
@@ -319,9 +319,9 @@
       "name": "ALPHABET CLASS A",
       "sector": "Communication",
       "asset_class": "Equity",
-      "pct_of_fund": 0.68,
-      "market_value": 83872975.94,
-      "quantity": 83872975.94,
+      "pct_of_fund": 0.7,
+      "market_value": 86150244.96,
+      "quantity": 86150244.96,
       "location": "United States"
     },
     {
@@ -330,8 +330,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.64,
-      "market_value": 78974731.2,
-      "quantity": 78974731.2,
+      "market_value": 78711254.4,
+      "quantity": 78711254.4,
       "location": "United States"
     },
     {
@@ -340,8 +340,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.63,
-      "market_value": 77085202.78,
-      "quantity": 77085202.78,
+      "market_value": 77970976.0,
+      "quantity": 77970976.0,
       "location": "United States"
     },
     {
@@ -349,9 +349,19 @@
       "name": "CISCO SYSTEMS INC",
       "sector": "Information Technology",
       "asset_class": "Equity",
+      "pct_of_fund": 0.63,
+      "market_value": 77499262.0,
+      "quantity": 77499262.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "TWST",
+      "name": "TWIST BIOSCIENCE",
+      "sector": "Health Care",
+      "asset_class": "Equity",
       "pct_of_fund": 0.58,
-      "market_value": 71032889.2,
-      "quantity": 71032889.2,
+      "market_value": 71333651.43,
+      "quantity": 71333651.43,
       "location": "United States"
     },
     {
@@ -359,9 +369,9 @@
       "name": "LATTICE SEMICONDUCTOR",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.55,
-      "market_value": 68113860.36,
-      "quantity": 68113860.36,
+      "pct_of_fund": 0.57,
+      "market_value": 69950200.32,
+      "quantity": 69950200.32,
       "location": "United States"
     },
     {
@@ -375,23 +385,13 @@
       "location": "United States"
     },
     {
-      "ticker": "TWST",
-      "name": "TWIST BIOSCIENCE",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.54,
-      "market_value": 66895500.78,
-      "quantity": 66895500.78,
-      "location": "United States"
-    },
-    {
       "ticker": "TEM",
       "name": "TEMPUS AI CLASS A",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.42,
-      "market_value": 51293981.34,
-      "quantity": 51293981.34,
+      "pct_of_fund": 0.45,
+      "market_value": 55247633.04,
+      "quantity": 55247633.04,
       "location": "United States"
     },
     {
@@ -399,9 +399,9 @@
       "name": "GITLAB CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.36,
-      "market_value": 44401156.16,
-      "quantity": 44401156.16,
+      "pct_of_fund": 0.38,
+      "market_value": 46308748.6,
+      "quantity": 46308748.6,
       "location": "United States"
     },
     {
@@ -409,9 +409,9 @@
       "name": "ASTERA LABS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.26,
-      "market_value": 32557810.96,
-      "quantity": 32557810.96,
+      "pct_of_fund": 0.34,
+      "market_value": 41858405.4,
+      "quantity": 41858405.4,
       "location": "United States"
     },
     {
@@ -419,29 +419,29 @@
       "name": "USD CASH",
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
-      "pct_of_fund": 0.0,
-      "market_value": 415981.03,
-      "quantity": 415981.03,
+      "pct_of_fund": 0.26,
+      "market_value": 32615609.1,
+      "quantity": 32615609.1,
       "location": "United States"
     },
     {
-      "ticker": "TWD",
-      "name": "TWD CASH",
+      "ticker": "KRW",
+      "name": "KRW CASH",
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
-      "pct_of_fund": 0.0,
-      "market_value": 295161.84,
-      "quantity": 295161.84,
-      "location": "Taiwan"
+      "pct_of_fund": 0.02,
+      "market_value": 2334602.5,
+      "quantity": 2334602.5,
+      "location": "Korea (South)"
     },
     {
-      "ticker": "KRW",
-      "name": "KRW/USD",
+      "ticker": "TWD",
+      "name": "TWD/USD",
       "sector": "Cash and/or Derivatives",
       "asset_class": "FX",
       "pct_of_fund": 0.0,
-      "market_value": 10392.08,
-      "quantity": 10392.08,
+      "market_value": 24023.53,
+      "quantity": 24023.53,
       "location": "United States"
     },
     {
@@ -450,8 +450,8 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
       "pct_of_fund": 0.0,
-      "market_value": 25.47,
-      "quantity": 25.47,
+      "market_value": 25.57,
+      "quantity": 25.57,
       "location": "Australia"
     },
     {
@@ -460,8 +460,8 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "FX",
       "pct_of_fund": 0.0,
-      "market_value": -9347.21,
-      "quantity": -9347.21,
+      "market_value": -2655.85,
+      "quantity": -2655.85,
       "location": "United States"
     }
   ]

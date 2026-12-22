@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-21",
+  "run_date": "2026-12-22",
+  "ticker": "CORO",
+  "count": 33,
+  "holdings": [
+    {
+      "ticker": "EWJ",
+      "name": "ISHARES MSCI JAPAN ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 19.5,
+      "market_value": 3261334614.72,
+      "quantity": 3261334614.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWC",
+      "name": "ISHARES MSCI CANADA ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 11.76,
+      "market_value": 1967524794.24,
+      "quantity": 1967524794.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWL",
+      "name": "ISHARES MSCI SWITZERLAND ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 8.36,
+      "market_value": 1398971465.72,
+      "quantity": 1398971465.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWD",
+      "name": "ISHARES MSCI SWEDEN ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 5.98,
+      "market_value": 1000085316.2,
+      "quantity": 1000085316.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWT",
+      "name": "ISHARES MSCI TAIWAN CAP ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 4.88,
+      "market_value": 816765003.12,
+      "quantity": 816765003.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "TSM",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 4.42,
+      "market_value": 739174296.08,
+      "quantity": 739174296.08,
+      "location": "Taiwan"
+    },
+    {
+      "ticker": "EWU",
+      "name": "ISHARES MSCI UNITED KINGDOM ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.98,
+      "market_value": 665941597.2,
+      "quantity": 665941597.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWH",
+      "name": "ISHARES MSCI HONG KONG ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.97,
+      "market_value": 664607610.72,
+      "quantity": 664607610.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "EFNL",
+      "name": "ISHARES MSCI FINLAND ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.79,
+      "market_value": 634703224.56,
+      "quantity": 634703224.56,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWI",
+      "name": "ISHARES MSCI ITALY ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.69,
+      "market_value": 617530436.43,
+      "quantity": 617530436.43,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWY",
+      "name": "ISHARES MSCI SOUTH KOREA ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.55,
+      "market_value": 593920823.13,
+      "quantity": 593920823.13,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWG",
+      "name": "ISHARES MSCI GERMANY ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.21,
+      "market_value": 536654688.12,
+      "quantity": 536654688.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "EPOL",
+      "name": "ISHARES MSCI POLAND ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.21,
+      "market_value": 536518470.0,
+      "quantity": 536518470.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "ENOR",
+      "name": "ISHARES MSCI NORWAY ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 3.1,
+      "market_value": 518185321.95,
+      "quantity": 518185321.95,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWP",
+      "name": "ISHARES MSCI SPAIN ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 2.95,
+      "market_value": 493848174.4,
+      "quantity": 493848174.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "MCHI",
+      "name": "ISHARES MSCI CHINA ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 2.21,
+      "market_value": 369291822.76,
+      "quantity": 369291822.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Money Market",
+      "pct_of_fund": 1.52,
+      "market_value": 253550000.0,
+      "quantity": 253550000.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "INDA",
+      "name": "ISHARES MSCI INDIA ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.33,
+      "market_value": 222784850.4,
+      "quantity": 222784850.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "UAE",
+      "name": "ISHARES MSCI UAE ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.26,
+      "market_value": 211351793.52,
+      "quantity": 211351793.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "IVV",
+      "name": "ISHARES CORE S&P ETF TRUST",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.19,
+      "market_value": 199725328.34,
+      "quantity": 199725328.34,
+      "location": "United States"
+    },
+    {
+      "ticker": "THD",
+      "name": "ISHARES MSCI THAILAND ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.19,
+      "market_value": 198238384.48,
+      "quantity": 198238384.48,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWK",
+      "name": "ISHARES MSCI BELGIUM ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.12,
+      "market_value": 186854368.17,
+      "quantity": 186854368.17,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWZ",
+      "name": "ISHARES MSCI BRAZIL ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.97,
+      "market_value": 162725320.62,
+      "quantity": 162725320.62,
+      "location": "United States"
+    },
+    {
+      "ticker": "ECH",
+      "name": "ISHARES MSCI CHILE ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.81,
+      "market_value": 135468188.78,
+      "quantity": 135468188.78,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWN",
+      "name": "ISHARES MSCI NETHERLANDS ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.69,
+      "market_value": 115860099.52,
+      "quantity": 115860099.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML HOLDING ADR REPRESENTING",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.39,
+      "market_value": 64754320.32,
+      "quantity": 64754320.32,
+      "location": "Netherlands"
+    },
+    {
+      "ticker": "KSA",
+      "name": "ISHARES MSCI SAUDI ARABIA ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.29,
+      "market_value": 49310953.91,
+      "quantity": 49310953.91,
+      "location": "United States"
+    },
+    {
+      "ticker": "EPHE",
+      "name": "ISHARES MSCI PHILIPPINES ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.22,
+      "market_value": 37184909.44,
+      "quantity": 37184909.44,
+      "location": "United States"
+    },
+    {
+      "ticker": "ENZL",
+      "name": "ISHARES MSCI NEW ZEALAND ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.2,
+      "market_value": 33860965.76,
+      "quantity": 33860965.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK HYNIX AMERICAN DEPOSITARY SHARE",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.19,
+      "market_value": 31226517.63,
+      "quantity": 31226517.63,
+      "location": "Korea (South)"
+    },
+    {
+      "ticker": "EWO",
+      "name": "ISHARES MSCI AUSTRIA ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.04,
+      "market_value": 6493355.84,
+      "quantity": 6493355.84,
+      "location": "United States"
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "pct_of_fund": 0.02,
+      "market_value": 2896673.82,
+      "quantity": 2896673.82,
+      "location": "United States"
+    },
+    {
+      "ticker": "EWW",
+      "name": "ISHARES MSCI MEXICO ETF",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.01,
+      "market_value": 1617271.6,
+      "quantity": 1617271.6,
+      "location": "United States"
+    }
+  ]
+}
