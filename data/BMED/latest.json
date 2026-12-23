@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "run_date": "2026-12-22",
+  "date": "2026-12-22",
+  "run_date": "2026-12-23",
   "ticker": "BMED",
   "count": 55,
   "holdings": [
@@ -9,9 +9,19 @@
       "name": "MODERNA",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 6.01,
-      "market_value": 880199.78,
-      "quantity": 880199.78,
+      "pct_of_fund": 6.09,
+      "market_value": 893277.73,
+      "quantity": 893277.73,
+      "location": "United States"
+    },
+    {
+      "ticker": "GILD",
+      "name": "GILEAD SCIENCES INC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 5.54,
+      "market_value": 812879.83,
+      "quantity": 812879.83,
       "location": "United States"
     },
     {
@@ -19,19 +29,19 @@
       "name": "DANAHER",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 5.41,
-      "market_value": 792535.5,
-      "quantity": 792535.5,
+      "pct_of_fund": 5.38,
+      "market_value": 788979.89,
+      "quantity": 788979.89,
       "location": "United States"
     },
     {
-      "ticker": "GILD",
-      "name": "GILEAD SCIENCES",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 5.35,
-      "market_value": 783436.78,
-      "quantity": 783436.78,
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Money Market",
+      "pct_of_fund": 5.18,
+      "market_value": 760000.0,
+      "quantity": 760000.0,
       "location": "United States"
     },
     {
@@ -39,9 +49,9 @@
       "name": "ABBVIE",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 4.77,
-      "market_value": 698499.23,
-      "quantity": 698499.23,
+      "pct_of_fund": 4.78,
+      "market_value": 700541.27,
+      "quantity": 700541.27,
       "location": "United States"
     },
     {
@@ -49,9 +59,9 @@
       "name": "THERMO FISHER SCIENTIFIC",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 4.45,
-      "market_value": 650856.14,
-      "quantity": 650856.14,
+      "pct_of_fund": 4.42,
+      "market_value": 647681.1,
+      "quantity": 647681.1,
       "location": "United States"
     },
     {
@@ -60,8 +70,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 4.37,
-      "market_value": 639367.0,
-      "quantity": 639367.0,
+      "market_value": 641108.5,
+      "quantity": 641108.5,
       "location": "United States"
     },
     {
@@ -69,19 +79,9 @@
       "name": "EDWARDS LIFESCIENCES CORP",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 4.23,
-      "market_value": 618799.1,
-      "quantity": 618799.1,
-      "location": "United States"
-    },
-    {
-      "ticker": "XTSLA",
-      "name": "BLK CSH FND TREASURY SL AGENCY",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Money Market",
-      "pct_of_fund": 3.82,
-      "market_value": 560000.0,
-      "quantity": 560000.0,
+      "pct_of_fund": 4.22,
+      "market_value": 618448.34,
+      "quantity": 618448.34,
       "location": "United States"
     },
     {
@@ -89,9 +89,9 @@
       "name": "IQVIA HOLDINGS INC",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 3.57,
-      "market_value": 523056.0,
-      "quantity": 523056.0,
+      "pct_of_fund": 3.56,
+      "market_value": 522709.86,
+      "quantity": 522709.86,
       "location": "United States"
     },
     {
@@ -99,9 +99,9 @@
       "name": "METTLER TOLEDO",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 3.49,
-      "market_value": 511671.52,
-      "quantity": 511671.52,
+      "pct_of_fund": 3.46,
+      "market_value": 508239.36,
+      "quantity": 508239.36,
       "location": "United States"
     },
     {
@@ -109,9 +109,9 @@
       "name": "ROCHE PS PAR AG",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 3.05,
-      "market_value": 446723.71,
-      "quantity": 446723.71,
+      "pct_of_fund": 3.06,
+      "market_value": 448626.01,
+      "quantity": 448626.01,
       "location": "Switzerland"
     },
     {
@@ -119,9 +119,9 @@
       "name": "WATERS CORP",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 2.85,
-      "market_value": 417846.0,
-      "quantity": 417846.0,
+      "pct_of_fund": 2.82,
+      "market_value": 413212.8,
+      "quantity": 413212.8,
       "location": "United States"
     },
     {
@@ -130,8 +130,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 2.59,
-      "market_value": 379482.88,
-      "quantity": 379482.88,
+      "market_value": 380061.36,
+      "quantity": 380061.36,
       "location": "Denmark"
     },
     {
@@ -139,9 +139,9 @@
       "name": "AMGEN",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 2.58,
-      "market_value": 377044.26,
-      "quantity": 377044.26,
+      "pct_of_fund": 2.55,
+      "market_value": 374501.92,
+      "quantity": 374501.92,
       "location": "United States"
     },
     {
@@ -149,9 +149,9 @@
       "name": "NEUROCRINE BIOSCIENCES",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 2.53,
-      "market_value": 369828.4,
-      "quantity": 369828.4,
+      "pct_of_fund": 2.5,
+      "market_value": 367376.8,
+      "quantity": 367376.8,
       "location": "United States"
     },
     {
@@ -159,19 +159,9 @@
       "name": "AGILENT TECHNOLOGIES",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 2.52,
-      "market_value": 368674.78,
-      "quantity": 368674.78,
-      "location": "United States"
-    },
-    {
-      "ticker": "GH",
-      "name": "GUARDANT HEALTH",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 2.18,
-      "market_value": 319203.12,
-      "quantity": 319203.12,
+      "pct_of_fund": 2.48,
+      "market_value": 363584.44,
+      "quantity": 363584.44,
       "location": "United States"
     },
     {
@@ -179,19 +169,29 @@
       "name": "ARGENX SE ADR",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 2.14,
-      "market_value": 313469.82,
-      "quantity": 313469.82,
+      "pct_of_fund": 2.16,
+      "market_value": 317104.06,
+      "quantity": 317104.06,
       "location": "Belgium"
+    },
+    {
+      "ticker": "GH",
+      "name": "GUARDANT HEALTH",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 2.15,
+      "market_value": 315795.45,
+      "quantity": 315795.45,
+      "location": "United States"
     },
     {
       "ticker": "ZBH",
       "name": "ZIMMER BIOMET HOLDINGS",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.94,
-      "market_value": 284668.96,
-      "quantity": 284668.96,
+      "pct_of_fund": 1.96,
+      "market_value": 286965.57,
+      "quantity": 286965.57,
       "location": "United States"
     },
     {
@@ -199,9 +199,9 @@
       "name": "HALOZYME THERAPEUTICS",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.76,
-      "market_value": 257478.63,
-      "quantity": 257478.63,
+      "pct_of_fund": 1.77,
+      "market_value": 259275.64,
+      "quantity": 259275.64,
       "location": "United States"
     },
     {
@@ -209,9 +209,9 @@
       "name": "MERCK",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.7,
-      "market_value": 248642.9,
-      "quantity": 248642.9,
+      "pct_of_fund": 1.69,
+      "market_value": 248561.92,
+      "quantity": 248561.92,
       "location": "Germany"
     },
     {
@@ -219,9 +219,9 @@
       "name": "CHARLES RIVER LABORATORIES INTERNA",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.65,
-      "market_value": 241198.23,
-      "quantity": 241198.23,
+      "pct_of_fund": 1.64,
+      "market_value": 240033.82,
+      "quantity": 240033.82,
       "location": "United States"
     },
     {
@@ -229,9 +229,9 @@
       "name": "ILLUMINA",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.62,
-      "market_value": 236630.9,
-      "quantity": 236630.9,
+      "pct_of_fund": 1.58,
+      "market_value": 231307.65,
+      "quantity": 231307.65,
       "location": "United States"
     },
     {
@@ -239,19 +239,9 @@
       "name": "ROIVANT SCIENCES LTD",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.48,
-      "market_value": 217182.0,
-      "quantity": 217182.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "VRTX",
-      "name": "VERTEX PHARMACEUTICALS",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 1.48,
-      "market_value": 216993.96,
-      "quantity": 216993.96,
+      "pct_of_fund": 1.49,
+      "market_value": 218681.59,
+      "quantity": 218681.59,
       "location": "United States"
     },
     {
@@ -259,9 +249,9 @@
       "name": "SANOFI ADR REPRESENTING SA",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.45,
-      "market_value": 212663.43,
-      "quantity": 212663.43,
+      "pct_of_fund": 1.47,
+      "market_value": 216283.06,
+      "quantity": 216283.06,
       "location": "France"
     },
     {
@@ -270,8 +260,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 1.43,
-      "market_value": 208931.4,
-      "quantity": 208931.4,
+      "market_value": 209815.92,
+      "quantity": 209815.92,
       "location": "United States"
     },
     {
@@ -279,29 +269,29 @@
       "name": "TEVA PHARMACEUTICAL INDUSTRIES",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.34,
-      "market_value": 195482.8,
-      "quantity": 195482.8,
+      "pct_of_fund": 1.37,
+      "market_value": 201194.64,
+      "quantity": 201194.64,
       "location": "Israel"
+    },
+    {
+      "ticker": "NTRA",
+      "name": "NATERA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.36,
+      "market_value": 199011.09,
+      "quantity": 199011.09,
+      "location": "United States"
     },
     {
       "ticker": "MBX",
       "name": "MBX BIOSCIENCES",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.32,
-      "market_value": 193582.06,
-      "quantity": 193582.06,
-      "location": "United States"
-    },
-    {
-      "ticker": "USD",
-      "name": "USD CASH",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Cash",
-      "pct_of_fund": 1.32,
-      "market_value": 192945.84,
-      "quantity": 192945.84,
+      "pct_of_fund": 1.34,
+      "market_value": 197184.36,
+      "quantity": 197184.36,
       "location": "United States"
     },
     {
@@ -309,9 +299,9 @@
       "name": "NOVARTIS AG",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.17,
-      "market_value": 171954.92,
-      "quantity": 171954.92,
+      "pct_of_fund": 1.2,
+      "market_value": 175609.35,
+      "quantity": 175609.35,
       "location": "Switzerland"
     },
     {
@@ -320,8 +310,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 1.15,
-      "market_value": 168687.09,
-      "quantity": 168687.09,
+      "market_value": 168680.46,
+      "quantity": 168680.46,
       "location": "United States"
     },
     {
@@ -330,8 +320,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 1.13,
-      "market_value": 165298.75,
-      "quantity": 165298.75,
+      "market_value": 166217.9,
+      "quantity": 166217.9,
       "location": "United States"
     },
     {
@@ -339,19 +329,9 @@
       "name": "DIANTHUS THERAPEUTICS",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.06,
-      "market_value": 155829.45,
-      "quantity": 155829.45,
-      "location": "United States"
-    },
-    {
-      "ticker": "ALKS",
-      "name": "ALKERMES",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.96,
-      "market_value": 141258.6,
-      "quantity": 141258.6,
+      "pct_of_fund": 1.05,
+      "market_value": 153300.0,
+      "quantity": 153300.0,
       "location": "United States"
     },
     {
@@ -360,8 +340,18 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.96,
-      "market_value": 140850.93,
-      "quantity": 140850.93,
+      "market_value": 140795.88,
+      "quantity": 140795.88,
+      "location": "United States"
+    },
+    {
+      "ticker": "ALKS",
+      "name": "ALKERMES",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.95,
+      "market_value": 138713.4,
+      "quantity": 138713.4,
       "location": "United States"
     },
     {
@@ -369,9 +359,9 @@
       "name": "PFIZER",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.88,
-      "market_value": 129113.95,
-      "quantity": 129113.95,
+      "pct_of_fund": 0.89,
+      "market_value": 129905.15,
+      "quantity": 129905.15,
       "location": "United States"
     },
     {
@@ -380,18 +370,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.87,
-      "market_value": 127639.74,
-      "quantity": 127639.74,
-      "location": "United States"
-    },
-    {
-      "ticker": "TEM",
-      "name": "TEMPUS AI CLASS A",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.85,
-      "market_value": 124563.78,
-      "quantity": 124563.78,
+      "market_value": 127864.9,
+      "quantity": 127864.9,
       "location": "United States"
     },
     {
@@ -399,9 +379,19 @@
       "name": "VIRIDIAN THERAPEUTICS ORS",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.83,
-      "market_value": 121299.85,
-      "quantity": 121299.85,
+      "pct_of_fund": 0.85,
+      "market_value": 123998.81,
+      "quantity": 123998.81,
+      "location": "United States"
+    },
+    {
+      "ticker": "TEM",
+      "name": "TEMPUS AI CLASS A",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.81,
+      "market_value": 119404.23,
+      "quantity": 119404.23,
       "location": "United States"
     },
     {
@@ -409,9 +399,9 @@
       "name": "UCB SA",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.78,
-      "market_value": 114669.83,
-      "quantity": 114669.83,
+      "pct_of_fund": 0.79,
+      "market_value": 116337.13,
+      "quantity": 116337.13,
       "location": "Belgium"
     },
     {
@@ -419,9 +409,9 @@
       "name": "SUMMIT THERAPEUTICS",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.71,
-      "market_value": 104401.38,
-      "quantity": 104401.38,
+      "pct_of_fund": 0.72,
+      "market_value": 105746.4,
+      "quantity": 105746.4,
       "location": "United States"
     },
     {
@@ -430,8 +420,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.7,
-      "market_value": 103110.21,
-      "quantity": 103110.21,
+      "market_value": 102331.53,
+      "quantity": 102331.53,
       "location": "United States"
     },
     {
@@ -440,8 +430,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.69,
-      "market_value": 100881.16,
-      "quantity": 100881.16,
+      "market_value": 100851.51,
+      "quantity": 100851.51,
       "location": "United States"
     },
     {
@@ -449,9 +439,9 @@
       "name": "BRUKER",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.68,
-      "market_value": 99341.44,
-      "quantity": 99341.44,
+      "pct_of_fund": 0.66,
+      "market_value": 96358.56,
+      "quantity": 96358.56,
       "location": "United States"
     },
     {
@@ -459,9 +449,9 @@
       "name": "PTC THERAPEUTICS INC",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.42,
-      "market_value": 61671.61,
-      "quantity": 61671.61,
+      "pct_of_fund": 0.41,
+      "market_value": 60750.69,
+      "quantity": 60750.69,
       "location": "United States"
     },
     {
@@ -470,8 +460,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.33,
-      "market_value": 48672.87,
-      "quantity": 48672.87,
+      "market_value": 48624.42,
+      "quantity": 48624.42,
       "location": "United States"
     },
     {
@@ -480,8 +470,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.13,
-      "market_value": 18900.0,
-      "quantity": 18900.0,
+      "market_value": 18675.0,
+      "quantity": 18675.0,
       "location": "United States"
     },
     {
@@ -490,8 +480,18 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 7781.28,
-      "quantity": 7781.28,
+      "market_value": 7294.08,
+      "quantity": 7294.08,
+      "location": "United States"
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "pct_of_fund": 0.04,
+      "market_value": 5508.94,
+      "quantity": 5508.94,
       "location": "United States"
     },
     {
@@ -500,8 +500,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 260.52,
-      "quantity": 260.52,
+      "market_value": 263.86,
+      "quantity": 263.86,
       "location": "United States"
     },
     {
@@ -510,8 +510,8 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
       "pct_of_fund": 0.0,
-      "market_value": 162.84,
-      "quantity": 162.84,
+      "market_value": 163.01,
+      "quantity": 163.01,
       "location": "United Kingdom"
     },
     {
@@ -530,8 +530,8 @@
       "sector": "Cash and/or Derivatives",
       "asset_class": "Cash",
       "pct_of_fund": 0.0,
-      "market_value": 10.48,
-      "quantity": 10.48,
+      "market_value": 10.47,
+      "quantity": 10.47,
       "location": "Hong Kong"
     },
     {

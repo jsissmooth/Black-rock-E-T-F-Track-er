@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-21",
-  "run_date": "2026-12-22",
+  "date": "2026-12-22",
+  "run_date": "2026-12-23",
   "ticker": "DYNF",
-  "count": 310,
+  "count": 311,
   "holdings": [
     {
       "ticker": "AAPL",
       "name": "APPLE",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 8.13,
-      "market_value": 3423157911.41,
-      "quantity": 3423157911.41,
+      "pct_of_fund": 8.16,
+      "market_value": 3422145073.46,
+      "quantity": 3422145073.46,
       "location": "United States"
     },
     {
@@ -19,9 +19,9 @@
       "name": "NVIDIA CORP",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 5.26,
-      "market_value": 2213862302.08,
-      "quantity": 2213862302.08,
+      "pct_of_fund": 5.04,
+      "market_value": 2114245830.65,
+      "quantity": 2114245830.65,
       "location": "United States"
     },
     {
@@ -29,9 +29,9 @@
       "name": "MICROSOFT",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 4.82,
-      "market_value": 2028022440.36,
-      "quantity": 2028022440.36,
+      "pct_of_fund": 4.84,
+      "market_value": 2030876375.85,
+      "quantity": 2030876375.85,
       "location": "United States"
     },
     {
@@ -39,9 +39,9 @@
       "name": "AMAZON.COM INC",
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
-      "pct_of_fund": 4.49,
-      "market_value": 1891249490.0,
-      "quantity": 1891249490.0,
+      "pct_of_fund": 4.57,
+      "market_value": 1915832449.42,
+      "quantity": 1915832449.42,
       "location": "United States"
     },
     {
@@ -49,9 +49,9 @@
       "name": "BROADCOM INC",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 3.01,
-      "market_value": 1268065515.91,
-      "quantity": 1268065515.91,
+      "pct_of_fund": 2.95,
+      "market_value": 1234985235.46,
+      "quantity": 1234985235.46,
       "location": "United States"
     },
     {
@@ -59,9 +59,9 @@
       "name": "META PLATFORMS CLASS A",
       "sector": "Communication",
       "asset_class": "Equity",
-      "pct_of_fund": 2.7,
-      "market_value": 1135208077.56,
-      "quantity": 1135208077.56,
+      "pct_of_fund": 2.75,
+      "market_value": 1151453533.52,
+      "quantity": 1151453533.52,
       "location": "United States"
     },
     {
@@ -69,9 +69,9 @@
       "name": "ALPHABET CLASS A",
       "sector": "Communication",
       "asset_class": "Equity",
-      "pct_of_fund": 2.22,
-      "market_value": 934464922.56,
-      "quantity": 934464922.56,
+      "pct_of_fund": 2.23,
+      "market_value": 934698600.96,
+      "quantity": 934698600.96,
       "location": "United States"
     },
     {
@@ -79,19 +79,9 @@
       "name": "JPMORGAN CHASE & CO",
       "sector": "Financials",
       "asset_class": "Equity",
-      "pct_of_fund": 1.99,
-      "market_value": 837222110.78,
-      "quantity": 837222110.78,
-      "location": "United States"
-    },
-    {
-      "ticker": "GOOG",
-      "name": "ALPHABET CLASS C",
-      "sector": "Communication",
-      "asset_class": "Equity",
-      "pct_of_fund": 1.82,
-      "market_value": 766428047.19,
-      "quantity": 766428047.19,
+      "pct_of_fund": 2.01,
+      "market_value": 842427000.0,
+      "quantity": 842427000.0,
       "location": "United States"
     },
     {
@@ -99,9 +89,19 @@
       "name": "EXXONMOBIL HOLDINGS CORP",
       "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 1.8,
-      "market_value": 757559881.2,
-      "quantity": 757559881.2,
+      "pct_of_fund": 1.84,
+      "market_value": 771853071.06,
+      "quantity": 771853071.06,
+      "location": "United States"
+    },
+    {
+      "ticker": "GOOG",
+      "name": "ALPHABET CLASS C",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.83,
+      "market_value": 767659088.7,
+      "quantity": 767659088.7,
       "location": "United States"
     },
     {
@@ -109,9 +109,9 @@
       "name": "BERKSHIRE HATHAWAY INC CLASS B",
       "sector": "Financials",
       "asset_class": "Equity",
-      "pct_of_fund": 1.75,
-      "market_value": 738598414.98,
-      "quantity": 738598414.98,
+      "pct_of_fund": 1.78,
+      "market_value": 747628360.21,
+      "quantity": 747628360.21,
       "location": "United States"
     },
     {
@@ -119,9 +119,9 @@
       "name": "TESLA INC",
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
-      "pct_of_fund": 1.74,
-      "market_value": 733893962.12,
-      "quantity": 733893962.12,
+      "pct_of_fund": 1.76,
+      "market_value": 735852161.28,
+      "quantity": 735852161.28,
       "location": "United States"
     },
     {
@@ -129,19 +129,9 @@
       "name": "ELI LILLY",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.71,
-      "market_value": 717899104.97,
-      "quantity": 717899104.97,
-      "location": "United States"
-    },
-    {
-      "ticker": "AMD",
-      "name": "ADVANCED MICRO DEVICES",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 1.7,
-      "market_value": 716366457.04,
-      "quantity": 716366457.04,
+      "pct_of_fund": 1.72,
+      "market_value": 722635871.08,
+      "quantity": 722635871.08,
       "location": "United States"
     },
     {
@@ -149,9 +139,19 @@
       "name": "MICRON TECHNOLOGY INC",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 1.69,
-      "market_value": 710624800.0,
-      "quantity": 710624800.0,
+      "pct_of_fund": 1.64,
+      "market_value": 688201592.01,
+      "quantity": 688201592.01,
+      "location": "United States"
+    },
+    {
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.61,
+      "market_value": 675523904.88,
+      "quantity": 675523904.88,
       "location": "United States"
     },
     {
@@ -160,8 +160,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 1.45,
-      "market_value": 612260581.0,
-      "quantity": 612260581.0,
+      "market_value": 608819820.0,
+      "quantity": 608819820.0,
       "location": "United States"
     },
     {
@@ -169,9 +169,9 @@
       "name": "JOHNSON & JOHNSON",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 1.44,
-      "market_value": 608192016.3,
-      "quantity": 608192016.3,
+      "pct_of_fund": 1.45,
+      "market_value": 608823498.12,
+      "quantity": 608823498.12,
       "location": "United States"
     },
     {
@@ -180,8 +180,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 1.42,
-      "market_value": 599463043.2,
-      "quantity": 599463043.2,
+      "market_value": 595376103.96,
+      "quantity": 595376103.96,
       "location": "United States"
     },
     {
@@ -189,9 +189,9 @@
       "name": "CHEVRON",
       "sector": "Energy",
       "asset_class": "Equity",
-      "pct_of_fund": 1.35,
-      "market_value": 567355822.32,
-      "quantity": 567355822.32,
+      "pct_of_fund": 1.38,
+      "market_value": 579088691.16,
+      "quantity": 579088691.16,
       "location": "United States"
     },
     {
@@ -199,19 +199,9 @@
       "name": "RTX",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 1.14,
-      "market_value": 481899049.35,
-      "quantity": 481899049.35,
-      "location": "United States"
-    },
-    {
-      "ticker": "ALL",
-      "name": "ALLSTATE",
-      "sector": "Financials",
-      "asset_class": "Equity",
-      "pct_of_fund": 1.13,
-      "market_value": 476984712.36,
-      "quantity": 476984712.36,
+      "pct_of_fund": 1.16,
+      "market_value": 485778011.96,
+      "quantity": 485778011.96,
       "location": "United States"
     },
     {
@@ -219,9 +209,29 @@
       "name": "TRAVELERS COMPANIES",
       "sector": "Financials",
       "asset_class": "Equity",
-      "pct_of_fund": 1.13,
-      "market_value": 474128623.8,
-      "quantity": 474128623.8,
+      "pct_of_fund": 1.15,
+      "market_value": 480472795.46,
+      "quantity": 480472795.46,
+      "location": "United States"
+    },
+    {
+      "ticker": "ALL",
+      "name": "ALLSTATE",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.15,
+      "market_value": 480019178.12,
+      "quantity": 480019178.12,
+      "location": "United States"
+    },
+    {
+      "ticker": "WMT",
+      "name": "WALMART",
+      "sector": "Consumer Staples",
+      "asset_class": "Equity",
+      "pct_of_fund": 1.12,
+      "market_value": 470715253.74,
+      "quantity": 470715253.74,
       "location": "United States"
     },
     {
@@ -230,18 +240,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 1.11,
-      "market_value": 467619624.75,
-      "quantity": 467619624.75,
-      "location": "United States"
-    },
-    {
-      "ticker": "WMT",
-      "name": "WALMART",
-      "sector": "Consumer Staples",
-      "asset_class": "Equity",
-      "pct_of_fund": 1.11,
-      "market_value": 465311907.06,
-      "quantity": 465311907.06,
+      "market_value": 467193881.97,
+      "quantity": 467193881.97,
       "location": "United States"
     },
     {
@@ -249,9 +249,9 @@
       "name": "PROCTER & GAMBLE",
       "sector": "Consumer Staples",
       "asset_class": "Equity",
-      "pct_of_fund": 1.08,
-      "market_value": 452834680.04,
-      "quantity": 452834680.04,
+      "pct_of_fund": 1.09,
+      "market_value": 455629220.28,
+      "quantity": 455629220.28,
       "location": "United States"
     },
     {
@@ -259,9 +259,9 @@
       "name": "COSTCO WHOLESALE CORP",
       "sector": "Consumer Staples",
       "asset_class": "Equity",
-      "pct_of_fund": 1.05,
-      "market_value": 441574348.8,
-      "quantity": 441574348.8,
+      "pct_of_fund": 1.07,
+      "market_value": 449402533.4,
+      "quantity": 449402533.4,
       "location": "United States"
     },
     {
@@ -269,19 +269,9 @@
       "name": "DUKE ENERGY CORP",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 0.96,
-      "market_value": 404648873.64,
-      "quantity": 404648873.64,
-      "location": "United States"
-    },
-    {
-      "ticker": "LRCX",
-      "name": "LAM RESEARCH",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.96,
-      "market_value": 402310683.78,
-      "quantity": 402310683.78,
+      "pct_of_fund": 0.98,
+      "market_value": 409083070.24,
+      "quantity": 409083070.24,
       "location": "United States"
     },
     {
@@ -290,18 +280,18 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.94,
-      "market_value": 395395681.14,
-      "quantity": 395395681.14,
+      "market_value": 394162614.3,
+      "quantity": 394162614.3,
       "location": "United States"
     },
     {
-      "ticker": "ANT",
-      "name": "ANTHROPIC CLASS A",
+      "ticker": "LRCX",
+      "name": "LAM RESEARCH",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.9,
-      "market_value": 376940520.0,
-      "quantity": 376940520.0,
+      "pct_of_fund": 0.91,
+      "market_value": 379459893.92,
+      "quantity": 379459893.92,
       "location": "United States"
     },
     {
@@ -310,18 +300,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.89,
-      "market_value": 375098922.88,
-      "quantity": 375098922.88,
-      "location": "United States"
-    },
-    {
-      "ticker": "ABBV",
-      "name": "ABBVIE",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.85,
-      "market_value": 358928900.71,
-      "quantity": 358928900.71,
+      "market_value": 373165071.5,
+      "quantity": 373165071.5,
       "location": "United States"
     },
     {
@@ -329,19 +309,29 @@
       "name": "WELLTOWER",
       "sector": "Real Estate",
       "asset_class": "Equity",
-      "pct_of_fund": 0.85,
-      "market_value": 358473500.88,
-      "quantity": 358473500.88,
+      "pct_of_fund": 0.87,
+      "market_value": 363198916.5,
+      "quantity": 363198916.5,
       "location": "United States"
     },
     {
-      "ticker": "AMAT",
-      "name": "APPLIED MATERIAL",
+      "ticker": "ABBV",
+      "name": "ABBVIE",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.86,
+      "market_value": 360365518.27,
+      "quantity": 360365518.27,
+      "location": "United States"
+    },
+    {
+      "ticker": "ANT",
+      "name": "ANTHROPIC CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.84,
-      "market_value": 354235326.0,
-      "quantity": 354235326.0,
+      "market_value": 350285672.4,
+      "quantity": 350285672.4,
       "location": "United States"
     },
     {
@@ -349,9 +339,9 @@
       "name": "VERIZON COMMUNICATIONS INC",
       "sector": "Communication",
       "asset_class": "Equity",
-      "pct_of_fund": 0.82,
-      "market_value": 344188684.58,
-      "quantity": 344188684.58,
+      "pct_of_fund": 0.83,
+      "market_value": 346139609.67,
+      "quantity": 346139609.67,
       "location": "United States"
     },
     {
@@ -359,9 +349,19 @@
       "name": "VISA CLASS A",
       "sector": "Financials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.79,
-      "market_value": 332949236.3,
-      "quantity": 332949236.3,
+      "pct_of_fund": 0.81,
+      "market_value": 337943822.4,
+      "quantity": 337943822.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "AMAT",
+      "name": "APPLIED MATERIAL",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.8,
+      "market_value": 334747018.46,
+      "quantity": 334747018.46,
       "location": "United States"
     },
     {
@@ -370,8 +370,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.71,
-      "market_value": 298465885.38,
-      "quantity": 298465885.38,
+      "market_value": 297331580.1,
+      "quantity": 297331580.1,
       "location": "United States"
     },
     {
@@ -380,8 +380,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.7,
-      "market_value": 295930283.84,
-      "quantity": 295930283.84,
+      "market_value": 292620060.24,
+      "quantity": 292620060.24,
       "location": "United States"
     },
     {
@@ -390,8 +390,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.69,
-      "market_value": 291417802.65,
-      "quantity": 291417802.65,
+      "market_value": 290493743.21,
+      "quantity": 290493743.21,
       "location": "United States"
     },
     {
@@ -399,9 +399,9 @@
       "name": "MEDTRONIC PLC",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.68,
-      "market_value": 285688607.4,
-      "quantity": 285688607.4,
+      "pct_of_fund": 0.69,
+      "market_value": 287231561.4,
+      "quantity": 287231561.4,
       "location": "United States"
     },
     {
@@ -410,8 +410,18 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.66,
-      "market_value": 277808591.4,
-      "quantity": 277808591.4,
+      "market_value": 274982981.68,
+      "quantity": 274982981.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "CME",
+      "name": "CME GROUP CLASS A",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.65,
+      "market_value": 271471776.75,
+      "quantity": 271471776.75,
       "location": "United States"
     },
     {
@@ -420,28 +430,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.64,
-      "market_value": 269389509.66,
-      "quantity": 269389509.66,
-      "location": "United States"
-    },
-    {
-      "ticker": "CME",
-      "name": "CME GROUP CLASS A",
-      "sector": "Financials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.64,
-      "market_value": 268238197.99,
-      "quantity": 268238197.99,
-      "location": "United States"
-    },
-    {
-      "ticker": "APH",
-      "name": "AMPHENOL CORP CLASS A",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.63,
-      "market_value": 264930677.02,
-      "quantity": 264930677.02,
+      "market_value": 269471789.52,
+      "quantity": 269471789.52,
       "location": "United States"
     },
     {
@@ -449,9 +439,19 @@
       "name": "GE AEROSPACE",
       "sector": "Industrials",
       "asset_class": "Equity",
+      "pct_of_fund": 0.63,
+      "market_value": 262373195.31,
+      "quantity": 262373195.31,
+      "location": "United States"
+    },
+    {
+      "ticker": "APH",
+      "name": "AMPHENOL CORP CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
       "pct_of_fund": 0.62,
-      "market_value": 263077553.38,
-      "quantity": 263077553.38,
+      "market_value": 259491235.0,
+      "quantity": 259491235.0,
       "location": "United States"
     },
     {
@@ -460,8 +460,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.61,
-      "market_value": 258798112.68,
-      "quantity": 258798112.68,
+      "market_value": 255644136.54,
+      "quantity": 255644136.54,
       "location": "United States"
     },
     {
@@ -469,9 +469,9 @@
       "name": "NEWMONT",
       "sector": "Materials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.59,
-      "market_value": 250195624.99,
-      "quantity": 250195624.99,
+      "pct_of_fund": 0.6,
+      "market_value": 250043408.55,
+      "quantity": 250043408.55,
       "location": "United States"
     },
     {
@@ -480,8 +480,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.57,
-      "market_value": 238816088.88,
-      "quantity": 238816088.88,
+      "market_value": 240687787.77,
+      "quantity": 240687787.77,
       "location": "United States"
     },
     {
@@ -489,19 +489,19 @@
       "name": "HARTFORD INSURANCE GROUP",
       "sector": "Financials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.54,
-      "market_value": 229006708.73,
-      "quantity": 229006708.73,
+      "pct_of_fund": 0.56,
+      "market_value": 233526108.53,
+      "quantity": 233526108.53,
       "location": "United States"
     },
     {
-      "ticker": "GEV",
-      "name": "GE VERNOVA",
-      "sector": "Industrials",
+      "ticker": "GILD",
+      "name": "GILEAD SCIENCES INC",
+      "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.53,
-      "market_value": 224599578.43,
-      "quantity": 224599578.43,
+      "pct_of_fund": 0.55,
+      "market_value": 228698644.53,
+      "quantity": 228698644.53,
       "location": "United States"
     },
     {
@@ -509,19 +509,19 @@
       "name": "WALT DISNEY",
       "sector": "Communication",
       "asset_class": "Equity",
-      "pct_of_fund": 0.52,
-      "market_value": 220374306.33,
-      "quantity": 220374306.33,
+      "pct_of_fund": 0.53,
+      "market_value": 223008543.15,
+      "quantity": 223008543.15,
       "location": "United States"
     },
     {
-      "ticker": "GILD",
-      "name": "GILEAD SCIENCES",
-      "sector": "Health Care",
+      "ticker": "GEV",
+      "name": "GE VERNOVA",
+      "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.52,
-      "market_value": 220177489.82,
-      "quantity": 220177489.82,
+      "market_value": 218559621.6,
+      "quantity": 218559621.6,
       "location": "United States"
     },
     {
@@ -529,9 +529,9 @@
       "name": "REALTY INCOME REIT",
       "sector": "Real Estate",
       "asset_class": "Equity",
-      "pct_of_fund": 0.47,
-      "market_value": 199729132.92,
-      "quantity": 199729132.92,
+      "pct_of_fund": 0.48,
+      "market_value": 202245754.6,
+      "quantity": 202245754.6,
       "location": "United States"
     },
     {
@@ -540,8 +540,8 @@
       "sector": "Communication",
       "asset_class": "Equity",
       "pct_of_fund": 0.47,
-      "market_value": 196497423.15,
-      "quantity": 196497423.15,
+      "market_value": 197114796.0,
+      "quantity": 197114796.0,
       "location": "United States"
     },
     {
@@ -550,8 +550,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.44,
-      "market_value": 183694419.46,
-      "quantity": 183694419.46,
+      "market_value": 186091230.13,
+      "quantity": 186091230.13,
       "location": "United States"
     },
     {
@@ -560,8 +560,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.43,
-      "market_value": 180270464.61,
-      "quantity": 180270464.61,
+      "market_value": 178932289.03,
+      "quantity": 178932289.03,
       "location": "United States"
     },
     {
@@ -570,18 +570,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.42,
-      "market_value": 177829494.52,
-      "quantity": 177829494.52,
-      "location": "United States"
-    },
-    {
-      "ticker": "INTC",
-      "name": "INTEL CORPORATION",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.41,
-      "market_value": 173093281.6,
-      "quantity": 173093281.6,
+      "market_value": 176174216.42,
+      "quantity": 176174216.42,
       "location": "United States"
     },
     {
@@ -589,9 +579,19 @@
       "name": "ARISTA NETWORKS",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.41,
-      "market_value": 171009511.2,
-      "quantity": 171009511.2,
+      "pct_of_fund": 0.4,
+      "market_value": 167950355.4,
+      "quantity": 167950355.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "INTC",
+      "name": "INTEL CORPORATION",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.4,
+      "market_value": 166460594.19,
+      "quantity": 166460594.19,
       "location": "United States"
     },
     {
@@ -599,9 +599,9 @@
       "name": "EATON PLC",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.4,
-      "market_value": 169221380.24,
-      "quantity": 169221380.24,
+      "pct_of_fund": 0.39,
+      "market_value": 165585438.88,
+      "quantity": 165585438.88,
       "location": "United States"
     },
     {
@@ -609,9 +609,9 @@
       "name": "WESTERN DIGITAL",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.38,
-      "market_value": 161170939.65,
-      "quantity": 161170939.65,
+      "pct_of_fund": 0.37,
+      "market_value": 154762989.5,
+      "quantity": 154762989.5,
       "location": "United States"
     },
     {
@@ -619,9 +619,9 @@
       "name": "TEXAS INSTRUMENT",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.38,
-      "market_value": 158330703.43,
-      "quantity": 158330703.43,
+      "pct_of_fund": 0.37,
+      "market_value": 154701852.3,
+      "quantity": 154701852.3,
       "location": "United States"
     },
     {
@@ -630,8 +630,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.36,
-      "market_value": 151918435.9,
-      "quantity": 151918435.9,
+      "market_value": 152901684.32,
+      "quantity": 152901684.32,
       "location": "United States"
     },
     {
@@ -639,9 +639,9 @@
       "name": "NEXTERA ENERGY",
       "sector": "Utilities",
       "asset_class": "Equity",
-      "pct_of_fund": 0.35,
-      "market_value": 147444721.71,
-      "quantity": 147444721.71,
+      "pct_of_fund": 0.36,
+      "market_value": 149057547.36,
+      "quantity": 149057547.36,
       "location": "United States"
     },
     {
@@ -649,9 +649,9 @@
       "name": "PEPSICO",
       "sector": "Consumer Staples",
       "asset_class": "Equity",
-      "pct_of_fund": 0.34,
-      "market_value": 143937360.69,
-      "quantity": 143937360.69,
+      "pct_of_fund": 0.35,
+      "market_value": 146598849.17,
+      "quantity": 146598849.17,
       "location": "United States"
     },
     {
@@ -659,9 +659,9 @@
       "name": "GENERAL DYNAMICS",
       "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.33,
-      "market_value": 140238484.32,
-      "quantity": 140238484.32,
+      "pct_of_fund": 0.34,
+      "market_value": 141675203.45,
+      "quantity": 141675203.45,
       "location": "United States"
     },
     {
@@ -670,8 +670,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.32,
-      "market_value": 136142125.92,
-      "quantity": 136142125.92,
+      "market_value": 135367968.32,
+      "quantity": 135367968.32,
       "location": "United States"
     },
     {
@@ -680,18 +680,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.32,
-      "market_value": 133266375.0,
-      "quantity": 133266375.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "USD",
-      "name": "USD CASH",
-      "sector": "Cash and/or Derivatives",
-      "asset_class": "Cash",
-      "pct_of_fund": 0.32,
-      "market_value": 132995181.28,
-      "quantity": 132995181.28,
+      "market_value": 134804007.16,
+      "quantity": 134804007.16,
       "location": "United States"
     },
     {
@@ -700,38 +690,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.31,
-      "market_value": 131250669.76,
-      "quantity": 131250669.76,
-      "location": "United States"
-    },
-    {
-      "ticker": "MRVL",
-      "name": "MARVELL TECHNOLOGY",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.29,
-      "market_value": 124146293.7,
-      "quantity": 124146293.7,
-      "location": "United States"
-    },
-    {
-      "ticker": "PSX",
-      "name": "PHILLIPS 66",
-      "sector": "Energy",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.29,
-      "market_value": 123864701.4,
-      "quantity": 123864701.4,
-      "location": "United States"
-    },
-    {
-      "ticker": "NOW",
-      "name": "SERVICENOW",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.29,
-      "market_value": 123839607.12,
-      "quantity": 123839607.12,
+      "market_value": 131075052.08,
+      "quantity": 131075052.08,
       "location": "United States"
     },
     {
@@ -739,9 +699,29 @@
       "name": "ADOBE INC",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.29,
-      "market_value": 123508827.29,
-      "quantity": 123508827.29,
+      "pct_of_fund": 0.3,
+      "market_value": 125643754.83,
+      "quantity": 125643754.83,
+      "location": "United States"
+    },
+    {
+      "ticker": "PSX",
+      "name": "PHILLIPS 66",
+      "sector": "Energy",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.3,
+      "market_value": 125348653.11,
+      "quantity": 125348653.11,
+      "location": "United States"
+    },
+    {
+      "ticker": "NOW",
+      "name": "SERVICENOW",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.3,
+      "market_value": 124462856.4,
+      "quantity": 124462856.4,
       "location": "United States"
     },
     {
@@ -749,9 +729,9 @@
       "name": "PFIZER",
       "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.29,
-      "market_value": 123324423.04,
-      "quantity": 123324423.04,
+      "pct_of_fund": 0.3,
+      "market_value": 124214017.2,
+      "quantity": 124214017.2,
       "location": "United States"
     },
     {
@@ -759,9 +739,19 @@
       "name": "DEERE",
       "sector": "Industrials",
       "asset_class": "Equity",
+      "pct_of_fund": 0.29,
+      "market_value": 119521453.45,
+      "quantity": 119521453.45,
+      "location": "United States"
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T",
+      "sector": "Communication",
+      "asset_class": "Equity",
       "pct_of_fund": 0.28,
-      "market_value": 118682996.0,
-      "quantity": 118682996.0,
+      "market_value": 117443279.7,
+      "quantity": 117443279.7,
       "location": "United States"
     },
     {
@@ -770,28 +760,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.28,
-      "market_value": 116235148.9,
-      "quantity": 116235148.9,
-      "location": "United States"
-    },
-    {
-      "ticker": "STX",
-      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.27,
-      "market_value": 115647279.2,
-      "quantity": 115647279.2,
-      "location": "United States"
-    },
-    {
-      "ticker": "T",
-      "name": "AT&T",
-      "sector": "Communication",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.27,
-      "market_value": 115455146.58,
-      "quantity": 115455146.58,
+      "market_value": 116628180.29,
+      "quantity": 116628180.29,
       "location": "United States"
     },
     {
@@ -800,8 +770,28 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.27,
-      "market_value": 112839516.69,
-      "quantity": 112839516.69,
+      "market_value": 114826140.44,
+      "quantity": 114826140.44,
+      "location": "United States"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "MARVELL TECHNOLOGY",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.27,
+      "market_value": 114780471.99,
+      "quantity": 114780471.99,
+      "location": "United States"
+    },
+    {
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.27,
+      "market_value": 111473511.25,
+      "quantity": 111473511.25,
       "location": "United States"
     },
     {
@@ -810,28 +800,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.26,
-      "market_value": 108233829.9,
-      "quantity": 108233829.9,
-      "location": "United States"
-    },
-    {
-      "ticker": "ADI",
-      "name": "ANALOG DEVICES",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.25,
-      "market_value": 106361451.66,
-      "quantity": 106361451.66,
-      "location": "United States"
-    },
-    {
-      "ticker": "GLW",
-      "name": "CORNING",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.25,
-      "market_value": 105687355.8,
-      "quantity": 105687355.8,
+      "market_value": 109264183.05,
+      "quantity": 109264183.05,
       "location": "United States"
     },
     {
@@ -840,8 +810,38 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.25,
-      "market_value": 104185835.1,
-      "quantity": 104185835.1,
+      "market_value": 104741747.8,
+      "quantity": 104741747.8,
+      "location": "United States"
+    },
+    {
+      "ticker": "XTSLA",
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Money Market",
+      "pct_of_fund": 0.25,
+      "market_value": 104020000.0,
+      "quantity": 104020000.0,
+      "location": "United States"
+    },
+    {
+      "ticker": "ADI",
+      "name": "ANALOG DEVICES",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.25,
+      "market_value": 103111920.99,
+      "quantity": 103111920.99,
+      "location": "United States"
+    },
+    {
+      "ticker": "MCK",
+      "name": "MCKESSON CORP",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.25,
+      "market_value": 102959135.94,
+      "quantity": 102959135.94,
       "location": "United States"
     },
     {
@@ -850,28 +850,18 @@
       "sector": "Communication",
       "asset_class": "Equity",
       "pct_of_fund": 0.24,
-      "market_value": 102095339.36,
-      "quantity": 102095339.36,
+      "market_value": 102503112.0,
+      "quantity": 102503112.0,
       "location": "United States"
     },
     {
-      "ticker": "MCK",
-      "name": "MCKESSON CORP",
-      "sector": "Health Care",
+      "ticker": "GLW",
+      "name": "CORNING",
+      "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.24,
-      "market_value": 100837552.64,
-      "quantity": 100837552.64,
-      "location": "United States"
-    },
-    {
-      "ticker": "UNP",
-      "name": "UNION PACIFIC",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.24,
-      "market_value": 100257368.25,
-      "quantity": 100257368.25,
+      "market_value": 102228517.04,
+      "quantity": 102228517.04,
       "location": "United States"
     },
     {
@@ -880,8 +870,18 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.24,
-      "market_value": 100244695.02,
-      "quantity": 100244695.02,
+      "market_value": 101183429.16,
+      "quantity": 101183429.16,
+      "location": "United States"
+    },
+    {
+      "ticker": "UNP",
+      "name": "UNION PACIFIC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.24,
+      "market_value": 101120536.74,
+      "quantity": 101120536.74,
       "location": "United States"
     },
     {
@@ -890,8 +890,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.23,
-      "market_value": 95767611.45,
-      "quantity": 95767611.45,
+      "market_value": 96645119.62,
+      "quantity": 96645119.62,
       "location": "United States"
     },
     {
@@ -899,9 +899,9 @@
       "name": "ACCENTURE PLC CLASS A",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.22,
-      "market_value": 93002053.3,
-      "quantity": 93002053.3,
+      "pct_of_fund": 0.23,
+      "market_value": 95248585.0,
+      "quantity": 95248585.0,
       "location": "United States"
     },
     {
@@ -910,18 +910,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.22,
-      "market_value": 92355127.24,
-      "quantity": 92355127.24,
-      "location": "United States"
-    },
-    {
-      "ticker": "NET",
-      "name": "CLOUDFLARE CLASS A",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.22,
-      "market_value": 91617212.0,
-      "quantity": 91617212.0,
+      "market_value": 93228780.8,
+      "quantity": 93228780.8,
       "location": "United States"
     },
     {
@@ -930,8 +920,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.22,
-      "market_value": 91370862.68,
-      "quantity": 91370862.68,
+      "market_value": 92160198.25,
+      "quantity": 92160198.25,
       "location": "United States"
     },
     {
@@ -940,8 +930,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.21,
-      "market_value": 89121494.08,
-      "quantity": 89121494.08,
+      "market_value": 90096558.48,
+      "quantity": 90096558.48,
       "location": "United States"
     },
     {
@@ -950,8 +940,18 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.21,
-      "market_value": 88692766.08,
-      "quantity": 88692766.08,
+      "market_value": 89569727.28,
+      "quantity": 89569727.28,
+      "location": "United States"
+    },
+    {
+      "ticker": "NET",
+      "name": "CLOUDFLARE INC CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.21,
+      "market_value": 89549011.14,
+      "quantity": 89549011.14,
       "location": "United States"
     },
     {
@@ -960,8 +960,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.19,
-      "market_value": 81599394.24,
-      "quantity": 81599394.24,
+      "market_value": 80090522.4,
+      "quantity": 80090522.4,
       "location": "United States"
     },
     {
@@ -970,8 +970,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.19,
-      "market_value": 79954613.06,
-      "quantity": 79954613.06,
+      "market_value": 79793795.69,
+      "quantity": 79793795.69,
       "location": "United States"
     },
     {
@@ -980,8 +980,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.19,
-      "market_value": 78945110.01,
-      "quantity": 78945110.01,
+      "market_value": 79677814.03,
+      "quantity": 79677814.03,
       "location": "United States"
     },
     {
@@ -990,8 +990,8 @@
       "sector": "Utilities",
       "asset_class": "Equity",
       "pct_of_fund": 0.18,
-      "market_value": 74534214.6,
-      "quantity": 74534214.6,
+      "market_value": 75027795.84,
+      "quantity": 75027795.84,
       "location": "United States"
     },
     {
@@ -1000,8 +1000,8 @@
       "sector": "Real Estate",
       "asset_class": "Equity",
       "pct_of_fund": 0.17,
-      "market_value": 70714476.96,
-      "quantity": 70714476.96,
+      "market_value": 71367461.04,
+      "quantity": 71367461.04,
       "location": "United States"
     },
     {
@@ -1010,8 +1010,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.17,
-      "market_value": 70281500.0,
-      "quantity": 70281500.0,
+      "market_value": 71277611.6,
+      "quantity": 71277611.6,
       "location": "United States"
     },
     {
@@ -1020,18 +1020,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.17,
-      "market_value": 70101180.26,
-      "quantity": 70101180.26,
-      "location": "United States"
-    },
-    {
-      "ticker": "LITE",
-      "name": "LUMENTUM HOLDINGS",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.16,
-      "market_value": 68947566.78,
-      "quantity": 68947566.78,
+      "market_value": 70572040.76,
+      "quantity": 70572040.76,
       "location": "United States"
     },
     {
@@ -1040,8 +1030,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.16,
-      "market_value": 68918991.96,
-      "quantity": 68918991.96,
+      "market_value": 68452405.35,
+      "quantity": 68452405.35,
       "location": "United States"
     },
     {
@@ -1050,8 +1040,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.16,
-      "market_value": 68593677.66,
-      "quantity": 68593677.66,
+      "market_value": 67789296.96,
+      "quantity": 67789296.96,
       "location": "United States"
     },
     {
@@ -1060,8 +1050,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.16,
-      "market_value": 66151944.54,
-      "quantity": 66151944.54,
+      "market_value": 65520560.72,
+      "quantity": 65520560.72,
       "location": "United States"
     },
     {
@@ -1070,8 +1060,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.15,
-      "market_value": 64463814.84,
-      "quantity": 64463814.84,
+      "market_value": 64656440.64,
+      "quantity": 64656440.64,
       "location": "United States"
     },
     {
@@ -1080,18 +1070,18 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.15,
-      "market_value": 64412126.64,
-      "quantity": 64412126.64,
+      "market_value": 64295842.64,
+      "quantity": 64295842.64,
       "location": "United States"
     },
     {
-      "ticker": "SNDK",
-      "name": "SANDISK CORP",
+      "ticker": "LITE",
+      "name": "LUMENTUM HOLDINGS",
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.15,
-      "market_value": 64232082.75,
-      "quantity": 64232082.75,
+      "market_value": 63421801.31,
+      "quantity": 63421801.31,
       "location": "United States"
     },
     {
@@ -1100,18 +1090,18 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.15,
-      "market_value": 62397683.52,
-      "quantity": 62397683.52,
+      "market_value": 61010295.8,
+      "quantity": 61010295.8,
       "location": "United States"
     },
     {
-      "ticker": "QCOM",
-      "name": "QUALCOMM",
+      "ticker": "SNDK",
+      "name": "SANDISK CORP",
       "sector": "Information Technology",
       "asset_class": "Equity",
-      "pct_of_fund": 0.15,
-      "market_value": 61522503.75,
-      "quantity": 61522503.75,
+      "pct_of_fund": 0.14,
+      "market_value": 60444130.14,
+      "quantity": 60444130.14,
       "location": "United States"
     },
     {
@@ -1120,18 +1110,18 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.14,
-      "market_value": 58686330.11,
-      "quantity": 58686330.11,
+      "market_value": 60348229.52,
+      "quantity": 60348229.52,
       "location": "United States"
     },
     {
-      "ticker": "CVS",
-      "name": "CVS HEALTH",
-      "sector": "Health Care",
+      "ticker": "QCOM",
+      "name": "QUALCOMM",
+      "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.14,
-      "market_value": 57629261.7,
-      "quantity": 57629261.7,
+      "market_value": 60336506.49,
+      "quantity": 60336506.49,
       "location": "United States"
     },
     {
@@ -1140,18 +1130,18 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.14,
-      "market_value": 57116105.76,
-      "quantity": 57116105.76,
+      "market_value": 57775933.6,
+      "quantity": 57775933.6,
       "location": "United States"
     },
     {
-      "ticker": "FIX",
-      "name": "COMFORT SYSTEMS USA",
-      "sector": "Industrials",
+      "ticker": "CVS",
+      "name": "CVS HEALTH",
+      "sector": "Health Care",
       "asset_class": "Equity",
-      "pct_of_fund": 0.13,
-      "market_value": 53127772.4,
-      "quantity": 53127772.4,
+      "pct_of_fund": 0.14,
+      "market_value": 57735039.18,
+      "quantity": 57735039.18,
       "location": "United States"
     },
     {
@@ -1160,18 +1150,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.13,
-      "market_value": 52972301.34,
-      "quantity": 52972301.34,
-      "location": "United States"
-    },
-    {
-      "ticker": "EMR",
-      "name": "EMERSON ELECTRIC",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.12,
-      "market_value": 51770539.2,
-      "quantity": 51770539.2,
+      "market_value": 54053584.2,
+      "quantity": 54053584.2,
       "location": "United States"
     },
     {
@@ -1180,8 +1160,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.12,
-      "market_value": 51625904.28,
-      "quantity": 51625904.28,
+      "market_value": 52352339.13,
+      "quantity": 52352339.13,
       "location": "United States"
     },
     {
@@ -1190,8 +1170,18 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.12,
-      "market_value": 50996336.46,
-      "quantity": 50996336.46,
+      "market_value": 51612608.2,
+      "quantity": 51612608.2,
+      "location": "United States"
+    },
+    {
+      "ticker": "EMR",
+      "name": "EMERSON ELECTRIC",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.12,
+      "market_value": 51601142.38,
+      "quantity": 51601142.38,
       "location": "United States"
     },
     {
@@ -1200,8 +1190,18 @@
       "sector": "Materials",
       "asset_class": "Equity",
       "pct_of_fund": 0.12,
-      "market_value": 50516212.5,
-      "quantity": 50516212.5,
+      "market_value": 51281959.05,
+      "quantity": 51281959.05,
+      "location": "United States"
+    },
+    {
+      "ticker": "FIX",
+      "name": "COMFORT SYSTEMS USA",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.12,
+      "market_value": 51243791.02,
+      "quantity": 51243791.02,
       "location": "United States"
     },
     {
@@ -1210,18 +1210,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.12,
-      "market_value": 49192411.45,
-      "quantity": 49192411.45,
-      "location": "United States"
-    },
-    {
-      "ticker": "DHR",
-      "name": "DANAHER",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.11,
-      "market_value": 48110458.5,
-      "quantity": 48110458.5,
+      "market_value": 49217845.39,
+      "quantity": 49217845.39,
       "location": "United States"
     },
     {
@@ -1230,18 +1220,18 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.11,
-      "market_value": 47893872.2,
-      "quantity": 47893872.2,
+      "market_value": 48039019.0,
+      "quantity": 48039019.0,
       "location": "United States"
     },
     {
-      "ticker": "ABT",
-      "name": "ABBOTT LABORATORIES",
+      "ticker": "DHR",
+      "name": "DANAHER",
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.11,
-      "market_value": 47171350.5,
-      "quantity": 47171350.5,
+      "market_value": 47947801.35,
+      "quantity": 47947801.35,
       "location": "United States"
     },
     {
@@ -1250,8 +1240,18 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.11,
-      "market_value": 46910850.8,
-      "quantity": 46910850.8,
+      "market_value": 47834125.6,
+      "quantity": 47834125.6,
+      "location": "United States"
+    },
+    {
+      "ticker": "ABT",
+      "name": "ABBOTT LABORATORIES",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.11,
+      "market_value": 47413968.28,
+      "quantity": 47413968.28,
       "location": "United States"
     },
     {
@@ -1260,18 +1260,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.11,
-      "market_value": 45991210.32,
-      "quantity": 45991210.32,
-      "location": "United States"
-    },
-    {
-      "ticker": "RBLX",
-      "name": "ROBLOX CLASS A",
-      "sector": "Communication",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.11,
-      "market_value": 45950236.16,
-      "quantity": 45950236.16,
+      "market_value": 45651035.04,
+      "quantity": 45651035.04,
       "location": "United States"
     },
     {
@@ -1280,8 +1270,38 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.11,
-      "market_value": 44979526.83,
-      "quantity": 44979526.83,
+      "market_value": 45510884.16,
+      "quantity": 45510884.16,
+      "location": "United States"
+    },
+    {
+      "ticker": "RBLX",
+      "name": "ROBLOX CLASS A",
+      "sector": "Communication",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.11,
+      "market_value": 44438226.76,
+      "quantity": 44438226.76,
+      "location": "United States"
+    },
+    {
+      "ticker": "CI",
+      "name": "CIGNA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.11,
+      "market_value": 44170517.86,
+      "quantity": 44170517.86,
+      "location": "United States"
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.11,
+      "market_value": 44092154.82,
+      "quantity": 44092154.82,
       "location": "United States"
     },
     {
@@ -1290,28 +1310,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.1,
-      "market_value": 43977259.89,
-      "quantity": 43977259.89,
-      "location": "United States"
-    },
-    {
-      "ticker": "CI",
-      "name": "CIGNA",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.1,
-      "market_value": 43960983.36,
-      "quantity": 43960983.36,
-      "location": "United States"
-    },
-    {
-      "ticker": "CSX",
-      "name": "CSX",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.1,
-      "market_value": 43712920.26,
-      "quantity": 43712920.26,
+      "market_value": 43834061.91,
+      "quantity": 43834061.91,
       "location": "United States"
     },
     {
@@ -1320,8 +1320,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.1,
-      "market_value": 40280560.32,
-      "quantity": 40280560.32,
+      "market_value": 39998920.5,
+      "quantity": 39998920.5,
       "location": "United States"
     },
     {
@@ -1330,18 +1330,8 @@
       "sector": "Communication",
       "asset_class": "Equity",
       "pct_of_fund": 0.09,
-      "market_value": 39007773.63,
-      "quantity": 39007773.63,
-      "location": "United States"
-    },
-    {
-      "ticker": "HUM",
-      "name": "HUMANA",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.09,
-      "market_value": 38573508.35,
-      "quantity": 38573508.35,
+      "market_value": 38684904.65,
+      "quantity": 38684904.65,
       "location": "United States"
     },
     {
@@ -1350,8 +1340,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.09,
-      "market_value": 38504062.64,
-      "quantity": 38504062.64,
+      "market_value": 37616041.08,
+      "quantity": 37616041.08,
       "location": "United States"
     },
     {
@@ -1360,28 +1350,18 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.09,
-      "market_value": 37378584.34,
-      "quantity": 37378584.34,
+      "market_value": 37522142.27,
+      "quantity": 37522142.27,
       "location": "United States"
     },
     {
-      "ticker": "AME",
-      "name": "AMETEK",
-      "sector": "Industrials",
+      "ticker": "HUM",
+      "name": "HUMANA",
+      "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.09,
-      "market_value": 36554099.81,
-      "quantity": 36554099.81,
-      "location": "United States"
-    },
-    {
-      "ticker": "VRT",
-      "name": "VERTIV HOLDINGS CLASS A",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.09,
-      "market_value": 36374616.8,
-      "quantity": 36374616.8,
+      "market_value": 37123430.7,
+      "quantity": 37123430.7,
       "location": "United States"
     },
     {
@@ -1390,18 +1370,18 @@
       "sector": "Real Estate",
       "asset_class": "Equity",
       "pct_of_fund": 0.09,
-      "market_value": 35831333.7,
-      "quantity": 35831333.7,
+      "market_value": 36246062.6,
+      "quantity": 36246062.6,
       "location": "United States"
     },
     {
-      "ticker": "CIEN",
-      "name": "CIENA",
-      "sector": "Information Technology",
+      "ticker": "AME",
+      "name": "AMETEK",
+      "sector": "Industrials",
       "asset_class": "Equity",
-      "pct_of_fund": 0.08,
-      "market_value": 35593562.88,
-      "quantity": 35593562.88,
+      "pct_of_fund": 0.09,
+      "market_value": 35964276.21,
+      "quantity": 35964276.21,
       "location": "United States"
     },
     {
@@ -1410,18 +1390,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.08,
-      "market_value": 35458560.48,
-      "quantity": 35458560.48,
-      "location": "United States"
-    },
-    {
-      "ticker": "EXEL",
-      "name": "EXELIXIS",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.08,
-      "market_value": 35302970.85,
-      "quantity": 35302970.85,
+      "market_value": 35262022.88,
+      "quantity": 35262022.88,
       "location": "United States"
     },
     {
@@ -1430,8 +1400,18 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.08,
-      "market_value": 35086833.02,
-      "quantity": 35086833.02,
+      "market_value": 35175563.13,
+      "quantity": 35175563.13,
+      "location": "United States"
+    },
+    {
+      "ticker": "EXEL",
+      "name": "EXELIXIS",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.08,
+      "market_value": 34966912.05,
+      "quantity": 34966912.05,
       "location": "United States"
     },
     {
@@ -1440,18 +1420,18 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.08,
-      "market_value": 34200667.34,
-      "quantity": 34200667.34,
+      "market_value": 34210818.6,
+      "quantity": 34210818.6,
       "location": "United States"
     },
     {
-      "ticker": "DDOG",
-      "name": "DATADOG INC CLASS A",
-      "sector": "Information Technology",
+      "ticker": "VRT",
+      "name": "VERTIV HOLDINGS CLASS A",
+      "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.08,
-      "market_value": 33996250.76,
-      "quantity": 33996250.76,
+      "market_value": 33917261.76,
+      "quantity": 33917261.76,
       "location": "United States"
     },
     {
@@ -1460,18 +1440,8 @@
       "sector": "Materials",
       "asset_class": "Equity",
       "pct_of_fund": 0.08,
-      "market_value": 33944739.84,
-      "quantity": 33944739.84,
-      "location": "United States"
-    },
-    {
-      "ticker": "HON",
-      "name": "HONEYWELL INTERNATIONAL INC",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.08,
-      "market_value": 33355828.8,
-      "quantity": 33355828.8,
+      "market_value": 33684890.72,
+      "quantity": 33684890.72,
       "location": "United States"
     },
     {
@@ -1480,18 +1450,38 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.08,
-      "market_value": 33202199.34,
-      "quantity": 33202199.34,
+      "market_value": 33489864.87,
+      "quantity": 33489864.87,
       "location": "United States"
     },
     {
-      "ticker": "RCL",
-      "name": "ROYAL CARIBBEAN GROUP",
-      "sector": "Consumer Discretionary",
+      "ticker": "HON",
+      "name": "HONEYWELL INTERNATIONAL INC",
+      "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.08,
-      "market_value": 32192732.0,
-      "quantity": 32192732.0,
+      "market_value": 33319925.52,
+      "quantity": 33319925.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "CIEN",
+      "name": "CIENA",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.08,
+      "market_value": 33008873.04,
+      "quantity": 33008873.04,
+      "location": "United States"
+    },
+    {
+      "ticker": "DDOG",
+      "name": "DATADOG INC CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.08,
+      "market_value": 32751358.2,
+      "quantity": 32751358.2,
       "location": "United States"
     },
     {
@@ -1499,19 +1489,39 @@
       "name": "BECTON DICKINSON",
       "sector": "Health Care",
       "asset_class": "Equity",
+      "pct_of_fund": 0.08,
+      "market_value": 31556165.68,
+      "quantity": 31556165.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "RCL",
+      "name": "ROYAL CARIBBEAN GROUP",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
       "pct_of_fund": 0.07,
-      "market_value": 31329153.5,
-      "quantity": 31329153.5,
+      "market_value": 31286158.72,
+      "quantity": 31286158.72,
       "location": "United States"
     },
     {
       "ticker": "STT",
-      "name": "STATE STREET",
+      "name": "STATE STREET CORP",
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.07,
-      "market_value": 30663759.91,
-      "quantity": 30663759.91,
+      "market_value": 30794977.71,
+      "quantity": 30794977.71,
+      "location": "United States"
+    },
+    {
+      "ticker": "USD",
+      "name": "USD CASH",
+      "sector": "Cash and/or Derivatives",
+      "asset_class": "Cash",
+      "pct_of_fund": 0.07,
+      "market_value": 29744703.4,
+      "quantity": 29744703.4,
       "location": "United States"
     },
     {
@@ -1520,18 +1530,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.07,
-      "market_value": 29207615.98,
-      "quantity": 29207615.98,
-      "location": "United States"
-    },
-    {
-      "ticker": "FIVE",
-      "name": "FIVE BELOW INC",
-      "sector": "Consumer Discretionary",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.07,
-      "market_value": 28960197.09,
-      "quantity": 28960197.09,
+      "market_value": 29651828.16,
+      "quantity": 29651828.16,
       "location": "United States"
     },
     {
@@ -1540,18 +1540,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.07,
-      "market_value": 28923113.23,
-      "quantity": 28923113.23,
-      "location": "United States"
-    },
-    {
-      "ticker": "IQV",
-      "name": "IQVIA HOLDINGS INC",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.07,
-      "market_value": 28552928.0,
-      "quantity": 28552928.0,
+      "market_value": 28907724.18,
+      "quantity": 28907724.18,
       "location": "United States"
     },
     {
@@ -1560,8 +1550,28 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.07,
-      "market_value": 28126511.56,
-      "quantity": 28126511.56,
+      "market_value": 28707752.84,
+      "quantity": 28707752.84,
+      "location": "United States"
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA HOLDINGS INC",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.07,
+      "market_value": 28564476.52,
+      "quantity": 28564476.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "FIVE",
+      "name": "FIVE BELOW INC",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.07,
+      "market_value": 27805491.45,
+      "quantity": 27805491.45,
       "location": "United States"
     },
     {
@@ -1570,8 +1580,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 26737639.92,
-      "quantity": 26737639.92,
+      "market_value": 27175864.76,
+      "quantity": 27175864.76,
       "location": "United States"
     },
     {
@@ -1580,8 +1590,8 @@
       "sector": "Real Estate",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 26441466.24,
-      "quantity": 26441466.24,
+      "market_value": 26728962.5,
+      "quantity": 26728962.5,
       "location": "United States"
     },
     {
@@ -1590,8 +1600,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 25799971.96,
-      "quantity": 25799971.96,
+      "market_value": 26387758.32,
+      "quantity": 26387758.32,
       "location": "United States"
     },
     {
@@ -1600,8 +1610,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 25676180.64,
-      "quantity": 25676180.64,
+      "market_value": 25878565.3,
+      "quantity": 25878565.3,
       "location": "United States"
     },
     {
@@ -1610,28 +1620,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 25560012.18,
-      "quantity": 25560012.18,
-      "location": "United States"
-    },
-    {
-      "ticker": "CTSH",
-      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CLA",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.06,
-      "market_value": 25047008.88,
-      "quantity": 25047008.88,
-      "location": "United States"
-    },
-    {
-      "ticker": "SPGI",
-      "name": "S&P GLOBAL",
-      "sector": "Financials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.06,
-      "market_value": 24991263.85,
-      "quantity": 24991263.85,
+      "market_value": 25411968.0,
+      "quantity": 25411968.0,
       "location": "United States"
     },
     {
@@ -1640,8 +1630,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 24988420.48,
-      "quantity": 24988420.48,
+      "market_value": 25262364.0,
+      "quantity": 25262364.0,
       "location": "United States"
     },
     {
@@ -1650,18 +1640,28 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 24982585.45,
-      "quantity": 24982585.45,
+      "market_value": 25202688.95,
+      "quantity": 25202688.95,
       "location": "United States"
     },
     {
-      "ticker": "MPWR",
-      "name": "MONOLITHIC POWER SYSTEMS",
+      "ticker": "SPGI",
+      "name": "S&P GLOBAL",
+      "sector": "Financials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.06,
+      "market_value": 25087204.23,
+      "quantity": 25087204.23,
+      "location": "United States"
+    },
+    {
+      "ticker": "CTSH",
+      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CLA",
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 24437882.84,
-      "quantity": 24437882.84,
+      "market_value": 24994911.75,
+      "quantity": 24994911.75,
       "location": "United States"
     },
     {
@@ -1670,28 +1670,18 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.06,
-      "market_value": 23450537.34,
-      "quantity": 23450537.34,
+      "market_value": 23915314.55,
+      "quantity": 23915314.55,
       "location": "United States"
     },
     {
-      "ticker": "BE",
-      "name": "BLOOM ENERGY CLASS A",
-      "sector": "Industrials",
+      "ticker": "MPWR",
+      "name": "MONOLITHIC POWER SYSTEMS",
+      "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 21976620.96,
-      "quantity": 21976620.96,
-      "location": "United States"
-    },
-    {
-      "ticker": "INCY",
-      "name": "INCYTE CORP",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.05,
-      "market_value": 21633777.06,
-      "quantity": 21633777.06,
+      "market_value": 22635429.6,
+      "quantity": 22635429.6,
       "location": "United States"
     },
     {
@@ -1700,8 +1690,28 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 21549923.9,
-      "quantity": 21549923.9,
+      "market_value": 21736631.79,
+      "quantity": 21736631.79,
+      "location": "United States"
+    },
+    {
+      "ticker": "BE",
+      "name": "BLOOM ENERGY CLASS A",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.05,
+      "market_value": 21612879.05,
+      "quantity": 21612879.05,
+      "location": "United States"
+    },
+    {
+      "ticker": "INCY",
+      "name": "INCYTE CORP",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.05,
+      "market_value": 21246754.62,
+      "quantity": 21246754.62,
       "location": "United States"
     },
     {
@@ -1710,18 +1720,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 20572461.0,
-      "quantity": 20572461.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "ALAB",
-      "name": "ASTERA LABS",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.05,
-      "market_value": 20421855.3,
-      "quantity": 20421855.3,
+      "market_value": 20613349.68,
+      "quantity": 20613349.68,
       "location": "United States"
     },
     {
@@ -1730,8 +1730,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 20231991.04,
-      "quantity": 20231991.04,
+      "market_value": 20275645.52,
+      "quantity": 20275645.52,
       "location": "United States"
     },
     {
@@ -1740,8 +1740,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 19937538.0,
-      "quantity": 19937538.0,
+      "market_value": 20070376.96,
+      "quantity": 20070376.96,
       "location": "United States"
     },
     {
@@ -1750,8 +1750,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 19548137.8,
-      "quantity": 19548137.8,
+      "market_value": 19724264.4,
+      "quantity": 19724264.4,
       "location": "United States"
     },
     {
@@ -1760,8 +1760,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 19502526.09,
-      "quantity": 19502526.09,
+      "market_value": 19700407.68,
+      "quantity": 19700407.68,
       "location": "United States"
     },
     {
@@ -1770,38 +1770,18 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 19267100.1,
-      "quantity": 19267100.1,
+      "market_value": 19181277.18,
+      "quantity": 19181277.18,
       "location": "United States"
     },
     {
-      "ticker": "CDNS",
-      "name": "CADENCE DESIGN SYSTEMS",
+      "ticker": "ALAB",
+      "name": "ASTERA LABS",
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.05,
-      "market_value": 19242073.62,
-      "quantity": 19242073.62,
-      "location": "United States"
-    },
-    {
-      "ticker": "ILMN",
-      "name": "ILLUMINA",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.04,
-      "market_value": 18919532.28,
-      "quantity": 18919532.28,
-      "location": "United States"
-    },
-    {
-      "ticker": "NTRA",
-      "name": "NATERA",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.04,
-      "market_value": 18778066.08,
-      "quantity": 18778066.08,
+      "market_value": 18974928.48,
+      "quantity": 18974928.48,
       "location": "United States"
     },
     {
@@ -1810,8 +1790,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 18664041.6,
-      "quantity": 18664041.6,
+      "market_value": 18734959.32,
+      "quantity": 18734959.32,
       "location": "United States"
     },
     {
@@ -1820,8 +1800,28 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 18557093.52,
-      "quantity": 18557093.52,
+      "market_value": 18593067.37,
+      "quantity": 18593067.37,
+      "location": "United States"
+    },
+    {
+      "ticker": "ILMN",
+      "name": "ILLUMINA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.04,
+      "market_value": 18513445.86,
+      "quantity": 18513445.86,
+      "location": "United States"
+    },
+    {
+      "ticker": "NTRA",
+      "name": "NATERA",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.04,
+      "market_value": 18237111.36,
+      "quantity": 18237111.36,
       "location": "United States"
     },
     {
@@ -1830,8 +1830,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 18001733.88,
-      "quantity": 18001733.88,
+      "market_value": 18147450.88,
+      "quantity": 18147450.88,
       "location": "United States"
     },
     {
@@ -1840,8 +1840,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 17577789.8,
-      "quantity": 17577789.8,
+      "market_value": 17385682.6,
+      "quantity": 17385682.6,
       "location": "United States"
     },
     {
@@ -1850,18 +1850,18 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 17161765.88,
-      "quantity": 17161765.88,
+      "market_value": 16870973.42,
+      "quantity": 16870973.42,
       "location": "United States"
     },
     {
-      "ticker": "MTZ",
-      "name": "MASTEC",
-      "sector": "Industrials",
+      "ticker": "CDNS",
+      "name": "CADENCE DESIGN SYSTEMS",
+      "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 16829528.82,
-      "quantity": 16829528.82,
+      "market_value": 16593727.92,
+      "quantity": 16593727.92,
       "location": "United States"
     },
     {
@@ -1870,18 +1870,18 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 16313193.6,
-      "quantity": 16313193.6,
+      "market_value": 16366301.82,
+      "quantity": 16366301.82,
       "location": "United States"
     },
     {
-      "ticker": "COHR",
-      "name": "COHERENT",
-      "sector": "Information Technology",
+      "ticker": "MTZ",
+      "name": "MASTEC",
+      "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 16154758.5,
-      "quantity": 16154758.5,
+      "market_value": 16120056.0,
+      "quantity": 16120056.0,
       "location": "United States"
     },
     {
@@ -1890,18 +1890,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 16076970.0,
-      "quantity": 16076970.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "DT",
-      "name": "DYNATRACE INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.04,
-      "market_value": 15222793.59,
-      "quantity": 15222793.59,
+      "market_value": 15952446.72,
+      "quantity": 15952446.72,
       "location": "United States"
     },
     {
@@ -1910,8 +1900,18 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 15017293.91,
-      "quantity": 15017293.91,
+      "market_value": 15267563.52,
+      "quantity": 15267563.52,
+      "location": "United States"
+    },
+    {
+      "ticker": "DT",
+      "name": "DYNATRACE INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.04,
+      "market_value": 15215758.41,
+      "quantity": 15215758.41,
       "location": "United States"
     },
     {
@@ -1920,8 +1920,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.04,
-      "market_value": 14825468.21,
-      "quantity": 14825468.21,
+      "market_value": 14850447.3,
+      "quantity": 14850447.3,
       "location": "United States"
     },
     {
@@ -1930,8 +1930,8 @@
       "sector": "Communication",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 14396375.0,
-      "quantity": 14396375.0,
+      "market_value": 14669250.72,
+      "quantity": 14669250.72,
       "location": "United States"
     },
     {
@@ -1940,8 +1940,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 14103094.94,
-      "quantity": 14103094.94,
+      "market_value": 14326599.15,
+      "quantity": 14326599.15,
       "location": "United States"
     },
     {
@@ -1950,8 +1950,18 @@
       "sector": "Communication",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 13861053.8,
-      "quantity": 13861053.8,
+      "market_value": 14134485.68,
+      "quantity": 14134485.68,
+      "location": "United States"
+    },
+    {
+      "ticker": "COHR",
+      "name": "COHERENT",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.03,
+      "market_value": 14129891.53,
+      "quantity": 14129891.53,
       "location": "United States"
     },
     {
@@ -1960,8 +1970,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 13861940.55,
-      "quantity": 13861940.55,
+      "market_value": 14004082.8,
+      "quantity": 14004082.8,
       "location": "United States"
     },
     {
@@ -1970,8 +1980,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 13749037.2,
-      "quantity": 13749037.2,
+      "market_value": 13867568.55,
+      "quantity": 13867568.55,
       "location": "United States"
     },
     {
@@ -1980,8 +1990,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 12937460.36,
-      "quantity": 12937460.36,
+      "market_value": 12928345.6,
+      "quantity": 12928345.6,
       "location": "United States"
     },
     {
@@ -1990,8 +2000,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 12781505.88,
-      "quantity": 12781505.88,
+      "market_value": 12730304.7,
+      "quantity": 12730304.7,
       "location": "United States"
     },
     {
@@ -2000,8 +2010,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 12092376.27,
-      "quantity": 12092376.27,
+      "market_value": 12337065.64,
+      "quantity": 12337065.64,
       "location": "United States"
     },
     {
@@ -2010,8 +2020,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 12076397.97,
-      "quantity": 12076397.97,
+      "market_value": 12206095.02,
+      "quantity": 12206095.02,
       "location": "United States"
     },
     {
@@ -2020,38 +2030,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 11826780.38,
-      "quantity": 11826780.38,
-      "location": "United States"
-    },
-    {
-      "ticker": "KEYS",
-      "name": "KEYSIGHT TECHNOLOGIES",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.03,
-      "market_value": 11761789.68,
-      "quantity": 11761789.68,
-      "location": "United States"
-    },
-    {
-      "ticker": "SNPS",
-      "name": "SYNOPSYS",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.03,
-      "market_value": 11753288.47,
-      "quantity": 11753288.47,
-      "location": "United States"
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.03,
-      "market_value": 11730116.0,
-      "quantity": 11730116.0,
+      "market_value": 11679289.6,
+      "quantity": 11679289.6,
       "location": "United States"
     },
     {
@@ -2060,8 +2040,28 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 11386294.92,
-      "quantity": 11386294.92,
+      "market_value": 11355083.03,
+      "quantity": 11355083.03,
+      "location": "United States"
+    },
+    {
+      "ticker": "KEYS",
+      "name": "KEYSIGHT TECHNOLOGIES",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.03,
+      "market_value": 11272932.24,
+      "quantity": 11272932.24,
+      "location": "United States"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.03,
+      "market_value": 11052086.3,
+      "quantity": 11052086.3,
       "location": "United States"
     },
     {
@@ -2070,8 +2070,18 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.03,
-      "market_value": 10591957.5,
-      "quantity": 10591957.5,
+      "market_value": 10685035.55,
+      "quantity": 10685035.55,
+      "location": "United States"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "SYNOPSYS",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.03,
+      "market_value": 10509867.9,
+      "quantity": 10509867.9,
       "location": "United States"
     },
     {
@@ -2080,8 +2090,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 10504516.75,
-      "quantity": 10504516.75,
+      "market_value": 10477781.25,
+      "quantity": 10477781.25,
       "location": "United States"
     },
     {
@@ -2090,8 +2100,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 10322894.07,
-      "quantity": 10322894.07,
+      "market_value": 10406838.75,
+      "quantity": 10406838.75,
       "location": "United States"
     },
     {
@@ -2100,8 +2110,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 10007347.63,
-      "quantity": 10007347.63,
+      "market_value": 10125962.14,
+      "quantity": 10125962.14,
       "location": "United States"
     },
     {
@@ -2110,8 +2120,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 9414609.58,
-      "quantity": 9414609.58,
+      "market_value": 9519683.51,
+      "quantity": 9519683.51,
       "location": "United States"
     },
     {
@@ -2120,8 +2130,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 9302833.5,
-      "quantity": 9302833.5,
+      "market_value": 9410309.14,
+      "quantity": 9410309.14,
       "location": "United States"
     },
     {
@@ -2130,8 +2140,8 @@
       "sector": "Utilities",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 9118791.45,
-      "quantity": 9118791.45,
+      "market_value": 9185142.33,
+      "quantity": 9185142.33,
       "location": "United States"
     },
     {
@@ -2140,8 +2150,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 8885308.92,
-      "quantity": 8885308.92,
+      "market_value": 8881412.93,
+      "quantity": 8881412.93,
       "location": "United States"
     },
     {
@@ -2150,8 +2160,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 8564689.12,
-      "quantity": 8564689.12,
+      "market_value": 8687254.4,
+      "quantity": 8687254.4,
       "location": "United States"
     },
     {
@@ -2160,18 +2170,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 8429238.02,
-      "quantity": 8429238.02,
-      "location": "United States"
-    },
-    {
-      "ticker": "TEAM",
-      "name": "ATLASSIAN CORP CLASS A",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.02,
-      "market_value": 8425154.7,
-      "quantity": 8425154.7,
+      "market_value": 8371681.78,
+      "quantity": 8371681.78,
       "location": "United States"
     },
     {
@@ -2180,8 +2180,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 8293019.51,
-      "quantity": 8293019.51,
+      "market_value": 8361280.47,
+      "quantity": 8361280.47,
       "location": "United States"
     },
     {
@@ -2190,8 +2190,18 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 8199807.3,
-      "quantity": 8199807.3,
+      "market_value": 8341352.1,
+      "quantity": 8341352.1,
+      "location": "United States"
+    },
+    {
+      "ticker": "TEAM",
+      "name": "ATLASSIAN CORP CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.02,
+      "market_value": 8296202.72,
+      "quantity": 8296202.72,
       "location": "United States"
     },
     {
@@ -2200,18 +2210,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 8173784.96,
-      "quantity": 8173784.96,
-      "location": "United States"
-    },
-    {
-      "ticker": "TEL",
-      "name": "TE CONNECTIVITY PLC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.02,
-      "market_value": 7608721.28,
-      "quantity": 7608721.28,
+      "market_value": 8211109.83,
+      "quantity": 8211109.83,
       "location": "United States"
     },
     {
@@ -2220,8 +2220,18 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 7594620.0,
-      "quantity": 7594620.0,
+      "market_value": 7608173.87,
+      "quantity": 7608173.87,
+      "location": "United States"
+    },
+    {
+      "ticker": "TEL",
+      "name": "TE CONNECTIVITY PLC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.02,
+      "market_value": 7565793.3,
+      "quantity": 7565793.3,
       "location": "United States"
     },
     {
@@ -2230,18 +2240,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 7259436.17,
-      "quantity": 7259436.17,
-      "location": "United States"
-    },
-    {
-      "ticker": "ON",
-      "name": "ON SEMICONDUCTOR CORP",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.02,
-      "market_value": 7237271.31,
-      "quantity": 7237271.31,
+      "market_value": 7329970.55,
+      "quantity": 7329970.55,
       "location": "United States"
     },
     {
@@ -2250,8 +2250,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 7178752.5,
-      "quantity": 7178752.5,
+      "market_value": 7275915.8,
+      "quantity": 7275915.8,
       "location": "United States"
     },
     {
@@ -2260,8 +2260,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 7174743.28,
-      "quantity": 7174743.28,
+      "market_value": 7256253.27,
+      "quantity": 7256253.27,
       "location": "United States"
     },
     {
@@ -2270,8 +2270,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 7143134.8,
-      "quantity": 7143134.8,
+      "market_value": 7200700.26,
+      "quantity": 7200700.26,
       "location": "United States"
     },
     {
@@ -2280,8 +2280,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 6984487.9,
-      "quantity": 6984487.9,
+      "market_value": 7107531.9,
+      "quantity": 7107531.9,
       "location": "United States"
     },
     {
@@ -2290,8 +2290,18 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.02,
-      "market_value": 6848348.64,
-      "quantity": 6848348.64,
+      "market_value": 6940422.72,
+      "quantity": 6940422.72,
+      "location": "United States"
+    },
+    {
+      "ticker": "ON",
+      "name": "ON SEMICONDUCTOR CORP",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.02,
+      "market_value": 6938376.7,
+      "quantity": 6938376.7,
       "location": "United States"
     },
     {
@@ -2300,8 +2310,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 6219062.5,
-      "quantity": 6219062.5,
+      "market_value": 6214313.04,
+      "quantity": 6214313.04,
       "location": "United States"
     },
     {
@@ -2310,18 +2320,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5966008.4,
-      "quantity": 5966008.4,
-      "location": "United States"
-    },
-    {
-      "ticker": "CNC",
-      "name": "CENTENE CORP",
-      "sector": "Health Care",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.01,
-      "market_value": 5753549.35,
-      "quantity": 5753549.35,
+      "market_value": 6093416.97,
+      "quantity": 6093416.97,
       "location": "United States"
     },
     {
@@ -2330,38 +2330,18 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5753595.24,
-      "quantity": 5753595.24,
+      "market_value": 5771535.72,
+      "quantity": 5771535.72,
       "location": "United States"
     },
     {
-      "ticker": "TDY",
-      "name": "TELEDYNE TECHNOLOGIES",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.01,
-      "market_value": 5654077.44,
-      "quantity": 5654077.44,
-      "location": "United States"
-    },
-    {
-      "ticker": "WAT",
-      "name": "WATERS CORP",
+      "ticker": "CNC",
+      "name": "CENTENE CORP",
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5643356.0,
-      "quantity": 5643356.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "TER",
-      "name": "TERADYNE INC",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.01,
-      "market_value": 5628169.47,
-      "quantity": 5628169.47,
+      "market_value": 5728410.6,
+      "quantity": 5728410.6,
       "location": "United States"
     },
     {
@@ -2370,8 +2350,28 @@
       "sector": "Communication",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5610125.04,
-      "quantity": 5610125.04,
+      "market_value": 5721807.93,
+      "quantity": 5721807.93,
+      "location": "United States"
+    },
+    {
+      "ticker": "TDY",
+      "name": "TELEDYNE TECHNOLOGIES",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.01,
+      "market_value": 5664293.4,
+      "quantity": 5664293.4,
+      "location": "United States"
+    },
+    {
+      "ticker": "WAT",
+      "name": "WATERS CORP",
+      "sector": "Health Care",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.01,
+      "market_value": 5587523.2,
+      "quantity": 5587523.2,
       "location": "United States"
     },
     {
@@ -2380,8 +2380,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5336005.08,
-      "quantity": 5336005.08,
+      "market_value": 5370633.1,
+      "quantity": 5370633.1,
       "location": "United States"
     },
     {
@@ -2390,8 +2390,18 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5221856.5,
-      "quantity": 5221856.5,
+      "market_value": 5242496.17,
+      "quantity": 5242496.17,
+      "location": "United States"
+    },
+    {
+      "ticker": "TER",
+      "name": "TERADYNE INC",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.01,
+      "market_value": 5164714.8,
+      "quantity": 5164714.8,
       "location": "United States"
     },
     {
@@ -2400,8 +2410,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5133379.9,
-      "quantity": 5133379.9,
+      "market_value": 5132295.54,
+      "quantity": 5132295.54,
       "location": "United States"
     },
     {
@@ -2410,8 +2420,8 @@
       "sector": "Utilities",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 5059855.35,
-      "quantity": 5059855.35,
+      "market_value": 5055338.25,
+      "quantity": 5055338.25,
       "location": "United States"
     },
     {
@@ -2420,8 +2430,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 4745326.32,
-      "quantity": 4745326.32,
+      "market_value": 4812802.75,
+      "quantity": 4812802.75,
       "location": "United States"
     },
     {
@@ -2430,8 +2440,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 4641401.94,
-      "quantity": 4641401.94,
+      "market_value": 4673489.21,
+      "quantity": 4673489.21,
       "location": "United States"
     },
     {
@@ -2440,8 +2450,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 4439164.85,
-      "quantity": 4439164.85,
+      "market_value": 4461486.75,
+      "quantity": 4461486.75,
       "location": "United States"
     },
     {
@@ -2450,8 +2460,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 4395694.82,
-      "quantity": 4395694.82,
+      "market_value": 4419001.56,
+      "quantity": 4419001.56,
       "location": "United States"
     },
     {
@@ -2460,8 +2470,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 4377986.36,
-      "quantity": 4377986.36,
+      "market_value": 4391719.28,
+      "quantity": 4391719.28,
       "location": "United States"
     },
     {
@@ -2470,8 +2480,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.01,
-      "market_value": 4104777.25,
-      "quantity": 4104777.25,
+      "market_value": 3899705.71,
+      "quantity": 3899705.71,
       "location": "United States"
     },
     {
@@ -2480,8 +2490,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 116948.8,
-      "quantity": 116948.8,
+      "market_value": 118696.8,
+      "quantity": 118696.8,
       "location": "United States"
     },
     {
@@ -2490,8 +2500,8 @@
       "sector": "Materials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 19962.0,
-      "quantity": 19962.0,
+      "market_value": 19848.6,
+      "quantity": 19848.6,
       "location": "United States"
     },
     {
@@ -2500,8 +2510,8 @@
       "sector": "Utilities",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 16294.4,
-      "quantity": 16294.4,
+      "market_value": 16399.36,
+      "quantity": 16399.36,
       "location": "United States"
     },
     {
@@ -2510,8 +2520,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 10564.32,
-      "quantity": 10564.32,
+      "market_value": 10490.88,
+      "quantity": 10490.88,
       "location": "United States"
     },
     {
@@ -2520,8 +2530,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 10728.9,
-      "quantity": 10728.9,
+      "market_value": 11075.4,
+      "quantity": 11075.4,
       "location": "United States"
     },
     {
@@ -2530,18 +2540,8 @@
       "sector": "Materials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 11372.4,
-      "quantity": 11372.4,
-      "location": "United States"
-    },
-    {
-      "ticker": "ORLY",
-      "name": "OREILLY AUTOMOTIVE INC",
-      "sector": "Consumer Discretionary",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.0,
-      "market_value": 11436.48,
-      "quantity": 11436.48,
+      "market_value": 11192.85,
+      "quantity": 11192.85,
       "location": "United States"
     },
     {
@@ -2550,8 +2550,18 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 11447.28,
-      "quantity": 11447.28,
+      "market_value": 11429.64,
+      "quantity": 11429.64,
+      "location": "United States"
+    },
+    {
+      "ticker": "ORLY",
+      "name": "OREILLY AUTOMOTIVE INC",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.0,
+      "market_value": 11633.16,
+      "quantity": 11633.16,
       "location": "United States"
     },
     {
@@ -2560,8 +2570,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 13836.6,
-      "quantity": 13836.6,
+      "market_value": 13631.76,
+      "quantity": 13631.76,
       "location": "United States"
     },
     {
@@ -2570,8 +2580,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 6852.86,
-      "quantity": 6852.86,
+      "market_value": 6805.12,
+      "quantity": 6805.12,
       "location": "United States"
     },
     {
@@ -2580,8 +2590,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 7128.0,
-      "quantity": 7128.0,
+      "market_value": 7056.72,
+      "quantity": 7056.72,
       "location": "United States"
     },
     {
@@ -2590,8 +2600,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 7245.7,
-      "quantity": 7245.7,
+      "market_value": 7359.1,
+      "quantity": 7359.1,
       "location": "United States"
     },
     {
@@ -2600,8 +2610,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 7411.32,
-      "quantity": 7411.32,
+      "market_value": 7435.26,
+      "quantity": 7435.26,
       "location": "United States"
     },
     {
@@ -2610,8 +2620,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 8230.4,
-      "quantity": 8230.4,
+      "market_value": 8296.8,
+      "quantity": 8296.8,
       "location": "United States"
     },
     {
@@ -2620,8 +2630,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 8407.14,
-      "quantity": 8407.14,
+      "market_value": 8403.36,
+      "quantity": 8403.36,
       "location": "United States"
     },
     {
@@ -2630,8 +2640,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 8615.52,
-      "quantity": 8615.52,
+      "market_value": 8550.72,
+      "quantity": 8550.72,
       "location": "United States"
     },
     {
@@ -2640,8 +2650,8 @@
       "sector": "Other",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 8771.28,
-      "quantity": 8771.28,
+      "market_value": 8586.48,
+      "quantity": 8586.48,
       "location": "United States"
     },
     {
@@ -2650,8 +2660,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 8827.84,
-      "quantity": 8827.84,
+      "market_value": 8720.32,
+      "quantity": 8720.32,
       "location": "United States"
     },
     {
@@ -2660,8 +2670,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 9108.48,
-      "quantity": 9108.48,
+      "market_value": 8957.44,
+      "quantity": 8957.44,
       "location": "United States"
     },
     {
@@ -2670,8 +2680,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 9125.28,
-      "quantity": 9125.28,
+      "market_value": 9254.4,
+      "quantity": 9254.4,
       "location": "United States"
     },
     {
@@ -2680,8 +2690,8 @@
       "sector": "Real Estate",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 9408.0,
-      "quantity": 9408.0,
+      "market_value": 9519.72,
+      "quantity": 9519.72,
       "location": "United States"
     },
     {
@@ -2690,8 +2700,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 9660.24,
-      "quantity": 9660.24,
+      "market_value": 9700.92,
+      "quantity": 9700.92,
       "location": "United States"
     },
     {
@@ -2700,8 +2710,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 9723.0,
-      "quantity": 9723.0,
+      "market_value": 9857.4,
+      "quantity": 9857.4,
       "location": "United States"
     },
     {
@@ -2710,8 +2720,8 @@
       "sector": "Energy",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 9788.16,
-      "quantity": 9788.16,
+      "market_value": 10055.04,
+      "quantity": 10055.04,
       "location": "United States"
     },
     {
@@ -2720,18 +2730,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 2396.24,
-      "quantity": 2396.24,
-      "location": "United States"
-    },
-    {
-      "ticker": "NKE",
-      "name": "NIKE INC CLASS B",
-      "sector": "Consumer Discretionary",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.0,
-      "market_value": 2688.37,
-      "quantity": 2688.37,
+      "market_value": 2402.32,
+      "quantity": 2402.32,
       "location": "United States"
     },
     {
@@ -2740,8 +2740,18 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 2694.4,
-      "quantity": 2694.4,
+      "market_value": 2676.64,
+      "quantity": 2676.64,
+      "location": "United States"
+    },
+    {
+      "ticker": "NKE",
+      "name": "NIKE INC CLASS B",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.0,
+      "market_value": 2707.46,
+      "quantity": 2707.46,
       "location": "United States"
     },
     {
@@ -2750,8 +2760,8 @@
       "sector": "Utilities",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 3490.56,
-      "quantity": 3490.56,
+      "market_value": 3450.24,
+      "quantity": 3450.24,
       "location": "United States"
     },
     {
@@ -2760,8 +2770,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 3878.88,
-      "quantity": 3878.88,
+      "market_value": 3869.28,
+      "quantity": 3869.28,
       "location": "United States"
     },
     {
@@ -2770,8 +2780,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 3981.12,
-      "quantity": 3981.12,
+      "market_value": 3976.28,
+      "quantity": 3976.28,
       "location": "United States"
     },
     {
@@ -2780,8 +2790,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 4054.05,
-      "quantity": 4054.05,
+      "market_value": 4132.8,
+      "quantity": 4132.8,
       "location": "Brazil"
     },
     {
@@ -2790,8 +2800,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 4182.72,
-      "quantity": 4182.72,
+      "market_value": 4273.92,
+      "quantity": 4273.92,
       "location": "United States"
     },
     {
@@ -2800,18 +2810,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 4432.0,
-      "quantity": 4432.0,
-      "location": "United States"
-    },
-    {
-      "ticker": "NTNX",
-      "name": "NUTANIX CLASS A",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.0,
-      "market_value": 4554.9,
-      "quantity": 4554.9,
+      "market_value": 4438.2,
+      "quantity": 4438.2,
       "location": "United States"
     },
     {
@@ -2820,8 +2820,18 @@
       "sector": "Materials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 4603.5,
-      "quantity": 4603.5,
+      "market_value": 4462.14,
+      "quantity": 4462.14,
+      "location": "United States"
+    },
+    {
+      "ticker": "NTNX",
+      "name": "NUTANIX CLASS A",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.0,
+      "market_value": 4531.5,
+      "quantity": 4531.5,
       "location": "United States"
     },
     {
@@ -2830,8 +2840,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 5207.76,
-      "quantity": 5207.76,
+      "market_value": 5235.84,
+      "quantity": 5235.84,
       "location": "United States"
     },
     {
@@ -2840,8 +2850,8 @@
       "sector": "Consumer Staples",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 5660.76,
-      "quantity": 5660.76,
+      "market_value": 5731.32,
+      "quantity": 5731.32,
       "location": "United States"
     },
     {
@@ -2850,8 +2860,8 @@
       "sector": "Real Estate",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 91.08,
-      "quantity": 91.08,
+      "market_value": 91.4,
+      "quantity": 91.4,
       "location": "United States"
     },
     {
@@ -2860,8 +2870,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 338.92,
-      "quantity": 338.92,
+      "market_value": 339.28,
+      "quantity": 339.28,
       "location": "United States"
     },
     {
@@ -2870,8 +2880,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 346.54,
-      "quantity": 346.54,
+      "market_value": 343.24,
+      "quantity": 343.24,
       "location": "United States"
     },
     {
@@ -2880,8 +2890,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 390.69,
-      "quantity": 390.69,
+      "market_value": 385.56,
+      "quantity": 385.56,
       "location": "United States"
     },
     {
@@ -2890,8 +2900,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 405.25,
-      "quantity": 405.25,
+      "market_value": 405.1,
+      "quantity": 405.1,
       "location": "United States"
     },
     {
@@ -2900,8 +2910,8 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 405.86,
-      "quantity": 405.86,
+      "market_value": 430.57,
+      "quantity": 430.57,
       "location": "United States"
     },
     {
@@ -2910,8 +2920,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 432.45,
-      "quantity": 432.45,
+      "market_value": 436.14,
+      "quantity": 436.14,
       "location": "United States"
     },
     {
@@ -2920,8 +2930,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 512.92,
-      "quantity": 512.92,
+      "market_value": 519.92,
+      "quantity": 519.92,
       "location": "United States"
     },
     {
@@ -2930,8 +2940,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 529.76,
-      "quantity": 529.76,
+      "market_value": 526.68,
+      "quantity": 526.68,
       "location": "United States"
     },
     {
@@ -2940,8 +2950,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 601.9,
-      "quantity": 601.9,
+      "market_value": 602.1,
+      "quantity": 602.1,
       "location": "United States"
     },
     {
@@ -2950,8 +2960,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 628.8,
-      "quantity": 628.8,
+      "market_value": 627.6,
+      "quantity": 627.6,
       "location": "United States"
     },
     {
@@ -2960,8 +2970,8 @@
       "sector": "Communication",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 680.64,
-      "quantity": 680.64,
+      "market_value": 685.38,
+      "quantity": 685.38,
       "location": "United States"
     },
     {
@@ -2970,8 +2980,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 696.55,
-      "quantity": 696.55,
+      "market_value": 698.3,
+      "quantity": 698.3,
       "location": "United States"
     },
     {
@@ -2980,28 +2990,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 704.25,
-      "quantity": 704.25,
-      "location": "United States"
-    },
-    {
-      "ticker": "HUBS",
-      "name": "HUBSPOT",
-      "sector": "Information Technology",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.0,
-      "market_value": 804.7,
-      "quantity": 804.7,
-      "location": "United States"
-    },
-    {
-      "ticker": "CPNG",
-      "name": "COUPANG CLASS A",
-      "sector": "Consumer Discretionary",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.0,
-      "market_value": 830.7,
-      "quantity": 830.7,
+      "market_value": 704.7,
+      "quantity": 704.7,
       "location": "United States"
     },
     {
@@ -3010,8 +3000,28 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 855.68,
-      "quantity": 855.68,
+      "market_value": 787.36,
+      "quantity": 787.36,
+      "location": "United States"
+    },
+    {
+      "ticker": "HUBS",
+      "name": "HUBSPOT",
+      "sector": "Information Technology",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.0,
+      "market_value": 793.35,
+      "quantity": 793.35,
+      "location": "United States"
+    },
+    {
+      "ticker": "CPNG",
+      "name": "COUPANG CLASS A",
+      "sector": "Consumer Discretionary",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.0,
+      "market_value": 826.65,
+      "quantity": 826.65,
       "location": "United States"
     },
     {
@@ -3020,28 +3030,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 874.38,
-      "quantity": 874.38,
-      "location": "United States"
-    },
-    {
-      "ticker": "CRS",
-      "name": "CARPENTER TECHNOLOGY",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.0,
-      "market_value": 958.44,
-      "quantity": 958.44,
-      "location": "United States"
-    },
-    {
-      "ticker": "FTAI",
-      "name": "FTAI AVIATION",
-      "sector": "Industrials",
-      "asset_class": "Equity",
-      "pct_of_fund": 0.0,
-      "market_value": 971.15,
-      "quantity": 971.15,
+      "market_value": 875.97,
+      "quantity": 875.97,
       "location": "United States"
     },
     {
@@ -3050,8 +3040,28 @@
       "sector": "Information Technology",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 1008.3,
-      "quantity": 1008.3,
+      "market_value": 933.1,
+      "quantity": 933.1,
+      "location": "United States"
+    },
+    {
+      "ticker": "CRS",
+      "name": "CARPENTER TECHNOLOGY",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.0,
+      "market_value": 947.04,
+      "quantity": 947.04,
+      "location": "United States"
+    },
+    {
+      "ticker": "FTAI",
+      "name": "FTAI AVIATION",
+      "sector": "Industrials",
+      "asset_class": "Equity",
+      "pct_of_fund": 0.0,
+      "market_value": 948.9,
+      "quantity": 948.9,
       "location": "United States"
     },
     {
@@ -3060,8 +3070,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 1410.48,
-      "quantity": 1410.48,
+      "market_value": 1401.84,
+      "quantity": 1401.84,
       "location": "United States"
     },
     {
@@ -3070,8 +3080,8 @@
       "sector": "Consumer Discretionary",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 1615.5,
-      "quantity": 1615.5,
+      "market_value": 1610.1,
+      "quantity": 1610.1,
       "location": "United States"
     },
     {
@@ -3080,8 +3090,8 @@
       "sector": "Industrials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 1760.44,
-      "quantity": 1760.44,
+      "market_value": 1777.08,
+      "quantity": 1777.08,
       "location": "United States"
     },
     {
@@ -3090,8 +3100,8 @@
       "sector": "Financials",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 1876.25,
-      "quantity": 1876.25,
+      "market_value": 1882.75,
+      "quantity": 1882.75,
       "location": "United States"
     },
     {
@@ -3100,8 +3110,8 @@
       "sector": "Health Care",
       "asset_class": "Equity",
       "pct_of_fund": 0.0,
-      "market_value": 2041.44,
-      "quantity": 2041.44,
+      "market_value": 2040.84,
+      "quantity": 2040.84,
       "location": "United States"
     }
   ]
